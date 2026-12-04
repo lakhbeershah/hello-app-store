@@ -22,8 +22,8 @@ const FALLBACK_DATA = {
       packageId: "com.om.tvlauncher",
       version: "3.0",
       versionCode: 9,
-      minSdk: "Android 8.0 (API 26)",
-      targetSdk: "Android 15 (API 35)",
+      minSdk: "Android 8+ (26)",
+      targetSdk: "Android 15 (35)",
       sizeLabel: "36.8 MB",
       sizeBytes: 38608549,
       sha256: "258B4F8101271430D4B6122FE5EEBDC6C1E4559E1E863757303C301CFD8E3CBD",
@@ -56,8 +56,8 @@ const FALLBACK_DATA = {
       packageId: "com.om.tvbrowser",
       version: "2.0.0",
       versionCode: 2,
-      minSdk: "Android 8.0 (API 26)",
-      targetSdk: "Android 15 (API 35)",
+      minSdk: "Android 8+ (26)",
+      targetSdk: "Android 15 (35)",
       sizeLabel: "577 KB",
       sizeBytes: 590489,
       sha256: "30AE1E09F38FA2B3F8408A8C6BC0DC00C5481D6FF64CE02FB8B6152863877E86",
@@ -85,13 +85,13 @@ const FALLBACK_DATA = {
       category: "Utilities",
       status: "live",
       featured: false,
-      badge: "TINY 100 KB",
+      badge: "99 KB",
       accent: "#F59E0B",
       packageId: "com.om.tvfilebox",
       version: "2.0.0",
       versionCode: 11,
-      minSdk: "Android 5.0 (API 21)",
-      targetSdk: "Android 15 (API 35)",
+      minSdk: "Android 5+ (21)",
+      targetSdk: "Android 15 (35)",
       sizeLabel: "99 KB",
       sizeBytes: 100885,
       sha256: "1035B7251A7DE1AD5871143018223A72BF8BA2EE33ED8B506745159FE1753F3D",
@@ -117,14 +117,14 @@ const FALLBACK_DATA = {
       category: "Pipeline",
       status: "coming_soon",
       featured: false,
-      badge: "NEXT DEPLOY",
+      badge: "SOON",
       accent: "#38BDF8",
       packageId: "com.om.cabletv",
-      version: "v1.6.0 (Pipeline)",
+      version: "1.6.0",
       versionCode: 16,
-      minSdk: "Android 8.0 (API 26)",
-      targetSdk: "Android 15 (API 35)",
-      sizeLabel: "Coming to OM",
+      minSdk: "Android 8+ (26)",
+      targetSdk: "Android 15 (35)",
+      sizeLabel: "Pipeline",
       sizeBytes: 0,
       sha256: "Pending Om App Store Release Upload",
       updatedAt: "Pipeline",
@@ -145,14 +145,14 @@ const FALLBACK_DATA = {
       category: "Pipeline",
       status: "coming_soon",
       featured: false,
-      badge: "NEXT DEPLOY",
+      badge: "SOON",
       accent: "#FB7185",
       packageId: "com.gamebox.nes",
-      version: "v1.1.0 (Pipeline)",
+      version: "1.1.0",
       versionCode: 11,
-      minSdk: "Android 8.0 (API 26)",
-      targetSdk: "Android 15 (API 35)",
-      sizeLabel: "Coming to OM",
+      minSdk: "Android 8+ (26)",
+      targetSdk: "Android 15 (35)",
+      sizeLabel: "Pipeline",
       sizeBytes: 0,
       sha256: "Pending Om App Store Release Upload",
       updatedAt: "Pipeline",
@@ -289,6 +289,7 @@ function renderInspector(openMobile = false) {
 function appCardHtml(app) {
   const isLive = app.status === 'live';
   const selected = app.id === selectedAppId ? 'selected' : '';
+  const ver = String(app.version || '').replace(/^v/i, '');
   return `
     <article class="app-card ${selected}" data-app-id="${app.id}" tabindex="0">
       <div class="card-top">
@@ -305,7 +306,7 @@ function appCardHtml(app) {
       </div>
       <div class="card-sub">${app.subtitle}</div>
       <div class="card-foot">
-        <span class="meta-mono">v${app.version} • ${app.sizeLabel}</span>
+        <span class="meta-mono">v${ver} • ${app.sizeLabel}</span>
         ${isLive
           ? `<a class="btn-dl" href="${app.downloadUrl}" download onclick="event.stopPropagation()">APK</a>`
           : `<span class="btn-dl disabled">Soon</span>`
@@ -440,8 +441,8 @@ function renderPublishView() {
       packageId: document.getElementById('pPkg').value.trim(),
       version: document.getElementById('pVer').value.trim(),
       versionCode: 1,
-      minSdk: "Android 8.0 (API 26)",
-      targetSdk: "Android 15 (API 35)",
+      minSdk: "Android 8+ (26)",
+      targetSdk: "Android 15 (35)",
       sizeLabel: document.getElementById('pSize').value.trim(),
       sizeBytes: 0,
       sha256: "Run Get-FileHash -Algorithm SHA256 on APK",
