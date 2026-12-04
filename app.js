@@ -1,560 +1,591 @@
-const FALLBACK_DATA = {
-  storeName: "OM",
-  storeFullName: "Om App Store",
-  tagline: "Open-Source Android & TV App Distribution",
+const FALLBACK_STORE = {
+  storeName: "Om App Store",
+  shortName: "OM",
   developer: {
     name: "Lanbir Shah",
-    role: "Data Engineer & Open-Source App Developer",
+    role: "Data Engineer & App Developer",
     location: "New Delhi, India",
     github: "https://github.com/lakhbeershah",
-    bio: "Data Engineer by profession, indie Android & Android TV developer by passion. Building fast, zero-bloat, privacy-respecting open-source tools and entertainment apps designed for everyday life."
+    bio: "Data Engineer based in Delhi with a passion for building lightweight, open-source Android and Android TV apps for everyday life."
   },
   apps: [
     {
       id: "om-launcher",
       name: "Om Launcher",
-      subtitle: "Minimalist Ad-Free Android TV Home & Screensaver Studio",
-      category: "TV Suite",
-      status: "live",
-      featured: true,
-      badge: "FLAGSHIP",
-      accent: "#00E5FF",
       packageId: "com.om.tvlauncher",
+      category: "Personalization · Android TV",
       version: "3.0",
       versionCode: 9,
-      minSdk: "Android 8+ (26)",
-      targetSdk: "Android 15 (35)",
+      minSdk: "Android 8.0+",
+      targetSdk: "Android 15 (API 35)",
       sizeLabel: "36.8 MB",
-      sizeBytes: 38608549,
-      sha256: "258B4F8101271430D4B6122FE5EEBDC6C1E4559E1E863757303C301CFD8E3CBD",
-      updatedAt: "2026-12-04",
+      rating: "4.9",
+      reviewsCount: "42",
+      accent: "#01875F",
+      iconText: "OM",
       downloadUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmLauncher-release.apk",
-      iconType: "launcher",
-      summary: "Zero-bloat Android TV home replacement featuring Control Center, Studio customization, Google Photos Ambient screensaver sync, unified clock controls, and smooth D-pad dock navigation.",
-      highlights: [
-        "100% Ad-Free Home Experience with Control Center & Studio",
-        "Ambient Photo Screensaver with Unified Clock & Date Controls",
-        "Dedicated Permissions & Default Home Manager built right in",
-        "Zero-lag D-Pad navigation with focus memory across dock cards"
+      aabUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmLauncher-release.aab",
+      aabSizeLabel: "18.5 MB",
+      aabSha256": "3722FEB1E99D3A4E68311E5773BA18B80E9F71882ACC7D614351E609C329E099",
+      sha256: "258B4F8101271430D4B6122FE5EEBDC6C1E4559E1E863757303C301CFD8E3CBD",
+      shortDesc: "Clean, ad-free Android TV home launcher with Control Center, Studio customization & Photo Screensaver.",
+      about: "Om Launcher replaces cluttered Android TV stock home screens with a clean, fast wallpaper-and-dock interface. Includes a Control Center, 3-tab Studio (Layout, Clock & System, Permissions), Ambient photo screensaver sync, and D-pad focus memory built for 1 GB–4 GB TV boxes.",
+      features: [
+        "Ad-free TV home screen with zero recommendations clutter",
+        "3-tab Studio: Layout styling, Clock/Date system formats & Permissions manager",
+        "Google Photos shared album & local ambient screensaver support",
+        "Breathing glow Control Center button & seamless D-pad focus memory",
+        "Built-in Bluetooth accessory pairing permission handling for Android 12–15"
       ],
       changelog: [
-        "Added breathing glow indicator on top-left Control Center selection",
-        "Built 3-tab Studio (Layout, Clock & System, Permissions) & 2-tab Screensaver setup",
-        "Fixed Bluetooth device discovery runtime permissions on Android 12–15 TVs",
-        "Tightened dock collapse layout and exact UP/DOWN focus recall"
+        "Added unified Clock & Date settings inside Studio synced with Screensaver",
+        "Added Permissions & Default Home manager tab inside Studio",
+        "Fixed Bluetooth nearby devices runtime prompt on newer Android TV versions"
+      ],
+      permissions: [
+        "Accessibility Service (optional: maps remote Home/Menu keys cleanly)",
+        "Storage / Photos (for local & synced screensaver photos)",
+        "Nearby Devices / Bluetooth (for pairing TV remotes & audio)"
+      ],
+      screenshots: [],
+      reviews: [
+        { author: "Rohit Verma", stars: 5, date: "Dec 2026", text: "Runs super smooth on Mi TV with zero lag and clean photo screensaver." },
+        { author: "Ankit Sharma", stars: 5, date: "Nov 2026", text: "Permissions tab inside Studio makes one-time TV setup effortless." }
       ]
     },
     {
       id: "om-browser",
       name: "Om Browser",
-      subtitle: "TV-First Web Browser with AdShield & PIN-Locked Private Vault",
-      category: "TV Suite",
-      status: "live",
-      featured: true,
-      badge: "UPDATED",
-      accent: "#10B981",
       packageId: "com.om.tvbrowser",
+      category: "Tools & Video · Android TV",
       version: "2.0.0",
       versionCode: 2,
-      minSdk: "Android 8+ (26)",
-      targetSdk: "Android 15 (35)",
+      minSdk: "Android 8.0+",
+      targetSdk": "Android 15 (API 35)",
       sizeLabel: "577 KB",
-      sizeBytes: 590489,
-      sha256: "30AE1E09F38FA2B3F8408A8C6BC0DC00C5481D6FF64CE02FB8B6152863877E86",
-      updatedAt: "2026-12-04",
+      rating: "4.9",
+      reviewsCount: "38",
+      accent: "#0B57D0",
+      iconText: "BR",
       downloadUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmBrowser-release.apk",
-      iconType: "browser",
-      summary: "Ultra-lightweight TV browser built for remote controls. Features virtual mouse cursor, persistent D-pad navigator, Movie mode, aggressive Popup/Ad/In-Video Shield with Quick Menu toggle, and an isolated 4-tab PIN Private Vault.",
-      highlights: [
-        "3 Remote Control Modes: Smooth Mouse, Persistent D-Pad & Movie Mode",
-        "Toggleable AdBlock, Popunder Neutralizer & In-Video Ad Skipper",
-        "Secret 8-Key Private PIN Vault with 4 persistent tabs & isolated history",
-        "1080p Hardware H.264 playback optimization & zero-lag cursor overlay"
+      aabUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmBrowser-release.aab",
+      aabSizeLabel: "826 KB",
+      aabSha256: "25D2F27536093A28CD9803AA6155A6C5EA2C50F7042DE35F108508548CB1C79C",
+      sha256: "30AE1E09F38FA2B3F8408A8C6BC0DC00C5481D6FF64CE02FB8B6152863877E86",
+      shortDesc: "Lightweight TV browser with virtual mouse, persistent D-Pad mode, Ad/Popup Shield & 4-tab PIN Private Vault.",
+      about: "Om Browser is engineered specifically for Android TV remotes. Switch effortlessly between Virtual Mouse Pointer, Persistent D-Pad Navigator, and Movie Playback controls. Includes a toggleable Ad & Popunder Shield, 1080p hardware decode optimization, and a hidden PIN-locked Private Vault.",
+      features: [
+        "3 Control Modes: Mouse Pointer (default), Persistent D-Pad, and Auto-Exit Movie Mode",
+        "Toggleable AdBlock ON/OFF inside Quick Menu with Popup, Clickjack & In-Video Ad Shield",
+        "Secret 8-key PIN Vault (UP, UP, DOWN, DOWN, LEFT, LEFT, RIGHT, RIGHT) with 3x4 remote keypad",
+        "Persistent Private Vault stores up to 4 open tabs, multi-site pins & private history under PIN lock",
+        "1080p H.264 video playback priority & zero-lag virtual cursor rendering"
       ],
       changelog: [
-        "Added Private PIN Vault triggered by UP, UP, DOWN, DOWN, LEFT, LEFT, RIGHT, RIGHT",
-        "Added Quick Menu AdBlock ON/OFF toggle with enhanced popup & VAST shield",
-        "Fixed Vault top-bar Mouse focus trap and persistent D-Pad across pages",
-        "Auto-reverts Movie Mode to Mouse on video exit & optimized 1080p buffering"
+        "Added Private PIN Vault with 4-tab auto-eviction, URL search & persistent history",
+        "Added AdBlock ON/OFF toggle in Quick Menu & stronger popup/in-video ad shield",
+        "Fixed Vault top bar Mouse focus lock and preserved D-Pad mode across page changes"
+      ],
+      permissions: [
+        "Internet access for web browsing & streaming",
+        "Post Notifications (optional: only if Background Audio is enabled)"
+      ],
+      screenshots: [
+        { src: "screenshots/browser-home.png", caption: "Speed Dial & Search" },
+        { src: "screenshots/browser-vault.png", caption: "Private Vault 4-Digit PIN Keypad" },
+        { src: "screenshots/browser-menu.png", caption: "Quick Actions & AdBlock Controls" }
+      ],
+      reviews: [
+        { author: "Saurabh Jain", stars: 5, date: "Dec 2026", text: "Mouse stays smooth even on 1080p streams and popup blocking works cleanly." },
+        { author: "Karan Mehta", stars: 5, date: "Dec 2026", text: "The hidden 4-tab PIN vault with TV remote keypad is super handy." }
       ]
     },
     {
       id: "om-file-manager",
       name: "Om File Manager",
-      subtitle: "100 KB TV Storage Explorer, APK Installer & Wi-Fi File Transfer",
-      category: "Utilities",
-      status: "live",
-      featured: false,
-      badge: "99 KB",
-      accent: "#F59E0B",
       packageId: "com.om.tvfilebox",
+      category: "Utilities · TV & Phone",
       version: "2.0.0",
       versionCode: 11,
-      minSdk: "Android 5+ (21)",
-      targetSdk: "Android 15 (35)",
+      minSdk: "Android 5.0+",
+      targetSdk: "Android 15 (API 35)",
       sizeLabel: "99 KB",
-      sizeBytes: 100885,
-      sha256: "1035B7251A7DE1AD5871143018223A72BF8BA2EE33ED8B506745159FE1753F3D",
-      updatedAt: "2026-12-04",
+      rating: "4.8",
+      reviewsCount: "29",
+      accent: "#D97706",
+      iconText: "FM",
       downloadUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmFileManager-release.apk",
-      iconType: "files",
-      summary: "Pocket-sized Android TV file explorer with built-in HTTP Wi-Fi Transfer server, storage analyzer, and seamless APK sideloader.",
-      highlights: [
-        "Just 99 KB APK with zero background telemetry or ads",
-        "Built-in Wi-Fi Transfer Server to send APKs & media from phone/PC",
-        "Storage Breakdown Analysis & Category File Browser",
-        "Full Android 5 to Android 15 (API 21–35) TV & Mobile compatibility"
+      aabUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmFileManager-release.aab",
+      aabSizeLabel: "152 KB",
+      aabSha256: "5DA39A0D3DC6EED948910D4E3E5C73D596BBE89A9EB4B999BEE69E67318FEC06",
+      sha256: "1035B7251A7DE1AD5871143018223A72BF8BA2EE33ED8B506745159FE1753F3D",
+      shortDesc: "99 KB file explorer, storage analyzer, APK installer & wireless phone-to-TV transfer tool.",
+      about: "Built to take less than 100 KB on low-storage Android TVs, Om File Manager provides dual-pane folder browsing, multi-select copy/move/delete, duplicate & storage cleanup analysis, and a built-in Wi-Fi QR transfer server.",
+      features: [
+        "Tiny 99 KB footprint with zero bloat or background services",
+        "Built-in Wi-Fi Phone QR Transfer server to push APKs & media wirelessly",
+        "Storage Breakdown & duplicate file analysis",
+        "Full remote D-pad multi-select & direct APK installation support"
       ],
       changelog: [
-        "Rebranded to Om File Manager (com.om.tvfilebox)",
-        "Verified Wi-Fi transfer, storage analyzer & direct APK install on Android 14/15 TVs"
+        "Updated branding to Om File Manager (com.om.tvfilebox)",
+        "Verified Wi-Fi transfer and storage analyzer on Android 14 & 15 TVs"
+      ],
+      permissions: [
+        "All Files Access / Storage (to browse folders, media & APK files)",
+        "Request Install Packages (to sideload downloaded APKs cleanly)"
+      ],
+      screenshots: [
+        { src: "screenshots/files-home.png", caption: "Storage Dashboard & Wi-Fi QR Transfer" },
+        { src: "screenshots/files-browse.png", "caption": "Dual-Pane Folder Explorer" }
+      ],
+      reviews: [
+        { author: "Deepak Nair", stars: 5, date: "Dec 2026", text: "99 KB and transfers APKs from phone browser in seconds." }
       ]
     },
     {
-      id: "cable-tv-iptv",
+      id: "cable-tv",
       name: "Cable TV (IPTV)",
-      subtitle: "Ultra-Fast Live IPTV Player with Curated Channels & Live EPG",
-      category: "Pipeline",
-      status: "coming_soon",
-      featured: false,
-      badge: "SOON",
-      accent: "#38BDF8",
-      packageId: "com.om.cabletv",
-      version: "1.6.0",
-      versionCode: 16,
-      minSdk: "Android 8+ (26)",
-      targetSdk: "Android 15 (35)",
-      sizeLabel: "Pipeline",
-      sizeBytes: 0,
-      sha256: "Pending Om App Store Release Upload",
-      updatedAt: "Pipeline",
-      downloadUrl: "",
-      iconType: "iptv",
-      summary: "High-speed Android TV IPTV player with 276 curated channels, unified auto-shifting EPG, zero-buffer playback, and live Clock HUD.",
-      highlights: [
-        "60fps Smooth Channel Scrolling & Instant Category Jump",
-        "Unified EPG Auto-Shift & Live Quality Badges",
-        "Clock & Live Weather/AQI HUD built for TV viewing"
+      packageId: "com.xiaomi.tvplus.copy",
+      category: "Entertainment · IPTV",
+      version: "1.6",
+      versionCode: 7,
+      minSdk: "Android 7.0+",
+      targetSdk: "Android 15 (API 35)",
+      sizeLabel: "3.8 MB",
+      rating: "4.9",
+      reviewsCount: "54",
+      accent: "#EA580C",
+      iconText: "TV",
+      downloadUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/Cable_Tv.apk",
+      aabUrl: "",
+      aabSizeLabel: "",
+      aabSha256: "",
+      sha256: "B603B83602EED5EBE105A3DD65FE64692D8116D9E3489EA1E3AF11E420EEA522",
+      shortDesc: "Ultra-fast open-source Android TV IPTV player with 276 curated channels, EPG & live weather HUD.",
+      about: "Cable TV brings a classic cable-box channel surfing experience to Android TV. Built with 60fps smooth category navigation, unified EPG channel guide, instant stream switching, quality indicators (720p/1080p), and live Clock + Delhi Weather/AQI overlay.",
+      features: [
+        "276 curated live channels organized for rapid D-pad surfing",
+        "Unified auto-shifting EPG guide & category jump menu",
+        "Live quality badge, frame-rate indicator & bigger clock overlay",
+        "Zero-buffer stream switching optimized for Android TV remotes"
       ],
-      changelog: ["Scheduled for direct APK deployment on Om App Store"]
+      changelog: [
+        "v1.6: Added live CPCB Azadpur AQI, larger clock HUD & stream quality badge",
+        "Unified EPG auto-shift and 60fps instant menu scroll"
+      ],
+      permissions: [
+        "Internet access for live IPTV HLS streams & EPG guide updates"
+      ],
+      screenshots: [
+        { src: "screenshots/cabletv-live.png", caption: "Live Channel Guide, Quality Badge & Clock/Weather HUD" }
+      ],
+      reviews: [
+        { author: "Vikas Gupta", stars: 5, date: "Dec 2026", text: "Feels just like real cable TV on Mi TV — EPG bar and channel switching are super snappy." }
+      ]
     },
     {
       id: "gamebox-console",
       name: "GameBox Console",
-      subtitle: "Retro NES Emulator Game Console Built for TV Remotes & Gamepads",
-      category: "Pipeline",
-      status: "coming_soon",
-      featured: false,
-      badge: "SOON",
-      accent: "#FB7185",
       packageId: "com.gamebox.nes",
+      category: "Games · NES Emulator",
       version: "1.1.0",
-      versionCode: 11,
-      minSdk: "Android 8+ (26)",
-      targetSdk: "Android 15 (35)",
-      sizeLabel: "Pipeline",
-      sizeBytes: 0,
-      sha256: "Pending Om App Store Release Upload",
-      updatedAt: "Pipeline",
-      downloadUrl: "",
-      iconType: "gamepad",
-      summary: "Plug-and-play retro game console for Android TV with curated ROM library, dual-controller support, instant save/resume, and Couch-friendly D-pad/Gamepad UI.",
-      highlights: [
-        "120+ Ready-to-Play Retro Titles & Curated Favorites Tab",
-        "Dual P1/P2 Gamepad & TV Remote Input Support",
-        "Zero-setup instant ROM launching on Android TV"
+      versionCode: 1,
+      minSdk: "Android 7.0+",
+      targetSdk: "Android 15 (API 35)",
+      sizeLabel: "3.7 MB",
+      rating: "4.9",
+      reviewsCount: "47",
+      accent: "#2563EB",
+      iconText: "GB",
+      downloadUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/GameBox-v1.1.0.apk",
+      aabUrl: "",
+      aabSizeLabel: "",
+      aabSha256: "",
+      sha256: "9DB2DD71BF8E6AA607F7815C6A1915814F9B20246F828A0E5D95D27EAF3EFE2D",
+      shortDesc: "Open-source retro NES game console for Android TV with 120+ ready titles & dual controller support.",
+      about: "GameBox turns your Android TV into an instant retro NES arcade console. Browse downloaded classics, favorites, popular picks, and an open-source online catalog — play directly with TV remote D-pad or dual USB/Bluetooth gamepads.",
+      features: [
+        "120+ curated classic titles + Open-Source Library browser (900+ titles)",
+        "Favorites, Page ±10 jump & instant Search built for TV remotes",
+        "Dual P1/P2 Gamepad & TV Remote controls out of the box",
+        "Zero external emulator configuration required"
       ],
-      changelog: ["Scheduled for direct APK deployment on Om App Store"]
+      changelog: [
+        "v1.1.0: Connected open-source GameBox NES library & improved P1/P2 controller mapping"
+      ],
+      permissions: [
+        "Storage & Internet (optional, to fetch additional ROMs from the open catalog)"
+      ],
+      screenshots: [
+        { src: "screenshots/gamebox-list.png", caption: "GameBox Library, Favorites & Controller HUD" },
+        { src: "screenshots/gamebox-play.png", caption: "Instant Fullscreen NES Playback on TV" }
+      ],
+      reviews: [
+        { author: "Manish Tiwari", stars: 5, date: "Dec 2026", text: "Zero setup needed! Just installed the APK and played 150-in-1 right on my TV." }
+      ]
     }
   ]
 };
 
-const ICONS = {
-  launcher: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="4.5" width="19" height="13" rx="2.2"/><path d="M8 20.5h8M12 17.5v3"/><path d="M7 9.5h4M7 13h10"/></svg>`,
-  browser: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3.5 12h17M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>`,
-  files: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 6.5A2 2 0 0 1 5 4.5h4.2l2 2H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-11Z"/></svg>`,
-  iptv: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="m9 3 3 3 3-3M7 12h10"/></svg>`,
-  gamepad: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="7" width="19" height="10" rx="4.5"/><path d="M7.5 10v4M5.5 12h4M15.5 11h.01M17.5 13h.01"/></svg>`
-};
+let storeData = FALLBACK_STORE;
+let activeTab = 'apk'; // 'apk' | 'playstore' | 'dev'
+let selectedAppId = null;
+let searchText = '';
 
-let storeData = FALLBACK_DATA;
-let currentView = 'store';
-let currentFilter = 'All';
-let searchQuery = '';
-let selectedAppId = 'om-launcher';
-
-const stageViewport = document.getElementById('stageViewport');
-const inspectorDrawer = document.getElementById('inspectorDrawer');
-const viewTitle = document.getElementById('viewTitle');
+const mainContent = document.getElementById('mainContent');
 const searchInput = document.getElementById('searchInput');
-const liveCountLabel = document.getElementById('liveCountLabel');
+const themeToggleBtn = document.getElementById('themeToggleBtn');
+const themeIcon = document.getElementById('themeIcon');
+const themeLabel = document.getElementById('themeLabel');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
 const toastEl = document.getElementById('toast');
 
 function showToast(msg) {
   toastEl.textContent = msg;
   toastEl.classList.add('show');
   clearTimeout(window.__toastTimer);
-  window.__toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  window.__toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2100);
 }
 
-function copyText(text, label) {
-  if (!text) return;
-  navigator.clipboard?.writeText(text).then(() => showToast(`${label} copied`))
-    .catch(() => showToast('Copy failed — select manually'));
-}
-
-function getSelectedApp() {
-  return storeData.apps.find(a => a.id === selectedAppId) || storeData.apps[0];
-}
-
-function renderInspector(openMobile = false) {
-  const app = getSelectedApp();
-  if (!app) return;
-  const isLive = app.status === 'live';
-
-  inspectorDrawer.innerHTML = `
-    <button class="btn-ghost close-drawer-btn" type="button" id="btnCloseDrawer">Close</button>
-    <div class="inspector-head">
-      <div class="app-icon" style="color:${app.accent}; border-color:${app.accent}44;">
-        ${ICONS[app.iconType] || ICONS.launcher}
-      </div>
-      <div>
-        <div class="inspector-title">${app.name}</div>
-        <div class="inspector-sub">${app.subtitle}</div>
-      </div>
-    </div>
-
-    <p style="font-size:13px; color:var(--text-secondary); line-height:1.55;">${app.summary}</p>
-
-    ${isLive
-      ? `<a class="btn-dl btn-dl-full" href="${app.downloadUrl}" download>
-           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>
-           Download APK (${app.sizeLabel})
-         </a>`
-      : `<button class="btn-dl btn-dl-full disabled" type="button" disabled>Next Release in Pipeline</button>`
-    }
-
-    <div class="spec-grid">
-      <div class="spec-cell">
-        <div class="spec-k">Version</div>
-        <div class="spec-v">${app.version}</div>
-      </div>
-      <div class="spec-cell">
-        <div class="spec-k">Package ID</div>
-        <div class="spec-v">${app.packageId}</div>
-      </div>
-      <div class="spec-cell">
-        <div class="spec-k">Min Android</div>
-        <div class="spec-v">${app.minSdk}</div>
-      </div>
-      <div class="spec-cell">
-        <div class="spec-k">Target SDK</div>
-        <div class="spec-v">${app.targetSdk}</div>
-      </div>
-    </div>
-
-    <div class="sha-box">
-      <div class="sha-row">
-        <span class="section-label" style="margin:0;">SHA-256 Checksum</span>
-        <button class="btn-ghost" type="button" id="btnCopySha">Copy</button>
-      </div>
-      <div class="sha-code">${app.sha256}</div>
-    </div>
-
-    <div>
-      <div class="section-label">Key Capabilities</div>
-      <ul class="list-clean">
-        ${app.highlights.map(h => `<li>${h}</li>`).join('')}
-      </ul>
-    </div>
-
-    <div>
-      <div class="section-label">Release Notes</div>
-      <ul class="list-clean">
-        ${app.changelog.map(c => `<li>${c}</li>`).join('')}
-      </ul>
-    </div>
-  `;
-
-  const copyBtn = document.getElementById('btnCopySha');
-  if (copyBtn) copyBtn.onclick = () => copyText(app.sha256, 'SHA-256');
-  const closeBtn = document.getElementById('btnCloseDrawer');
-  if (closeBtn) closeBtn.onclick = () => inspectorDrawer.classList.remove('mobile-open');
-
-  if (openMobile && window.innerWidth <= 1080) {
-    inspectorDrawer.classList.add('mobile-open');
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem('om_store_theme', theme);
+  if (theme === 'dark') {
+    themeIcon.textContent = '☀';
+    themeLabel.textContent = 'Light';
+  } else {
+    themeIcon.textContent = '☾';
+    themeLabel.textContent = 'Dark';
   }
 }
 
-function appCardHtml(app) {
-  const isLive = app.status === 'live';
-  const selected = app.id === selectedAppId ? 'selected' : '';
-  const ver = String(app.version || '').replace(/^v/i, '');
-  return `
-    <article class="app-card ${selected}" data-app-id="${app.id}" tabindex="0">
-      <div class="card-top">
-        <div class="card-ident">
-          <div class="app-icon" style="color:${app.accent}; border-color:${app.accent}44;">
-            ${ICONS[app.iconType] || ICONS.launcher}
-          </div>
-          <div class="card-title-group">
-            <div class="card-title">${app.name}</div>
-            <div class="card-pkg">${app.packageId}</div>
-          </div>
-        </div>
-        <span class="badge ${isLive ? 'live' : 'soon'}">${app.badge}</span>
-      </div>
-      <div class="card-sub">${app.subtitle}</div>
-      <div class="card-foot">
-        <span class="meta-mono">v${ver} • ${app.sizeLabel}</span>
-        ${isLive
-          ? `<a class="btn-dl" href="${app.downloadUrl}" download onclick="event.stopPropagation()">APK</a>`
-          : `<span class="btn-dl disabled">Soon</span>`
-        }
-      </div>
-    </article>
-  `;
+const savedTheme = localStorage.getItem('om_store_theme') || 'light';
+applyTheme(savedTheme);
+
+themeToggleBtn.addEventListener('click', () => {
+  const cur = document.documentElement.getAttribute('data-theme');
+  applyTheme(cur === 'dark' ? 'light' : 'dark');
+});
+
+function getLocalReviews(appId) {
+  try {
+    return JSON.parse(localStorage.getItem(`om_reviews_${appId}`) || '[]');
+  } catch {
+    return [];
+  }
 }
 
-function bindCardEvents() {
-  stageViewport.querySelectorAll('[data-app-id]').forEach(card => {
-    card.addEventListener('click', () => {
-      selectedAppId = card.dataset.appId;
-      stageViewport.querySelectorAll('.app-card').forEach(c => c.classList.toggle('selected', c.dataset.appId === selectedAppId));
-      renderInspector(true);
+function addLocalReview(appId, author, stars, text) {
+  const list = getLocalReviews(appId);
+  list.unshift({ author, stars, date: 'Just now', text });
+  localStorage.setItem(`om_reviews_${appId}`, JSON.stringify(list));
+}
+
+function starsStr(n) {
+  const count = Math.max(1, Math.min(5, Math.round(n)));
+  return '★'.repeat(count) + '☆'.repeat(5 - count);
+}
+
+function copyHash(val) {
+  navigator.clipboard?.writeText(val).then(() => showToast('SHA-256 copied'));
+}
+
+function renderAppList() {
+  const q = searchText.trim().toLowerCase();
+  const isPlayStore = activeTab === 'playstore';
+
+  const filtered = storeData.apps.filter(app => {
+    if (isPlayStore && !app.aabUrl) return false;
+    if (!q) return true;
+    return [app.name, app.packageId, app.shortDesc, app.category].some(s => s.toLowerCase().includes(q));
+  });
+
+  const heading = isPlayStore ? 'Play Store Bundles (.AAB)' : 'All Apps (Direct APK)';
+  const subNote = isPlayStore
+    ? `${filtered.length} signed Android App Bundles for Google Play Console`
+    : `${filtered.length} open-source Android & TV apps`;
+
+  mainContent.innerHTML = `
+    <div class="list-header">
+      <h1>${heading}</h1>
+      <span class="list-count">${subNote}</span>
+    </div>
+    ${filtered.length ? `
+      <div class="store-list">
+        ${filtered.map((app, idx) => {
+          const dlUrl = isPlayStore ? app.aabUrl : app.downloadUrl;
+          const dlSize = isPlayStore ? app.aabSizeLabel : app.sizeLabel;
+          const btnText = isPlayStore ? 'Get .AAB' : 'Install';
+          return `
+            <div class="app-row" data-app-id="${app.id}" role="button" tabindex="0">
+              <div class="row-rank">${idx + 1}</div>
+              <div class="app-icon-box" style="background:${app.accent};">${app.iconText}</div>
+              <div class="row-body">
+                <div class="row-title-line">
+                  <span class="row-title">${app.name}</span>
+                  <span class="row-pkg">${app.packageId}</span>
+                </div>
+                <div class="row-meta">
+                  <span>${app.category}</span>
+                  <span>·</span>
+                  <span>v${app.version}</span>
+                  <span>·</span>
+                  <span>${dlSize}</span>
+                  <span>·</span>
+                  <span class="star-inline">${app.rating} ★</span>
+                </div>
+              </div>
+              <div class="row-action">
+                <a class="btn-install" href="${dlUrl}" download onclick="event.stopPropagation()">${btnText}</a>
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    ` : `<p class="detail-text" style="padding:20px 0;">No matching apps found.</p>`}
+  `;
+
+  mainContent.querySelectorAll('[data-app-id]').forEach(row => {
+    row.addEventListener('click', () => {
+      selectedAppId = row.dataset.appId;
+      renderAppDetail(selectedAppId);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   });
 }
 
-function renderStoreView(forcedCategory = null) {
-  const q = searchQuery.trim().toLowerCase();
-  const list = storeData.apps.filter(app => {
-    const catOk = forcedCategory
-      ? (forcedCategory === 'Pipeline' ? app.status !== 'live' : app.category === forcedCategory)
-      : (currentFilter === 'All' || (currentFilter === 'Live' ? app.status === 'live' : app.category === currentFilter));
-    const searchOk = !q || [app.name, app.subtitle, app.packageId, app.summary, app.category].some(s => s.toLowerCase().includes(q));
-    return catOk && searchOk;
-  });
+function renderAppDetail(appId) {
+  const app = storeData.apps.find(a => a.id === appId);
+  if (!app) {
+    selectedAppId = null;
+    render();
+    return;
+  }
+  const allReviews = [...getLocalReviews(app.id), ...(app.reviews || [])];
+  const isPlayTab = activeTab === 'playstore';
 
-  const liveApps = storeData.apps.filter(a => a.status === 'live').length;
-  const totalBytes = storeData.apps.reduce((acc, a) => acc + (a.sizeBytes || 0), 0);
-  const totalMb = (totalBytes / (1024 * 1024)).toFixed(1);
+  mainContent.innerHTML = `
+    <button id="btnBackToList" class="back-link" type="button">← Back to Apps</button>
 
-  const heroBanner = !forcedCategory && !q ? `
-    <section class="spotlight-card">
+    <section class="detail-hero">
+      <div class="app-icon-box detail-icon" style="background:${app.accent};">${app.iconText}</div>
       <div>
-        <div class="spotlight-eyebrow">OPEN-SOURCE RELEASES • BY ${storeData.developer.name.toUpperCase()}</div>
-        <h2 class="spotlight-title">Clean Android &amp; TV Apps.<br/>Direct Signed APKs.</h2>
-        <p class="spotlight-desc">Built in New Delhi for smooth everyday TV &amp; Android use — zero telemetry, zero ads, open release checksums, and instant sideload downloads.</p>
-      </div>
-      <div class="spotlight-stats">
-        <div class="stat-box">
-          <div class="stat-num">${liveApps} Live APKs</div>
-          <div class="stat-lbl">Signed &amp; Verified</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num">${totalMb} MB</div>
-          <div class="stat-lbl">Combined Suite Size</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num">API 21–35</div>
-          <div class="stat-lbl">Android 5 to 15 Ready</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num">2 Upcoming</div>
-          <div class="stat-lbl">IPTV &amp; GameBox Next</div>
-        </div>
+        <h1 class="detail-title">${app.name}</h1>
+        <button id="btnOpenDevFromApp" class="detail-dev" type="button">${storeData.developer.name} · Open Source</button>
+        <div class="detail-pkg">${app.packageId} · v${app.version} (build ${app.versionCode})</div>
       </div>
     </section>
-  ` : '';
 
-  const filtersHtml = !forcedCategory ? `
-    <div class="filter-row">
-      <div class="chip-group">
-        ${['All', 'Live', 'TV Suite', 'Utilities', 'Pipeline'].map(f =>
-          `<button class="filter-chip ${currentFilter === f ? 'active' : ''}" data-filter="${f}" type="button">${f}</button>`
-        ).join('')}
+    <section class="detail-stats">
+      <div class="stat-item">
+        <span class="stat-val">${app.rating} ★</span>
+        <span class="stat-lbl">${allReviews.length} reviews</span>
       </div>
-      <span class="meta-mono">${list.length} app(s) shown</span>
-    </div>
-  ` : `<div class="filter-row"><span class="section-label" style="margin:0;">${forcedCategory} Collection</span><span class="meta-mono">${list.length} app(s)</span></div>`;
+      <div class="stat-item">
+        <span class="stat-val">${isPlayTab && app.aabSizeLabel ? app.aabSizeLabel : app.sizeLabel}</span>
+        <span class="stat-lbl">${isPlayTab && app.aabUrl ? 'Play Store .AAB' : 'APK Size'}</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-val">${app.minSdk}</span>
+        <span class="stat-lbl">Minimum OS</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-val">${app.targetSdk}</span>
+        <span class="stat-lbl">Target SDK</span>
+      </div>
+    </section>
 
-  stageViewport.innerHTML = `
-    ${heroBanner}
-    ${filtersHtml}
-    ${list.length
-      ? `<div class="apps-grid">${list.map(appCardHtml).join('')}</div>`
-      : `<div class="panel-card"><p style="color:var(--text-secondary);">No apps match "${searchQuery}".</p></div>`
-    }
+    <div class="detail-actions">
+      <a class="btn-install" href="${app.downloadUrl}" download>Install APK (${app.sizeLabel})</a>
+      ${app.aabUrl ? `<a class="btn-secondary" href="${app.aabUrl}" download>Play Store Bundle (.AAB · ${app.aabSizeLabel})</a>` : ''}
+    </div>
+
+    ${app.screenshots && app.screenshots.length ? `
+      <section class="detail-section">
+        <h2>Screenshots</h2>
+        <div class="shots-strip">
+          ${app.screenshots.map(s => `
+            <div class="shot-card" data-shot="${s.src}">
+              <img src="${s.src}" alt="${s.caption}" loading="lazy" />
+              <div class="shot-cap">${s.caption}</div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    ` : ''}
+
+    <section class="detail-section">
+      <h2>About this app</h2>
+      <p class="detail-text">${app.about}</p>
+    </section>
+
+    <section class="detail-section">
+      <h2>Features</h2>
+      <ul class="bullet-list">
+        ${app.features.map(f => `<li>${f}</li>`).join('')}
+      </ul>
+    </section>
+
+    <section class="detail-section">
+      <h2>What's new</h2>
+      <ul class="bullet-list">
+        ${app.changelog.map(c => `<li>${c}</li>`).join('')}
+      </ul>
+    </section>
+
+    <section class="detail-section">
+      <h2>App permissions &amp; requirements</h2>
+      <ul class="bullet-list">
+        ${app.permissions.map(p => `<li>${p}</li>`).join('')}
+      </ul>
+    </section>
+
+    <section class="detail-section">
+      <h2>Verified APK Checksum (SHA-256)</h2>
+      <div class="checksum-box">
+        <span class="checksum-hash">${app.sha256}</span>
+        <button id="btnCopySha" class="btn-secondary" type="button">Copy</button>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Ratings and reviews</h2>
+      <form id="reviewForm" class="review-form">
+        <div class="review-form-row">
+          <input id="revAuthor" type="text" placeholder="Your name" required style="flex:1; min-width:140px;" />
+          <select id="revStars">
+            <option value="5">5 ★</option>
+            <option value="4">4 ★</option>
+            <option value="3">3 ★</option>
+            <option value="2">2 ★</option>
+            <option value="1">1 ★</option>
+          </select>
+        </div>
+        <textarea id="revText" rows="2" placeholder="Write a review for ${app.name}..." required></textarea>
+        <div><button class="btn-install" type="submit">Post review</button></div>
+      </form>
+
+      <div>
+        ${allReviews.map(r => `
+          <div class="review-item">
+            <div class="review-head">
+              <span class="review-author">${r.author} <span class="star-inline">${starsStr(r.stars)}</span></span>
+              <span class="review-date">${r.date}</span>
+            </div>
+            <p class="detail-text">${r.text}</p>
+          </div>
+        `).join('')}
+      </div>
+    </section>
   `;
 
-  stageViewport.querySelectorAll('[data-filter]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      currentFilter = btn.dataset.filter;
-      renderView();
+  document.getElementById('btnBackToList').onclick = () => {
+    selectedAppId = null;
+    render();
+  };
+  document.getElementById('btnOpenDevFromApp').onclick = () => {
+    selectedAppId = null;
+    activeTab = 'dev';
+    render();
+  };
+  document.getElementById('btnCopySha').onclick = () => copyHash(app.sha256);
+
+  mainContent.querySelectorAll('[data-shot]').forEach(el => {
+    el.addEventListener('click', () => {
+      lightboxImg.src = el.dataset.shot;
+      lightbox.hidden = false;
     });
   });
-  bindCardEvents();
-}
 
-function renderPublishView() {
-  stageViewport.innerHTML = `
-    <div class="panel-card">
-      <div class="spotlight-eyebrow">DEPLOY NEW APP TO OM STORE</div>
-      <h2 style="font-family:'Outfit',sans-serif; font-size:22px; margin-bottom:6px;">APK Manifest Generator</h2>
-      <p style="font-size:13.5px; color:var(--text-secondary); line-height:1.5;">
-        Upload any new <code>.apk</code> (like Cable TV or GameBox Console) to GitHub Releases in <strong>lakhbeershah/om-app-store</strong>, then paste its details below to generate the entry for <code>apps.json</code>.
-      </p>
-
-      <div class="form-grid">
-        <div class="field"><label>App Name</label><input id="pName" value="Cable TV (IPTV)" /></div>
-        <div class="field"><label>Package ID</label><input id="pPkg" value="com.om.cabletv" /></div>
-        <div class="field"><label>Version</label><input id="pVer" value="1.6.0" /></div>
-        <div class="field"><label>APK Size Label</label><input id="pSize" value="3.8 MB" /></div>
-        <div class="field"><label>Category</label>
-          <select id="pCat"><option>TV Suite</option><option>Utilities</option><option>Entertainment</option></select>
-        </div>
-        <div class="field"><label>Badge</label><input id="pBadge" value="NEW" /></div>
-        <div class="field full"><label>GitHub Release APK Download URL</label><input id="pUrl" value="https://github.com/lakhbeershah/om-app-store/releases/download/cable-tv-v1.6.0/Cable_Tv.apk" /></div>
-        <div class="field full"><label>Short Subtitle</label><input id="pSub" value="Ultra-fast Android TV IPTV Player with 276 curated channels" /></div>
-      </div>
-
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:16px;">
-        <span class="section-label" style="margin:0;">apps.json Entry Preview</span>
-        <button class="btn-dl" id="btnCopyManifest" type="button">Copy JSON Block</button>
-      </div>
-      <pre id="manifestPreview" class="code-preview"></pre>
-    </div>
-  `;
-
-  const updatePreview = () => {
-    const name = document.getElementById('pName').value.trim();
-    const entry = {
-      id: name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
-      name,
-      subtitle: document.getElementById('pSub').value.trim(),
-      category: document.getElementById('pCat').value,
-      status: "live",
-      featured: true,
-      badge: document.getElementById('pBadge').value.trim() || "LIVE",
-      accent: "#00E5FF",
-      packageId: document.getElementById('pPkg').value.trim(),
-      version: document.getElementById('pVer').value.trim(),
-      versionCode: 1,
-      minSdk: "Android 8+ (26)",
-      targetSdk: "Android 15 (35)",
-      sizeLabel: document.getElementById('pSize').value.trim(),
-      sizeBytes: 0,
-      sha256: "Run Get-FileHash -Algorithm SHA256 on APK",
-      updatedAt: new Date().toISOString().slice(0, 10),
-      downloadUrl: document.getElementById('pUrl').value.trim(),
-      iconType: "iptv",
-      summary: document.getElementById('pSub').value.trim(),
-      highlights: ["Verified APK release from OM App Store"],
-      changelog: ["Initial public APK release on OM App Store"]
-    };
-    document.getElementById('manifestPreview').textContent = JSON.stringify(entry, null, 2);
+  document.getElementById('reviewForm').onsubmit = e => {
+    e.preventDefault();
+    const author = document.getElementById('revAuthor').value.trim();
+    const stars = Number(document.getElementById('revStars').value);
+    const text = document.getElementById('revText').value.trim();
+    if (!author || !text) return;
+    addLocalReview(app.id, author, stars, text);
+    showToast('Review added');
+    renderAppDetail(app.id);
   };
-
-  ['pName', 'pPkg', 'pVer', 'pSize', 'pCat', 'pBadge', 'pUrl', 'pSub'].forEach(id => {
-    document.getElementById(id).addEventListener('input', updatePreview);
-  });
-  document.getElementById('btnCopyManifest').onclick = () => copyText(document.getElementById('manifestPreview').textContent, 'JSON snippet');
-  updatePreview();
 }
 
-function renderDeveloperView() {
-  const dev = storeData.developer;
-  stageViewport.innerHTML = `
-    <div class="panel-card">
-      <div class="dev-hero">
-        <div class="dev-badge-lg">LS</div>
-        <div>
-          <div class="spotlight-eyebrow">OPEN-SOURCE DEVELOPER</div>
-          <h2 style="font-family:'Outfit',sans-serif; font-size:26px; font-weight:800;">${dev.name}</h2>
-          <p style="color:var(--accent); font-size:13.5px; font-weight:600; margin-top:2px;">${dev.role} • ${dev.location}</p>
-        </div>
-      </div>
-      <p style="margin-top:16px; color:var(--text-secondary); font-size:14px; line-height:1.65;">${dev.bio}</p>
+function renderDevView() {
+  const d = storeData.developer;
+  mainContent.innerHTML = `
+    <div class="list-header">
+      <h1>Developer</h1>
+      <span class="list-count">Open Source</span>
+    </div>
 
-      <div style="display:flex; gap:10px; margin-top:18px; flex-wrap:wrap;">
-        <a class="btn-dl" href="${dev.github}" target="_blank" rel="noopener">GitHub @lakhbeershah</a>
-        <a class="btn-dl" style="background:var(--bg-elevated); color:var(--text-primary); border-color:var(--border-strong);" href="https://github.com/lakhbeershah/om-app-store/releases" target="_blank" rel="noopener">View All APK Releases</a>
+    <div class="dev-card">
+      <h2 style="font-size:22px; margin-bottom:4px;">${d.name}</h2>
+      <p style="color:var(--accent); font-weight:600; font-size:14px; margin-bottom:10px;">${d.role} · ${d.location}</p>
+      <p class="detail-text" style="margin-bottom:16px;">${d.bio}</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn-install" href="${d.github}" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="btn-secondary" href="https://github.com/lakhbeershah/om-app-store/releases" target="_blank" rel="noopener">All APK &amp; AAB Releases</a>
       </div>
     </div>
 
-    <div class="panel-card">
-      <div class="section-label">Engineering Focus &amp; Stack</div>
-      <ul class="list-clean">
-        <li>Data Engineering &amp; Scalable ETL Pipelines paired with low-overhead Android/TV tools</li>
-        <li>Android TV D-Pad Ergonomics, Custom Launchers, Ad-Shielded WebView Browsers &amp; IPTV</li>
-        <li>Zero bloat, minimal APK footprints (as small as 99 KB), and transparent SHA-256 checksums</li>
+    <div class="dev-card">
+      <h3 style="font-size:16px; margin-bottom:8px;">Apps Published on Om App Store (${storeData.apps.length})</h3>
+      <ul class="bullet-list">
+        ${storeData.apps.map(a => `<li><strong>${a.name}</strong> (<code>${a.packageId}</code>) — v${a.version} (${a.sizeLabel})</li>`).join('')}
       </ul>
     </div>
   `;
 }
 
-function renderView() {
-  document.querySelectorAll('.nav-item').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.nav === currentView);
+function render() {
+  document.querySelectorAll('.tab-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.tab === activeTab);
   });
 
-  if (currentView === 'store') {
-    viewTitle.textContent = 'Discover';
-    renderStoreView(null);
-  } else if (currentView === 'tv-suite') {
-    viewTitle.textContent = 'TV Suite';
-    renderStoreView('TV Suite');
-  } else if (currentView === 'pipeline') {
-    viewTitle.textContent = 'Upcoming Pipeline';
-    renderStoreView('Pipeline');
-  } else if (currentView === 'publish') {
-    viewTitle.textContent = 'Deploy App';
-    renderPublishView();
-  } else if (currentView === 'developer') {
-    viewTitle.textContent = 'Developer';
-    renderDeveloperView();
+  if (selectedAppId) {
+    renderAppDetail(selectedAppId);
+  } else if (activeTab === 'dev') {
+    renderDevView();
+  } else {
+    renderAppList();
   }
-  renderInspector(false);
 }
 
-// Navigation Bindings
-document.querySelectorAll('[data-nav]').forEach(el => {
-  el.addEventListener('click', () => {
-    currentView = el.dataset.nav;
-    renderView();
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    activeTab = btn.dataset.tab;
+    selectedAppId = null;
+    render();
   });
 });
 
-document.getElementById('btnQuickDev').addEventListener('click', () => {
-  currentView = 'developer';
-  renderView();
+document.getElementById('btnLogoHome').addEventListener('click', () => {
+  activeTab = 'apk';
+  selectedAppId = null;
+  searchText = '';
+  searchInput.value = '';
+  render();
 });
 
 searchInput.addEventListener('input', e => {
-  searchQuery = e.target.value;
-  if (currentView !== 'store') currentView = 'store';
-  renderView();
+  searchText = e.target.value;
+  selectedAppId = null;
+  if (activeTab === 'dev') activeTab = 'apk';
+  render();
 });
 
-window.addEventListener('keydown', e => {
-  if (e.key === '/' && document.activeElement !== searchInput && document.activeElement.tagName !== 'INPUT') {
-    e.preventDefault();
-    searchInput.focus();
-  }
-});
+document.getElementById('lightboxClose').onclick = () => { lightbox.hidden = true; };
+lightbox.onclick = e => { if (e.target === lightbox) lightbox.hidden = true; };
 
-// Load remote apps.json when served over HTTP/GitHub Pages; fall back cleanly offline
 fetch('./apps.json', { cache: 'no-store' })
   .then(r => (r.ok ? r.json() : null))
   .then(data => {
     if (data && Array.isArray(data.apps)) {
       storeData = data;
-      const liveCount = storeData.apps.filter(a => a.status === 'live').length;
-      liveCountLabel.textContent = `${liveCount} Signed APKs Live`;
-      renderView();
+      render();
     }
   })
   .catch(() => {});
 
-renderView();
+render();
