@@ -1,0 +1,174 @@
+{
+  "storeName": "OM",
+  "storeFullName": "Om App Store",
+  "tagline": "Open-Source Android & TV App Distribution",
+  "developer": {
+    "name": "Lanbir Shah",
+    "role": "Data Engineer & Open-Source App Developer",
+    "location": "New Delhi, India",
+    "github": "https://github.com/lakhbeershah",
+    "bio": "Data Engineer by profession, indie Android & Android TV developer by passion. Building fast, zero-bloat, privacy-respecting open-source tools and entertainment apps designed for everyday life."
+  },
+  "apps": [
+    {
+      "id": "om-launcher",
+      "name": "Om Launcher",
+      "subtitle": "Minimalist Ad-Free Android TV Home & Screensaver Studio",
+      "category": "TV Suite",
+      "status": "live",
+      "featured": true,
+      "badge": "FLAGSHIP",
+      "accent": "#00E5FF",
+      "packageId": "com.om.tvlauncher",
+      "version": "3.0",
+      "versionCode": 9,
+      "minSdk": "Android 8.0 (API 26)",
+      "targetSdk": "Android 15 (API 35)",
+      "sizeLabel": "36.8 MB",
+      "sizeBytes": 38608549,
+      "sha256": "258B4F8101271430D4B6122FE5EEBDC6C1E4559E1E863757303C301CFD8E3CBD",
+      "updatedAt": "2026-12-04",
+      "downloadUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmLauncher-release.apk",
+      "iconType": "launcher",
+      "summary": "Zero-bloat Android TV home replacement featuring Control Center, Studio customization, Google Photos Ambient screensaver sync, unified clock controls, and smooth D-pad dock navigation.",
+      "highlights": [
+        "100% Ad-Free Home Experience with Control Center & Studio",
+        "Ambient Photo Screensaver with Unified Clock & Date Controls",
+        "Dedicated Permissions & Default Home Manager built right in",
+        "Zero-lag D-Pad navigation with focus memory across dock cards"
+      ],
+      "changelog": [
+        "Added breathing glow indicator on top-left Control Center selection",
+        "Built 3-tab Studio (Layout, Clock & System, Permissions) & 2-tab Screensaver setup",
+        "Fixed Bluetooth device discovery runtime permissions on Android 12–15 TVs",
+        "Tightened dock collapse layout and exact UP/DOWN focus recall"
+      ]
+    },
+    {
+      "id": "om-browser",
+      "name": "Om Browser",
+      "subtitle": "TV-First Web Browser with AdShield & PIN-Locked Private Vault",
+      "category": "TV Suite",
+      "status": "live",
+      "featured": true,
+      "badge": "UPDATED",
+      "accent": "#10B981",
+      "packageId": "com.om.tvbrowser",
+      "version": "2.0.0",
+      "versionCode": 2,
+      "minSdk": "Android 8.0 (API 26)",
+      "targetSdk": "Android 15 (API 35)",
+      "sizeLabel": "577 KB",
+      "sizeBytes": 590489,
+      "sha256": "30AE1E09F38FA2B3F8408A8C6BC0DC00C5481D6FF64CE02FB8B6152863877E86",
+      "updatedAt": "2026-12-04",
+      "downloadUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmBrowser-release.apk",
+      "iconType": "browser",
+      "summary": "Ultra-lightweight TV browser built for remote controls. Features virtual mouse cursor, persistent D-pad navigator, Movie mode, aggressive Popup/Ad/In-Video Shield with Quick Menu toggle, and an isolated 4-tab PIN Private Vault.",
+      "highlights": [
+        "3 Remote Control Modes: Smooth Mouse, Persistent D-Pad & Movie Mode",
+        "Toggleable AdBlock, Popunder Neutralizer & In-Video Ad Skipper",
+        "Secret 8-Key Private PIN Vault with 4 persistent tabs & isolated history",
+        "1080p Hardware H.264 playback optimization & zero-lag cursor overlay"
+      ],
+      "changelog": [
+        "Added Private PIN Vault triggered by UP, UP, DOWN, DOWN, LEFT, LEFT, RIGHT, RIGHT",
+        "Added Quick Menu AdBlock ON/OFF toggle with enhanced popup & VAST shield",
+        "Fixed Vault top-bar Mouse focus trap and persistent D-Pad across pages",
+        "Auto-reverts Movie Mode to Mouse on video exit & optimized 1080p buffering"
+      ]
+    },
+    {
+      "id": "om-file-manager",
+      "name": "Om File Manager",
+      "subtitle": "100 KB TV Storage Explorer, APK Installer & Wi-Fi File Transfer",
+      "category": "Utilities",
+      "status": "live",
+      "featured": false,
+      "badge": "TINY 100 KB",
+      "accent": "#F59E0B",
+      "packageId": "com.om.tvfilebox",
+      "version": "2.0.0",
+      "versionCode": 11,
+      "minSdk": "Android 5.0 (API 21)",
+      "targetSdk": "Android 15 (API 35)",
+      "sizeLabel": "99 KB",
+      "sizeBytes": 100885,
+      "sha256": "1035B7251A7DE1AD5871143018223A72BF8BA2EE33ED8B506745159FE1753F3D",
+      "updatedAt": "2026-12-04",
+      "downloadUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmFileManager-release.apk",
+      "iconType": "files",
+      "summary": "Pocket-sized Android TV file explorer with built-in HTTP Wi-Fi Transfer server, storage analyzer, and seamless APK sideloader.",
+      "highlights": [
+        "Just 99 KB APK with zero background telemetry or ads",
+        "Built-in Wi-Fi Transfer Server to send APKs & media from phone/PC",
+        "Storage Breakdown Analysis & Category File Browser",
+        "Full Android 5 to Android 15 (API 21–35) TV & Mobile compatibility"
+      ],
+      "changelog": [
+        "Rebranded to Om File Manager (com.om.tvfilebox)",
+        "Verified Wi-Fi transfer, storage analyzer & direct APK install on Android 14/15 TVs"
+      ]
+    },
+    {
+      "id": "cable-tv-iptv",
+      "name": "Cable TV (IPTV)",
+      "subtitle": "Ultra-Fast Live IPTV Player with Curated Channels & Live EPG",
+      "category": "Pipeline",
+      "status": "coming_soon",
+      "featured": false,
+      "badge": "NEXT DEPLOY",
+      "accent": "#38BDF8",
+      "packageId": "com.om.cabletv",
+      "version": "v1.6.0 (Pipeline)",
+      "versionCode": 16,
+      "minSdk": "Android 8.0 (API 26)",
+      "targetSdk": "Android 15 (API 35)",
+      "sizeLabel": "Coming to OM",
+      "sizeBytes": 0,
+      "sha256": "Pending Om App Store Release Upload",
+      "updatedAt": "Pipeline",
+      "downloadUrl": "",
+      "iconType": "iptv",
+      "summary": "High-speed Android TV IPTV player with 276 curated channels, unified auto-shifting EPG, zero-buffer playback, and Delhi AQI/Clock HUD overlay.",
+      "highlights": [
+        "60fps Smooth Channel Scrolling & Instant Category Jump",
+        "Unified EPG Auto-Shift & Live Quality Badges",
+        "Clock & Live Weather/AQI HUD built for TV viewing"
+      ],
+      "changelog": [
+        "Scheduled for direct APK deployment on Om App Store"
+      ]
+    },
+    {
+      "id": "gamebox-console",
+      "name": "GameBox Console",
+      "subtitle": "Retro NES Emulator Game Console Built for TV Remotes & Gamepads",
+      "category": "Pipeline",
+      "status": "coming_soon",
+      "featured": false,
+      "badge": "NEXT DEPLOY",
+      "accent": "#FB7185",
+      "packageId": "com.gamebox.nes",
+      "version": "v1.1.0 (Pipeline)",
+      "versionCode": 11,
+      "minSdk": "Android 8.0 (API 26)",
+      "targetSdk": "Android 15 (API 35)",
+      "sizeLabel": "Coming to OM",
+      "sizeBytes": 0,
+      "sha256": "Pending Om App Store Release Upload",
+      "updatedAt": "Pipeline",
+      "downloadUrl": "",
+      "iconType": "gamepad",
+      "summary": "Plug-and-play retro game console for Android TV with curated ROM library, dual-controller support, instant save/resume, and Couch-friendly D-pad/Gamepad UI.",
+      "highlights": [
+        "120+ Ready-to-Play Retro Titles & Curated Favorites Tab",
+        "Dual P1/P2 Gamepad & TV Remote Input Support",
+        "Zero-setup instant ROM launching on Android TV"
+      ],
+      "changelog": [
+        "Scheduled for direct APK deployment on Om App Store"
+      ]
+    }
+  ]
+}
