@@ -3,25 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Om App Store — Open-Source Apps by Lanbir Shah</title>
-  <meta name="description" content="Om App Store by Lanbir Shah (Delhi). Simple open-source Android & Android TV app store with APK downloads and Play Store AAB bundles." />
+  <title>Om App Store — Open-Source &amp; Play Store Editions by Lanbir Shah</title>
+  <meta name="description" content="Om App Store by Lanbir Shah (Data Engineer, New Delhi, India). Download Open-Source APKs and Clean Play Store APK + AAB bundles for Android & Android TV." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="header">
     <div class="container header-inner">
-      <button id="btnLogoHome" class="brand" type="button">
-        <span class="brand-badge">OM</span>
-        <span class="brand-name">Om App Store</span>
+      <button id="btnLogoHome" class="brand" type="button" aria-label="Om App Store Home">
+        <span class="brand-badge-3d">OM</span>
+        <span class="brand-text-wrap">
+          <span class="brand-name">Om App Store</span>
+          <span class="brand-origin">🇮🇳 Made in India</span>
+        </span>
       </button>
 
-      <nav class="tabs" aria-label="Store sections">
-        <button class="tab-btn active" data-tab="apk" type="button">Apps (APK)</button>
-        <button class="tab-btn" data-tab="playstore" type="button">Play Store (.AAB)</button>
-        <button class="tab-btn" data-tab="dev" type="button">Developer</button>
+      <nav class="tabs" aria-label="App Editions">
+        <button class="tab-btn active" data-tab="opensource" type="button">
+          Open-Source Apps <span class="tab-count">5</span>
+        </button>
+        <button class="tab-btn" data-tab="playstore" type="button">
+          Play Store Apps <span class="tab-count">5</span>
+        </button>
       </nav>
 
       <div class="header-right">
@@ -30,25 +36,58 @@
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" />
           </svg>
-          <input id="searchInput" type="search" placeholder="Search apps or com.om..." autocomplete="off" />
+          <input id="searchInput" type="search" placeholder="Search apps or packages..." autocomplete="off" />
+          <kbd>/</kbd>
         </label>
 
-        <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Toggle Light or Dark theme">
-          <span id="themeIcon"></span>
+        <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Switch Light or Dark theme">
+          <span id="themeIcon">☾</span>
           <span id="themeLabel">Dark</span>
         </button>
       </div>
     </div>
   </header>
 
-  <main id="mainContent" class="container main-content">
-    <!-- List view or Detail view rendered dynamically by app.js -->
-  </main>
+  <main id="mainContent" class="container main-content"></main>
+
+  <footer class="footer container">
+    <div class="footer-tricolor"></div>
+    <div class="footer-card">
+      <div class="footer-left">
+        <div class="footer-brand">
+          <span class="brand-badge-3d sm">OM</span>
+          <div>
+            <div class="footer-title">Built with ❤️ in New Delhi, India 🇮🇳</div>
+            <div class="footer-sub">Crafted by <strong>Lanbir Shah</strong> · Data Engineer &amp; Indie Android Developer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <button class="footer-link-btn" data-modal="about" type="button">About Us</button>
+        <button class="footer-link-btn" data-modal="contact" type="button">Contact Us</button>
+        <button class="footer-link-btn" data-modal="privacy" type="button">Privacy Policy</button>
+        <button class="footer-link-btn" data-modal="terms" type="button">Terms &amp; License</button>
+        <a class="footer-link-btn" href="https://github.com/lakhbeershah/om-app-store" target="_blank" rel="noopener">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </footer>
 
   <!-- Screenshot Lightbox -->
   <div id="lightbox" class="lightbox" hidden>
     <button id="lightboxClose" class="lightbox-close" type="button">Close</button>
     <img id="lightboxImg" src="" alt="App screenshot preview" />
+  </div>
+
+  <!-- Info Modal (About Us / Contact Us / Privacy Policy / Terms) -->
+  <div id="infoModal" class="info-modal" hidden>
+    <div class="info-dialog" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
+      <div class="info-dialog-head">
+        <h2 id="infoModalTitle">Info</h2>
+        <button id="infoModalClose" class="btn-secondary" type="button">Close</button>
+      </div>
+      <div id="infoModalBody" class="info-dialog-body"></div>
+    </div>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
