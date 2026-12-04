@@ -26,7 +26,7 @@ const FALLBACK_STORE = {
       downloadUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmLauncher-release.apk",
       aabUrl: "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v1/OmLauncher-release.aab",
       aabSizeLabel: "18.5 MB",
-      aabSha256": "3722FEB1E99D3A4E68311E5773BA18B80E9F71882ACC7D614351E609C329E099",
+      aabSha256: "3722FEB1E99D3A4E68311E5773BA18B80E9F71882ACC7D614351E609C329E099",
       sha256: "258B4F8101271430D4B6122FE5EEBDC6C1E4559E1E863757303C301CFD8E3CBD",
       shortDesc: "Clean, ad-free Android TV home launcher with Control Center, Studio customization & Photo Screensaver.",
       about: "Om Launcher replaces cluttered Android TV stock home screens with a clean, fast wallpaper-and-dock interface. Includes a Control Center, 3-tab Studio (Layout, Clock & System, Permissions), Ambient photo screensaver sync, and D-pad focus memory built for 1 GB–4 GB TV boxes.",
@@ -61,7 +61,7 @@ const FALLBACK_STORE = {
       version: "2.0.0",
       versionCode: 2,
       minSdk: "Android 8.0+",
-      targetSdk": "Android 15 (API 35)",
+      targetSdk: "Android 15 (API 35)",
       sizeLabel: "577 KB",
       rating: "4.9",
       reviewsCount: "38",
@@ -137,7 +137,7 @@ const FALLBACK_STORE = {
       ],
       screenshots: [
         { src: "screenshots/files-home.png", caption: "Storage Dashboard & Wi-Fi QR Transfer" },
-        { src: "screenshots/files-browse.png", "caption": "Dual-Pane Folder Explorer" }
+        { src: "screenshots/files-browse.png", caption: "Dual-Pane Folder Explorer" }
       ],
       reviews: [
         { author: "Deepak Nair", stars: 5, date: "Dec 2026", text: "99 KB and transfers APKs from phone browser in seconds." }
