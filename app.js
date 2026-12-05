@@ -81,7 +81,7 @@
     'hello-tv-file-manager': 'assets/icons/hello-file-manager.png',
     'hello-file-manager': 'assets/icons/hello-file-manager.png',
     'hello-tv': 'assets/icons/hello-tv.png',
-    'hello-gamebox': 'assets/icons/hello-gamebox.png',
+    'hello-gamebox': 'assets/icons/hello-gamebox.png?v=6121',
   };
 
   function appIconUrl(app) {

@@ -11,15 +11,14 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "6.12.0",
-    "versionCode": 261206020,
-    "apkSize": "3.94 MB",
-    "apkSha256": "B6B6EEC854992755E5DE230F7ACE435294CBABEE7E06D14307BC54A56D329193",
+    "versionName": "6.12.1",
+    "versionCode": 261206030,
+    "apkSize": "3.90 MB",
+    "apkSha256": "C91275BED84AED8C46D0689C3DE837D56DD274637F4AAA386D6FF49BFC7F76E7",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
     "changelog": [
-      "Low-energy Auto-Update Engine with Settings ON/OFF toggle, Battery Saver pause, Doze-friendly scheduling, and HTTP 304 checks",
-      "Strict 1-by-1 Sequential FIFO Install Queue across both background auto-updates and manual Update All / Update Selected",
-      "Self-update automatically queued last so companion apps finish cleanly"
+      "v6.12.1: Updated Hello Gamebox card icon inside Store to the finalized centered white Gamepad",
+      "Low-energy Auto-Update Engine + strict 1-by-1 Sequential FIFO Install Queue"
     ]
   },
   "apps": [
@@ -69,12 +68,12 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "6.12.0",
-        "versionCode": 261206020,
+        "version": "6.12.1",
+        "versionCode": 261206030,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "3.94 MB",
-        "apkSha256": "B6B6EEC854992755E5DE230F7ACE435294CBABEE7E06D14307BC54A56D329193",
+        "apkSize": "3.90 MB",
+        "apkSha256": "C91275BED84AED8C46D0689C3DE837D56DD274637F4AAA386D6FF49BFC7F76E7",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Open Source Hello Studio app.",
@@ -85,12 +84,22 @@
           "In-place package updates preserving all app data and user settings"
         ],
         "changelog": [
-          "Low-energy Auto-Update Engine with Settings ON/OFF toggle, Battery Saver pause, Doze-friendly scheduling, and HTTP 304 checks",
-          "Strict 1-by-1 Sequential FIFO Install Queue across both background auto-updates and manual Update All / Update Selected",
-          "Self-update automatically queued last so companion apps finish cleanly"
+          "v6.12.1: Updated Hello Gamebox card icon inside Store to the finalized centered white Gamepad",
+          "Low-energy Auto-Update Engine + strict 1-by-1 Sequential FIFO Install Queue"
         ]
       },
       "versionHistory": [
+        {
+          "version": "6.12.1",
+          "versionCode": 261206030,
+          "releaseDate": "2026-12-06 01:34 IST",
+          "apkFileName": "HelloAppStore-6.12.0.apk",
+          "apkSize": "3.90 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
+          "changes": [
+            "v6.12.1: Updated Hello Gamebox card icon inside Store to the finalized centered white Gamepad"
+          ]
+        },
         {
           "version": "6.12.0",
           "versionCode": 261206020,
