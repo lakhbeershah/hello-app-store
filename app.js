@@ -296,7 +296,7 @@
 
       <div class="detail-section">
         <h3>About ${esc(app.name)}</h3>
-        <p style="margin:0;color:#CBD5E1;font-size:0.9rem;">${esc(ed?.about || ed?.shortDesc || '')}</p>
+        <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">${esc(ed?.about || ed?.shortDesc || '')}</p>
         ${ed?.apkSha256 ? `
           <div style="margin-top:12px;">
             <span class="muted-sm">Open Source APK SHA-256 Checksum</span>
@@ -353,7 +353,7 @@
   }
 
   function openLegal(type) {
-    const dev = state.catalog?.developer || { name: 'Lanbir Shah', github: 'https://github.com/lakhbeershah', location: 'New Delhi, India' };
+    const dev = state.catalog?.developer || { name: 'Lakhbeer Shah', github: 'https://github.com/lakhbeershah', location: 'New Delhi, India' };
     const su = state.catalog?.storeSelfUpdate;
     const cert = state.catalog?.apps?.[0]?.opensource?.signingCertSha256 || '51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B';
     const map = {
@@ -364,7 +364,7 @@
           <p>Installing the native store app provides instant real-time update popups whenever a new build deploys, plus 1-tap Open &amp; Delete management.</p>
           <p class="muted-sm">Signing Certificate SHA-256:</p>
           <div class="checksum-box">${esc(cert)}</div>
-          <p style="margin-top:12px;">Repository: <a href="https://github.com/lakhbeershah/hello-app-store" target="_blank" rel="noopener" style="color:#34D399">github.com/lakhbeershah/hello-app-store ↗</a></p>
+          <p style="margin-top:12px;">Repository: <a href="https://github.com/lakhbeershah/hello-app-store" target="_blank" rel="noopener" style="color:var(--emerald);font-weight:600">github.com/lakhbeershah/hello-app-store ↗</a></p>
           ${(() => {
             const selfApp = (state.catalog?.apps || []).find((a) => a.id === 'hello-app-store');
             const vhs = selfApp?.versionHistory || [];
@@ -392,7 +392,7 @@
         html: `
           <p><strong>${esc(dev.name)}</strong> — ${esc(dev.role || 'Data Engineer & App Developer')}</p>
           <p>Location: ${esc(dev.location)}</p>
-          <p>GitHub: <a href="${esc(dev.github)}" target="_blank" rel="noopener" style="color:#34D399">${esc(dev.github)}</a></p>
+          <p>GitHub: <a href="${esc(dev.github)}" target="_blank" rel="noopener" style="color:var(--emerald);font-weight:600">${esc(dev.github)}</a></p>
         `,
       },
       privacy: {

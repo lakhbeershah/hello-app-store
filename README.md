@@ -1,6 +1,6 @@
 # Hello App Store
 
-Official distribution hub for lightweight, ad-free **Android & Android TV** software crafted in **New Delhi, India** by **Lanbir Shah (Data Engineer)**.
+Official distribution hub for lightweight, ad-free **Android & Android TV** software crafted in **New Delhi, India** by **Lakhbeer Shah (Data Engineer)**.
 
 ## Live Storefront
 - Hosted on GitHub Pages: **https://lakhbeershah.github.io/hello-app-store/**

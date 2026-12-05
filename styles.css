@@ -26,24 +26,68 @@ html[data-theme="light"] {
   --bg-elev: #FFFFFF;
   --card: #FFFFFF;
   --card-hover: #F8FAFC;
-  --border: rgba(15, 23, 42, 0.12);
-  --border-strong: rgba(15, 23, 42, 0.24);
+  --border: rgba(15, 23, 42, 0.14);
+  --border-strong: rgba(15, 23, 42, 0.28);
   --text: #0F172A;
   --text-muted: #475569;
   --text-dim: #64748B;
-  --emerald: #059669;
-  --emerald-dark: #047857;
-  --emerald-soft: rgba(5, 150, 105, 0.12);
-  --amber: #D97706;
-  --amber-soft: rgba(217, 119, 6, 0.12);
+  --emerald: #047857;
+  --emerald-dark: #065F46;
+  --emerald-soft: rgba(4, 120, 87, 0.12);
+  --amber: #B45309;
+  --amber-soft: rgba(217, 119, 6, 0.16);
 }
 
 html[data-theme="light"] .topbar {
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+html[data-theme="light"] .filter-pill.active {
+  background: #047857;
+  border-color: #047857;
+  color: #FFFFFF;
 }
 
 html[data-theme="light"] .spotlight-banner {
-  background: linear-gradient(135deg, #ECFDF5, #EFF6FF);
+  background: linear-gradient(135deg, #ECFDF5 0%, #FFFFFF 55%, #FFFBEB 100%);
+  border-color: rgba(4, 120, 87, 0.28);
+}
+
+html[data-theme="light"] .spotlight-badge,
+html[data-theme="light"] .pill-mini,
+html[data-theme="light"] .ed-tab.active {
+  color: #047857;
+}
+
+html[data-theme="light"] .ed-tab.active {
+  background: rgba(4, 120, 87, 0.12);
+  border-color: rgba(4, 120, 87, 0.40);
+}
+
+html[data-theme="light"] .btn-emerald {
+  background: linear-gradient(135deg, #059669, #047857);
+  color: #FFFFFF;
+}
+
+html[data-theme="light"] .btn-amber-ghost {
+  background: #FEF3C7;
+  color: #92400E;
+  border-color: rgba(180, 83, 9, 0.42);
+}
+
+html[data-theme="light"] .status-strip {
+  background: #FEF3C7;
+  border-color: rgba(180, 83, 9, 0.36);
+}
+
+html[data-theme="light"] .status-left {
+  color: #78350F;
+  font-weight: 600;
+}
+
+html[data-theme="light"] .status-icon {
+  background: #047857;
+  color: #FFFFFF;
 }
 
 html[data-theme="light"] .spotlight-banner p,
@@ -52,17 +96,30 @@ html[data-theme="light"] .card-desc {
 }
 
 html[data-theme="light"] .card-versions .ver-latest {
-  color: #059669;
+  color: #047857;
+}
+
+html[data-theme="light"] .verified-dot {
+  background: rgba(4, 120, 87, 0.14);
+  color: #047857;
 }
 
 html[data-theme="light"] .tag-pill {
   background: #F1F5F9;
+  border-color: rgba(15, 23, 42, 0.14);
   color: #334155;
 }
 
 html[data-theme="light"] .tag-pill.video {
-  background: rgba(217, 119, 6, 0.12);
-  color: #B45309;
+  background: #FEF3C7;
+  border-color: rgba(180, 83, 9, 0.42);
+  color: #92400E;
+  font-weight: 600;
+}
+
+html[data-theme="light"] .btn-act-amber {
+  background: #F59E0B;
+  color: #1A1200;
 }
 
 html[data-theme="light"] .btn-act-secondary,
@@ -72,11 +129,24 @@ html[data-theme="light"] .btn-secondary-sm {
   color: #0F172A;
 }
 
+html[data-theme="light"] .btn-act-secondary:hover,
+html[data-theme="light"] .btn-act-icon:hover,
+html[data-theme="light"] .sort-opt:hover {
+  background: #CBD5E1;
+  color: #0F172A;
+}
+
+html[data-theme="light"] .modal-backdrop {
+  background: rgba(15, 23, 42, 0.56);
+}
+
 html[data-theme="light"] .dropdown-menu,
 html[data-theme="light"] .modal-card {
   background: #FFFFFF;
 }
 
+html[data-theme="light"] .modal-header h2,
+html[data-theme="light"] .modal-header h3,
 html[data-theme="light"] .detail-section h3 {
   color: #0F172A;
 }
@@ -86,13 +156,31 @@ html[data-theme="light"] .checksum-box {
   color: #047857;
 }
 
+html[data-theme="light"] .history-card.latest {
+  background: #F0FDF4;
+  border-color: rgba(4, 120, 87, 0.40);
+}
+
 html[data-theme="light"] .btn-mini-apk {
   color: #1D4ED8;
-  background: rgba(37, 99, 235, 0.1);
+  background: rgba(37, 99, 235, 0.12);
+  border-color: rgba(37, 99, 235, 0.35);
 }
 
 html[data-theme="light"] .toast {
+  background: #047857;
   color: #FFFFFF;
+}
+
+html[data-theme="light"] a:focus,
+html[data-theme="light"] button:focus,
+html[data-theme="light"] input:focus,
+html[data-theme="light"] [tabindex]:focus,
+html[data-theme="light"] a:focus-visible,
+html[data-theme="light"] button:focus-visible,
+html[data-theme="light"] .tv-focused {
+  outline: 3px solid #0284C7 !important;
+  box-shadow: 0 0 0 6px rgba(2, 132, 199, 0.25), 0 8px 20px rgba(15, 23, 42, 0.18) !important;
 }
 
 * {
@@ -798,15 +886,17 @@ html, body {
 
 .footer-inner {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
-  gap: 12px;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
 }
 
 .footer-links {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 14px;
 }
 
