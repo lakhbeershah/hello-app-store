@@ -351,10 +351,10 @@
     const dev = state.catalog?.developer || { name: 'Lanbir Shah', github: 'https://github.com/lakhbeershah', location: 'New Delhi, India' };
     const map = {
       about: {
-        title: 'About Om App Store',
+        title: 'About Hello App Store',
         html: `
-          <p><strong>Om App Store</strong> distributes signed Open-Source and Play Store Clean builds for Android phones and Android TVs directly from GitHub Releases.</p>
-          <p>Every binary listed in <code>apps.json</code> is signed with the central Om Studio certificate (<code>51:4D:50...FE:75:6B</code>) and validated with SHA-256 checksums before installation in the native Android client.</p>
+          <p><strong>Hello App Store</strong> distributes signed Open-Source and Play Store Clean builds for Android phones and Android TVs directly from GitHub Releases.</p>
+          <p>Every binary listed in <code>apps.json</code> is signed with the central Hello Studio certificate (<code>51:4D:50...FE:75:6B</code>) and validated with SHA-256 checksums before installation in the native Android client.</p>
         `,
       },
       contact: {
@@ -368,7 +368,7 @@
       privacy: {
         title: 'Privacy Policy',
         html: `
-          <p>Om App Store collects zero analytics, zero telemetry, and requires no sign-in.</p>
+          <p>Hello App Store collects zero analytics, zero telemetry, and requires no sign-in.</p>
           <p>Both this web storefront and the native Android/TV APK fetch only public release metadata from GitHub Pages (<code>apps.json</code>) and binaries from GitHub Releases.</p>
         `,
       },
@@ -376,7 +376,7 @@
         title: 'Terms & Verification',
         html: `
           <p>Open-Source tracks are provided free of ads and trackers. Play Store Clean tracks include Google Play-compliant AAB bundles without non-Play self-update code.</p>
-          <p>Always verify APK SHA-256 digests when sideloading manually; the native Om App Store app checks every SHA-256 automatically before invoking Android PackageInstaller.</p>
+          <p>Always verify APK SHA-256 digests when sideloading manually; the native Hello App Store app checks every SHA-256 automatically before invoking Android PackageInstaller.</p>
         `,
       },
     };
@@ -394,7 +394,7 @@
       if (state.catalog?.storeSelfUpdate) {
         const su = state.catalog.storeSelfUpdate;
         els.spotlightDownloadBtn.href = su.apkUrl || els.spotlightDownloadBtn.href;
-        els.spotlightSub.innerHTML = `Get <strong>Om App Store v${esc(su.versionName)}</strong> (${esc(su.apkSize)}) for Android Phone &amp; Android TV — automatic GitHub version tracking, SHA-256 verification, 1-tap uninstall, and inline launch reels.`;
+        els.spotlightSub.innerHTML = `Get <strong>Hello App Store v${esc(su.versionName)}</strong> (${esc(su.apkSize)}) for Android Phone &amp; Android TV — automatic GitHub version tracking, SHA-256 verification, 1-tap uninstall, and inline launch reels.`;
       }
       render();
     } catch (err) {
@@ -456,7 +456,7 @@
     loadCatalog(true).then(() => showToast('Catalog refreshed'));
   });
 
-  els.spotlightReelBtn.addEventListener('click', () => openReel('om-launcher'));
+  els.spotlightReelBtn.addEventListener('click', () => openReel('hello-tv-launcher'));
 
   els.grid.addEventListener('click', (e) => {
     const reelBtn = e.target.closest('[data-action="reel"]');

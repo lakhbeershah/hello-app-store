@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "storeName": "Om App Store",
-  "shortName": "OM",
-  "generatedAt": "2026-12-05T18:00:00+05:30",
+  "storeName": "Hello App Store",
+  "shortName": "H",
+  "generatedAt": "2026-12-05T19:05:00+05:30",
   "developer": {
     "name": "Lanbir Shah",
     "role": "Data Engineer & App Developer",
@@ -10,26 +10,26 @@
     "github": "https://github.com/lakhbeershah"
   },
   "storeSelfUpdate": {
-    "packageId": "com.om.appstore",
+    "packageId": "com.hello.appstore",
     "versionName": "1.0.0",
     "versionCode": 1,
     "apkSize": "2.62 MB",
-    "apkSha256": "2CFA29AF829F1E152BBF4D14AE202033C0B9278156C3895DF1DE80BEF6F2C223",
-    "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/store-v1.0.0/OmAppStore-v1.0.0.apk",
+    "apkSha256": "D6C7BD16326A8B8D67B6BC67BC7763A813FAFA71CE53AA6786E7C8F331BA5F68",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.0.0/HelloAppStore-v1.0.0.apk",
     "changelog": [
-      "v1.0.0: Native Android & Android TV storefront with Install, Update, Uninstall, SHA-256 checks, and inline launch reels."
+      "v1.0.0: Native Hello App Store client for Android Phones & Android TVs (com.hello.appstore) with live updates, SHA-256 verification, and inline launch reels."
     ]
   },
   "apps": [
     {
-      "id": "om-app-store",
-      "name": "Om App Store",
+      "id": "hello-app-store",
+      "name": "Hello App Store",
       "category": "App Store & Updater",
       "rating": "5.0",
       "gradStart": "#10B981",
       "gradEnd": "#047857",
       "iconType": "store",
-      "githubRepo": "https://github.com/lakhbeershah/om-app-store",
+      "githubRepo": "https://github.com/lakhbeershah/hello-app-store",
       "promoVideo": null,
       "screenshots": [],
       "permissions": [
@@ -37,7 +37,7 @@
         "REQUEST_INSTALL_PACKAGES (Install & update signed APKs via PackageInstaller)",
         "REQUEST_DELETE_PACKAGES (1-tap uninstall installed Om apps)",
         "POST_NOTIFICATIONS (12-hour WorkManager update alerts)",
-        "<queries> scoped to com.om.* & com.gamebox.nes"
+        "<queries> scoped to com.hello.* & com.hello.gamebox"
       ],
       "detailedFunctions": [
         {
@@ -66,17 +66,17 @@
         }
       ],
       "opensource": {
-        "packageId": "com.om.appstore",
+        "packageId": "com.hello.appstore",
         "version": "1.0.0",
         "versionCode": 1,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "2.62 MB",
-        "apkSha256": "2CFA29AF829F1E152BBF4D14AE202033C0B9278156C3895DF1DE80BEF6F2C223",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/store-v1.0.0/OmAppStore-v1.0.0.apk",
+        "apkSha256": "D6C7BD16326A8B8D67B6BC67BC7763A813FAFA71CE53AA6786E7C8F331BA5F68",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.0.0/HelloAppStore-v1.0.0.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Om Studio app.",
-        "about": "Om App Store connects directly to lakhbeershah.github.io/om-app-store to install, update, open, or uninstall Om Launcher, Om Browser, Om File Manager, Cable TV, and GameBox TV Console with SHA-256 integrity checks.",
+        "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Hello Studio app.",
+        "about": "Hello App Store connects directly to lakhbeershah.github.io/om-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox TV Console with SHA-256 integrity checks.",
         "summaryBullets": [
           "Live installed vs catalog version detection",
           "SHA-256 verified APK streaming & PackageInstaller",
@@ -89,8 +89,8 @@
       "playstore": null
     },
     {
-      "id": "om-launcher",
-      "name": "Om Launcher",
+      "id": "hello-tv-launcher",
+      "name": "Hello TV Launcher",
       "category": "Personalization · Android TV",
       "rating": "4.9",
       "gradStart": "#0EA674",
@@ -161,16 +161,16 @@
         }
       ],
       "opensource": {
-        "packageId": "com.om.tvlauncher",
+        "packageId": "com.hello.tvlauncher",
         "version": "3.0",
         "versionCode": 9,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "36.82 MB",
-        "apkSha256": "ADBFE8ECF8BE13F3057824D273AE653C8A3522B7EC4559D0247CB2D7D2EF60C9",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-launcher-v3.0_2026-12-05/OmLauncher-OpenSource.apk",
+        "apkSha256": "53F2A3F9D4BF653A15F7B454492521CD18D769A5C107C95447E59A4A76E72C2E",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.0/HelloTvLauncher-OpenSource.apk",
         "shortDesc": "Clean, ad-free Android TV home launcher with Control Center, 3-tab Studio & Ambient Photo Screensaver.",
-        "about": "Om Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Includes the 3-tab Studio (Layout, Clock & System, Permissions), Ambient Screensaver sync, Control Center, and full LAN Web Remote Stream Hub.",
+        "about": "Hello TV Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Includes the 3-tab Studio (Layout, Clock & System, Permissions), Ambient Screensaver sync, Control Center, and full LAN Web Remote Stream Hub.",
         "summaryBullets": [
           "Zero ads or sponsored recommendations on TV Home",
           "3-tab Studio: Layout, unified Clock/System & Permissions manager",
@@ -186,19 +186,19 @@
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
-        "packageId": "com.om.tvlauncher",
+        "packageId": "com.hello.tvlauncher",
         "version": "3.0",
         "versionCode": 9,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "36.81 MB",
-        "apkSha256": "01224EAC32739036512723FCA73A715A30262E22DD1F185A8EB9DEE88B718F6F",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-launcher-v3.0_2026-12-05/OmLauncher-PlayStore.apk",
+        "apkSha256": "E8527D8F9745581C5F443AFE05839504594DDE959DCC17EC626DAA9D43B77542",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.0/HelloTvLauncher-PlayStore.apk",
         "aabSize": "18.45 MB",
-        "aabSha256": "2B18A2B0712491BA0F84082AB6A81FE7D2B1A117DEF8235320084B59539CADEA",
-        "aabUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-launcher-v3.0_2026-12-05/OmLauncher-PlayStore.aab",
+        "aabSha256": "4EDF781A303778DCC3FFB87209F72CEA3B11EEA3C38B154B408E084688C5479C",
+        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.0/HelloTvLauncher-PlayStore.aab",
         "shortDesc": "Play-compliant clean TV launcher with Studio customizer, Control Center & Ambient Photo Screensaver.",
-        "about": "Om Launcher (Play Store Clean Edition) removes the internal Stream Hub activity and third-party streaming templates while keeping the complete ad-free Home grid, 3-tab Studio customizer, Control Center, and Ambient Screensaver.",
+        "about": "Hello TV Launcher (Play Store Clean Edition) removes the internal Stream Hub activity and third-party streaming templates while keeping the complete ad-free Home grid, 3-tab Studio customizer, Control Center, and Ambient Screensaver.",
         "summaryBullets": [
           "Clean Play Store build with third-party stream hub components removed",
           "3-tab Studio: Layout, unified Clock/System & Permissions manager",
@@ -212,18 +212,18 @@
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/om-launcher",
+      "githubRepo": "https://github.com/lakhbeershah/hello-tv-launcher",
       "promoVideo": {
-        "mp4Url": "https://github.com/lakhbeershah/om-app-store/releases/download/om-launcher-v3.0_2026-12-05/OmLauncher-Viral-Launch_v3.mp4",
-        "posterUrl": "https://lakhbeershah.github.io/om-app-store/screenshots/launcher-home.png",
+        "mp4Url": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.0/Promo-Video.mp4",
+        "posterUrl": "https://lakhbeershah.github.io/hello-app-store/screenshots/launcher-home.png",
         "durationSec": 25.0,
         "aspect": "9:16",
-        "title": "Om Launcher v3.0 — Viraj Fast-Cut Launch Reel"
+        "title": "Hello TV Launcher v3.0 — Viraj Fast-Cut Launch Reel"
       }
     },
     {
-      "id": "om-browser",
-      "name": "Om Browser",
+      "id": "hello-tv-browser",
+      "name": "Hello TV Browser",
       "category": "Tools & Video · Android TV",
       "rating": "4.9",
       "gradStart": "#2563EB",
@@ -285,16 +285,16 @@
         }
       ],
       "opensource": {
-        "packageId": "com.om.tvbrowser",
+        "packageId": "com.hello.tvbrowser",
         "version": "2.0.0",
         "versionCode": 2,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "577 KB",
-        "apkSha256": "EFC48D1FDFF29E974A8AE2F546A0BD8BDDA6F4B5538215CFEA6333EBB61DF1C8",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmBrowser-OpenSource.apk",
+        "apkSha256": "D3E954898D6BBBAD2B9C8BF79E458E8F7A6757D34459F88A3FAC81A429831932",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvBrowser-OpenSource.apk",
         "shortDesc": "577 KB TV browser with virtual mouse, persistent D-Pad mode, Ad/Popup Shield & 4-tab PIN Vault.",
-        "about": "Om Browser (Open-Source Edition) delivers desktop-grade browsing on Android TV remotes in under 600 KB. Includes Speed Dial media bookmarks, toggleable AdBlock Shield, 1080p playback optimization, and the hidden 8-key PIN Private Vault.",
+        "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on Android TV remotes in under 600 KB. Includes Speed Dial media bookmarks, toggleable AdBlock Shield, 1080p playback optimization, and the hidden 8-key PIN Private Vault.",
         "summaryBullets": [
           "Virtual Mouse Pointer, Persistent D-Pad & Movie Playback modes",
           "Toggleable AdBlock ON/OFF in Quick Menu + aggressive popup shield",
@@ -309,19 +309,19 @@
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
-        "packageId": "com.om.tvbrowser",
+        "packageId": "com.hello.tvbrowser",
         "version": "2.0.0",
         "versionCode": 2,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "568 KB",
-        "apkSha256": "3CFCA3CF417B964564F23F5CE71745F3BA529436E140BA65C8183D22E277879D",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmBrowser-PlayStore.apk",
+        "apkSha256": "9A4EA9C1DAA613651E944A55A82E3990C9700157154A9F35D545FCF5678F953D",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvBrowser-PlayStore.apk",
         "aabSize": "819 KB",
-        "aabSha256": "068F0F93B4BD075F3C2EE70DF322FB11D0613635C0794A943A70692A96E95195",
-        "aabUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmBrowser-PlayStore.aab",
+        "aabSha256": "609B765195ECCD4B6CF86114C99892B423A90A7193EC160BD74813761DBEACB4",
+        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvBrowser-PlayStore.aab",
         "shortDesc": "Clean 568 KB Play-compliant TV browser with virtual cursor, Ad Shield & PIN-locked tabs.",
-        "about": "Om Browser (Play Store Clean Edition) replaces all third-party video Speed Dial shortcuts with clean web utilities (Google, Wikipedia, Web Bookmarks, Internet Archive, DuckDuckGo) while keeping the full Mouse/D-Pad engine, AdBlock Shield, and Private PIN Vault.",
+        "about": "Hello TV Browser (Play Store Clean Edition) replaces all third-party video Speed Dial shortcuts with clean web utilities (Google, Wikipedia, Web Bookmarks, Internet Archive, DuckDuckGo) while keeping the full Mouse/D-Pad engine, AdBlock Shield, and Private PIN Vault.",
         "summaryBullets": [
           "Clean Speed Dial & Bookmarks Hub (zero third-party streaming links)",
           "Virtual Mouse Pointer, Persistent D-Pad & Movie Playback modes",
@@ -335,11 +335,11 @@
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/om-browser"
+      "githubRepo": "https://github.com/lakhbeershah/hello-tv-browser"
     },
     {
-      "id": "om-file-manager",
-      "name": "Om File Manager",
+      "id": "hello-tv-file-manager",
+      "name": "Hello TV File Manager",
       "category": "Utilities · TV & Phone",
       "rating": "4.8",
       "gradStart": "#F59E0B",
@@ -393,16 +393,16 @@
         }
       ],
       "opensource": {
-        "packageId": "com.om.tvfilebox",
+        "packageId": "com.hello.tvfilebox",
         "version": "2.0.0",
         "versionCode": 11,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "99 KB",
-        "apkSha256": "1035B7251A7DE1AD5871143018223A72BF8BA2EE33ED8B506745159FE1753F3D",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmFileManager-OpenSource.apk",
+        "apkSha256": "F05675962886EB08BB1300F6F5B96786FAB53AEEDFAA458DE720C94884DFB479",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvFileManager-v2.0.0.apk",
         "shortDesc": "99 KB dual-pane file explorer, storage analyzer, APK installer & Wi-Fi QR phone-to-TV transfer tool.",
-        "about": "Built to occupy under 100 KB on low-storage Android TVs, Om File Manager delivers dual-pane browsing, multi-select batch file operations, duplicate & storage cleanup diagnostics, and an instant Wi-Fi QR upload server — 100% ad-free and external-link free.",
+        "about": "Built to occupy under 100 KB on low-storage Android TVs, Hello TV File Manager delivers dual-pane browsing, multi-select batch file operations, duplicate & storage cleanup diagnostics, and an instant Wi-Fi QR upload server — 100% ad-free and external-link free.",
         "summaryBullets": [
           "Tiny 99 KB signed APK with zero background daemons or telemetry",
           "Built-in Wi-Fi Phone QR Transfer server for APKs & media",
@@ -410,25 +410,25 @@
           "Storage analyzer, USB drive browser & direct APK installer"
         ],
         "changelog": [
-          "Unified branding to Om File Manager (com.om.tvfilebox) v2.0.0",
+          "Unified branding to Hello TV File Manager (com.hello.tvfilebox) v2.0.0",
           "Verified scoped storage & Wi-Fi QR transfer compatibility across Android 14 & 15 TVs"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
-        "packageId": "com.om.tvfilebox",
+        "packageId": "com.hello.tvfilebox",
         "version": "2.0.0",
         "versionCode": 11,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "99 KB",
-        "apkSha256": "1035B7251A7DE1AD5871143018223A72BF8BA2EE33ED8B506745159FE1753F3D",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmFileManager-PlayStore.apk",
+        "apkSha256": "F05675962886EB08BB1300F6F5B96786FAB53AEEDFAA458DE720C94884DFB479",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvFileManager-v2.0.0.apk",
         "aabSize": "152 KB",
-        "aabSha256": "5DA39A0D3DC6EED948910D4E3E5C73D596BBE89A9EB4B999BEE69E67318FEC06",
-        "aabUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmFileManager-PlayStore.aab",
+        "aabSha256": "FE18D75A1808BEBB40A6E05F65686EBAA2070C03A407E6410E9A8117BB553041",
+        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvFileManager-v2.0.0.aab",
         "shortDesc": "Play-clean 99 KB dual-pane file explorer, storage analyzer & Wi-Fi QR transfer utility.",
-        "about": "Om File Manager contains zero bundled third-party links or copyrighted assets, making the exact clean binary ready for direct sideloading or Google Play Store publishing via its 152 KB signed .AAB bundle.",
+        "about": "Hello TV File Manager contains zero bundled third-party links or copyrighted assets, making the exact clean binary ready for direct sideloading or Google Play Store publishing via its 152 KB signed .AAB bundle.",
         "summaryBullets": [
           "100% policy-clean codebase with zero external media links",
           "99 KB direct Install APK & 152 KB signed Play App Bundle (.AAB)",
@@ -441,11 +441,11 @@
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/om-file-manager"
+      "githubRepo": "https://github.com/lakhbeershah/hello-tv-file-manager"
     },
     {
-      "id": "cable-tv",
-      "name": "Cable TV (IPTV)",
+      "id": "hello-tv",
+      "name": "Hello TV",
       "category": "Entertainment · IPTV",
       "rating": "4.9",
       "gradStart": "#F97316",
@@ -493,16 +493,16 @@
         }
       ],
       "opensource": {
-        "packageId": "com.xiaomi.tvplus.copy",
-        "version": "1.6",
-        "versionCode": 7,
+        "packageId": "com.hello.tv",
+        "version": "1.6.0",
+        "versionCode": 8,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "3.81 MB",
-        "apkSha256": "B603B83602EED5EBE105A3DD65FE64692D8116D9E3489EA1E3AF11E420EEA522",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/CableTV-OpenSource.apk",
+        "apkSize": "3.01 MB",
+        "apkSha256": "D99817E46959ECB010C28F785DC8B1601AADBAF623189F94A1CB81F2BAE96BAE",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-v1.6.0.apk",
         "shortDesc": "Open-source TV IPTV player with 276 curated live channels, unified EPG & live weather HUD.",
-        "about": "Cable TV (Open-Source Edition) delivers an instant 276-channel live TV experience tuned for Android TV remotes, featuring 60fps channel surfing, auto-shifting EPG, resolution badges, and live clock + weather/AQI HUD.",
+        "about": "Hello TV (Open-Source Edition) delivers an instant 276-channel live TV experience tuned for Android TV remotes, featuring 60fps channel surfing, auto-shifting EPG, resolution badges, and live clock + weather/AQI HUD.",
         "summaryBullets": [
           "276 curated live IPTV channels ready immediately after install",
           "60fps smooth category jump & unified EPG guide",
@@ -516,23 +516,23 @@
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
-        "packageId": "com.om.cabletv",
+        "packageId": "com.hello.tv",
         "version": "1.6.0",
         "versionCode": 8,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.01 MB",
-        "apkSha256": "0491CA64FAB82561915B67ADE778C4D3F2C2B03285B7810F9C35963226839F43",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/CableTV-PlayStore.apk",
+        "apkSha256": "D99817E46959ECB010C28F785DC8B1601AADBAF623189F94A1CB81F2BAE96BAE",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-v1.6.0.apk",
         "aabSize": "2.88 MB",
-        "aabSha256": "077237916E7DEC59EB005A8F36BB8FCED5808B11B15A26B02621F1BA3AEE96E6",
-        "aabUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/CableTV-PlayStore.aab",
+        "aabSha256": "293588DE6C4B388EB6EB0C8AD33371AF336AFDA3C4AF6A7DAB2DEA95DFE6C71E",
+        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-v1.6.0.aab",
         "shortDesc": "Clean Bring-Your-Own-Playlist (BYO M3U/M3U8) IPTV player for Play Store with zero bundled streams.",
-        "about": "Cable TV (Play Store Clean Edition) contains zero preloaded channels or copyrighted streams. Paste any legal .m3u / .m3u8 URL or import a local playlist file from TV or phone to unlock the full 60fps Cable TV UI and EPG player.",
+        "about": "Hello TV (Play Store Clean Edition) contains zero preloaded channels or copyrighted streams. Paste any legal .m3u / .m3u8 URL or import a local playlist file from TV or phone to unlock the full 60fps Hello TV UI and EPG player.",
         "summaryBullets": [
           "100% clean: zero bundled channels, zero M3U links shipped in APK/AAB",
           "Built-in TV/Phone Playlist Loader modal supporting .m3u URLs & local files",
-          "Full 60fps Cable TV interface, EPG guide & persistent localStorage playlists",
+          "Full 60fps Hello TV interface, EPG guide & persistent localStorage playlists",
           "Shipping as both 3.01 MB Install APK and 2.88 MB Play App Bundle (.AAB)"
         ],
         "changelog": [
@@ -542,11 +542,11 @@
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/cable-tv"
+      "githubRepo": "https://github.com/lakhbeershah/hello-tv"
     },
     {
-      "id": "gamebox-console",
-      "name": "GameBox Console",
+      "id": "hello-gamebox",
+      "name": "Hello Gamebox",
       "category": "Games · NES Emulator",
       "rating": "4.9",
       "gradStart": "#4F46E5",
@@ -555,7 +555,7 @@
       "screenshots": [
         {
           "src": "screenshots/gamebox-list.png",
-          "caption": "GameBox Library, Favorites & Controller HUD"
+          "caption": "Hello Gamebox Library, Favorites & Controller HUD"
         },
         {
           "src": "screenshots/gamebox-play.png",
@@ -600,16 +600,16 @@
         }
       ],
       "opensource": {
-        "packageId": "com.gamebox.nes",
+        "packageId": "com.hello.gamebox",
         "version": "1.0",
         "versionCode": 1,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "16.7 MB",
-        "apkSha256": "B98C71E5AE922256B64C289A8AF4E754236779825BE7846EC9309F8F6ADB94BA",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/GameBox-OpenSource-v1.0.apk",
+        "apkSize": "16.71 MB",
+        "apkSha256": "611C62333CB0F779E147A387A73C5D1BC642FF43AC542BBDE8852350A21B055C",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloGamebox-OpenSource.apk",
         "shortDesc": "Open-source retro NES console APK for Android TV with bundled titles, open catalog & dual gamepads.",
-        "about": "GameBox Console (Open-Source Edition, com.gamebox.nes) bundles ready-to-play classic NES titles and connects to the open-source ROM catalog right out of the box with TV remote, USB/Bluetooth, and Wi-Fi smartphone gamepad support.",
+        "about": "Hello Gamebox (Open-Source Edition, com.hello.gamebox) bundles ready-to-play classic NES titles and connects to the open-source ROM catalog right out of the box with TV remote, USB/Bluetooth, and Wi-Fi smartphone gamepad support.",
         "summaryBullets": [
           "Bundled classic NES library ready to play offline out of the box",
           "Open-Source online catalog browser + storage ROM scanner",
@@ -623,19 +623,19 @@
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
-        "packageId": "com.OmGamebox.remoteplay",
+        "packageId": "com.hello.gamebox.remoteplay",
         "version": "1.0",
         "versionCode": 1,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.78 MB",
-        "apkSha256": "90C99A292BBE77F7E36F5BF943BC498D3CB73AC558788910C172280A066C625E",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/GameBox-PlayStore-v1.0.apk",
+        "apkSha256": "7198930C7BED0470591EDEE3277F65D86920607981AD08B93630DD55CD02DAB9",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloGamebox-PlayStore.apk",
         "aabSize": "2.63 MB",
-        "aabSha256": "0C8A1311A6306F001EBED5818E5C9546D0CB7BD0F261664B96643C7E87023AA9",
-        "aabUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/GameBox-PlayStore-v1.0.aab",
+        "aabSha256": "A30581F698FB0C05E947966D7561AFF81EFD3C93C89A41D3EFDD9CAB01AC7197",
+        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloGamebox-PlayStore.aab",
         "shortDesc": "Slim 1.78 MB Play-clean console & Wi-Fi Remote Play engine with zero bundled ROM files.",
-        "about": "GameBox RemotePlay (Play Store Clean Edition, com.OmGamebox.remoteplay) strips all bundled .nes ROM binaries and drops broad QUERY_ALL_PACKAGES / MANAGE_EXTERNAL_STORAGE permissions to meet Google Play Store policy — leaving a crisp 1.78 MB engine for user-owned homebrew files and wireless smartphone gamepad play.",
+        "about": "Hello Gamebox RemotePlay (Play Store Clean Edition, com.hello.gamebox.remoteplay) strips all bundled .nes ROM binaries and drops broad QUERY_ALL_PACKAGES / MANAGE_EXTERNAL_STORAGE permissions to meet Google Play Store policy — leaving a crisp 1.78 MB engine for user-owned homebrew files and wireless smartphone gamepad play.",
         "summaryBullets": [
           "Zero bundled ROMs & zero broad storage/package-query permissions",
           "Ultra-compact 1.78 MB native APK & 2.63 MB Play App Bundle (.AAB)",
@@ -643,12 +643,12 @@
           "Supports loading legal homebrew or user-provided .nes ROMs cleanly"
         ],
         "changelog": [
-          "Play Store v1.0 (com.OmGamebox.remoteplay): Built clean flavor with HAS_BUNDLED_ROMS = false",
+          "Play Store v1.0 (com.hello.gamebox.remoteplay): Built clean flavor with HAS_BUNDLED_ROMS = false",
           "Removed bundled ROM payload (90% smaller binary) and restricted permissions for Play compliance"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/gamebox-tv-console"
+      "githubRepo": "https://github.com/lakhbeershah/hello-gamebox"
     }
   ]
 }
