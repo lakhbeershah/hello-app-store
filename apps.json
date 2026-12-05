@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-05T20:42:00+05:30",
+  "generatedAt": "2026-12-05T21:30:00+05:30",
   "developer": {
     "name": "Lanbir Shah",
     "role": "Data Engineer & App Developer",
@@ -11,13 +11,13 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "5.12.20",
-    "versionCode": 26120520,
+    "versionName": "5.12.21",
+    "versionCode": 261205210,
     "apkSize": "2.63 MB",
-    "apkSha256": "D073FF2DC915AE5E171FCD3A2DF8343630678B31820A7F92FF968C21020A79AF",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.20/HelloAppStore-5.12.20.apk",
+    "apkSha256": "1FCA4E114829403B41C6A1E37352DDB726F0E7EE97B4135A2E8CCC15FB9FAEED",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.21/HelloAppStore-5.12.21.apk",
     "changelog": [
-      "v5.12.20: Switched entire Hello suite to date.month.hour versioning, 100% Open-Source direct downloads, real-time ETag live update popups when screen is open (zero battery drain), and removed background polling intervals."
+      "v5.12.21: Fixed Android TV D-Pad card focus vs Open/Delete buttons, unmistakable Cyan focus highlights, exact scroll & D-Pad focus restoration on Back, and confirmed true in-place updates preserving all app settings."
     ]
   },
   "apps": [
@@ -67,23 +67,23 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "5.12.20",
-        "versionCode": 26120520,
+        "version": "5.12.21",
+        "versionCode": 261205210,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "2.63 MB",
-        "apkSha256": "D073FF2DC915AE5E171FCD3A2DF8343630678B31820A7F92FF968C21020A79AF",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.20/HelloAppStore-5.12.20.apk",
+        "apkSha256": "1FCA4E114829403B41C6A1E37352DDB726F0E7EE97B4135A2E8CCC15FB9FAEED",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.21/HelloAppStore-5.12.21.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Open Source Hello Studio app.",
         "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks and live release popups.",
         "summaryBullets": [
-          "Live installed vs catalog version detection",
-          "Real-time ETag live update popups when screen is open (zero battery drain)",
-          "SHA-256 verified APK streaming & 1-tap Open / Delete"
+          "True TV D-Pad navigation with Neon Cyan focus rings & Back focus restoration",
+          "In-place package updates preserving all app data and user settings",
+          "Real-time ETag live update popups when screen is open (zero battery drain)"
         ],
         "changelog": [
-          "v5.12.20: Switched to date.month.hour versioning, real-time ETag update popups while screen is active, removed 6h interval bloat, and unified 100% Open Source direct downloads."
+          "v5.12.21: Fixed TV D-Pad Open/Delete button reachability, added Cyan focus highlight ring, preserved grid scroll & D-Pad focus on Back, and improved update status clarity."
         ]
       },
       "playstore": null,
@@ -166,13 +166,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "5.12.20",
-        "versionCode": 26120520,
+        "version": "5.12.21",
+        "versionCode": 261205210,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "36.82 MB",
-        "apkSha256": "E48A14D80982CA11513080A6EFE92A0AAAE4028F3EFBA1DC657E6FE77FAA1CB6",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.20/HelloTvLauncher-OpenSource.apk",
+        "apkSha256": "BF0DD0E7E15EE363C57101FA8B5A80420B87E7F40F758DC6D64A29E48F5013E8",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTvLauncher-OpenSource.apk",
         "shortDesc": "Clean, ad-free Android TV home launcher with Control Center, 3-tab Studio & Ambient Photo Screensaver.",
         "about": "Hello TV Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Includes the 3-tab Studio (Layout, Clock & System, Permissions), Ambient Screensaver sync, Control Center, and full LAN Web Remote Stream Hub.",
         "summaryBullets": [
@@ -183,7 +183,7 @@
           "Includes built-in LAN Web Remote Stream Hub tools"
         ],
         "changelog": [
-          "v5.12.20: Adopted date.month.hour versioning across the Hello suite",
+          "v5.12.21: Verified identical signing key & monotonic versionCode 261205210 for seamless in-place settings-preserving updates",
           "Unified Clock & Date format settings inside Studio synced directly to Screensaver",
           "Permissions & Default Home manager tab inside Studio + Android 12–15 TV Bluetooth fix"
         ],
@@ -192,11 +192,11 @@
       "playstore": null,
       "githubRepo": "https://github.com/lakhbeershah/hello-tv-launcher",
       "promoVideo": {
-        "mp4Url": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.20/Promo-Video.mp4",
+        "mp4Url": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/Promo-Video.mp4",
         "posterUrl": "https://lakhbeershah.github.io/hello-app-store/screenshots/launcher-home.png",
         "durationSec": 25.0,
         "aspect": "9:16",
-        "title": "Hello TV Launcher v5.12.20 — Official Launch Reel"
+        "title": "Hello TV Launcher v5.12.21 — Official Launch Reel"
       },
       "legacyPackageIds": [
         "com.om.tvlauncher",
@@ -269,25 +269,25 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvbrowser",
-        "version": "5.12.20",
-        "versionCode": 26120520,
+        "version": "5.12.21",
+        "versionCode": 261205210,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "577 KB",
-        "apkSha256": "CDF7CC478BB2ECC162E6A18CF8AD9D89C6EDE524A06D1D95A05ADF11D58E5B40",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.20/HelloTvBrowser-OpenSource.apk",
-        "shortDesc": "577 KB TV & Phone browser with Hello App Store tab after HDMovie2, adaptive touch UI, Ad Shield & 4-tab PIN Vault.",
-        "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on both Android Phones and Android TV remotes in under 600 KB. Includes Speed Dial & Hello App Store link after HDMovie2, toggleable AdBlock Shield, 1080p playback optimization, and the hidden 8-key PIN Private Vault.",
+        "apkSize": "585 KB",
+        "apkSha256": "887BAB5D7B5A49B6E4CE5A2014E2A43E177475FB67E1A830FC03748FD4DD0F14",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTvBrowser-OpenSource.apk",
+        "shortDesc": "585 KB TV & Phone browser with Home Hello App Store tile, built-in Downloader/APK Installer/Image Viewer & aligned D-Pad navigation.",
+        "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on Android Phones and TVs in under 600 KB. Features Hello App Store pinned right on the Home Speed Dial, a complete built-in Downloads manager (APKs, images, media) with 1-click Install & inline Image Viewer, and aligned D-Pad web navigation.",
         "summaryBullets": [
-          "Added Hello App Store tab & card directly after HDMovie2 in Stream Hub",
-          "Adaptive Phone portrait + touchscreen support alongside TV Virtual Mouse & D-Pad",
-          "Toggleable AdBlock ON/OFF in Quick Menu + aggressive popup shield",
+          "Hello App Store tile pinned directly on Browser Home Page + Stream Hub",
+          "Built-in File Downloader with HUD progress, Downloads Manager, APK Installer & Image Viewer",
+          "Fixed column-aligned D-Pad webpage navigation (Up/Down stays aligned per card)",
           "8-key sequence (U-U-D-D-L-L-R-R) PIN Private Vault with 4 tabs"
         ],
         "changelog": [
-          "v5.12.20: Added Hello App Store tab & card after HDMovie2",
-          "Added Phone portrait/orientation support and hides TV cursor overlay on touchscreens",
-          "Added Private PIN Vault, AdBlock ON/OFF toggle & persistent D-Pad focus"
+          "v5.12.21: Added Hello App Store tile & Downloads button on Browser Home Speed Dial + Quick Actions menu",
+          "Added full WebView DownloadListener, Downloads modal, FileProvider APK installer, and inline Image Viewer",
+          "Fixed D-Pad spatial step navigation so Up/Down stay aligned to the active column"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -356,13 +356,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvfilebox",
-        "version": "5.12.20",
-        "versionCode": 26120520,
+        "version": "5.12.21",
+        "versionCode": 261205210,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "99 KB",
-        "apkSha256": "0783A4887C01FAB19F5F03D28CA58A683DD415AAA7FC070E568DAB179FF73BDA",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.20/HelloTvFileManager-5.12.20.apk",
+        "apkSha256": "AA85B3529CB82B790F50F2D8421A6279862C514C16E8058FBA10A3FF956B5EFA",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTvFileManager-5.12.21.apk",
         "shortDesc": "99 KB adaptive phone & TV dual-pane file explorer, storage analyzer, APK installer & Wi-Fi QR transfer tool.",
         "about": "Built to occupy under 100 KB on low-storage Android TVs and phones, Hello TV File Manager delivers adaptive Phone portrait / TV landscape layouts, dual-pane browsing, multi-select batch file operations, duplicate & storage cleanup diagnostics, and an instant Wi-Fi QR upload server — 100% ad-free.",
         "summaryBullets": [
@@ -372,8 +372,8 @@
           "Storage analyzer, USB drive browser & direct APK installer"
         ],
         "changelog": [
-          "v5.12.20: Unlocked Phone portrait orientation with adaptive scrollable toolbar and preview toggle",
-          "Unified date.month.hour versioning across Hello suite"
+          "v5.12.21: Verified identical signing key & monotonic versionCode 261205210 for seamless in-place updates",
+          "Unlocked Phone portrait orientation with adaptive scrollable toolbar and preview toggle"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -436,13 +436,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tv",
-        "version": "5.12.20",
-        "versionCode": 26120520,
+        "version": "5.12.21",
+        "versionCode": 261205210,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.03 MB",
-        "apkSha256": "B6C2523B7A4076609E7950D9EC8D7CE5048E986B1094BABEB549B249DAD49740",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.20/HelloTV-OpenSource.apk",
+        "apkSha256": "D097E1BBFBC521BBD13074CFDDEDF7BE8ECB4DFAF1D0251012A7BFB60C82BDAA",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTV-OpenSource.apk",
         "shortDesc": "276-channel live IPTV TV & Phone player with full touch swipe/hold gestures, portrait EPG guide & custom M3U support.",
         "about": "Hello TV (Open Source Edition, com.hello.tv) bundles the 276-channel live IPTV guide plus custom M3U playlist import, with native phone swipe-up/down channel switching, swipe-right guide, long-press Favorites, and portrait-responsive guide layout.",
         "summaryBullets": [
@@ -452,8 +452,8 @@
           "Live stream quality/FPS badge, Clock & CPCB AQI overlay"
         ],
         "changelog": [
-          "v5.12.20: Added full Phone touch/swipe/hold gestures, adaptive portrait guide layout, and floating touch HUD",
-          "Unified date.month.hour versioning & CPCB weather/AQI HUD"
+          "v5.12.21: Verified identical signing key & monotonic versionCode 261205210 preserving favorites & custom playlists on update",
+          "Full Phone touch/swipe/hold gestures, adaptive portrait guide layout, and floating touch HUD"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -523,13 +523,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.gamebox",
-        "version": "5.12.20",
-        "versionCode": 26120520,
+        "version": "5.12.21",
+        "versionCode": 261205210,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "16.71 MB",
-        "apkSha256": "22E8478663913C1A9BD6F2694A7C6756B6F21F73495C9C859CD373BBA369F16E",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.20/HelloGamebox-OpenSource.apk",
+        "apkSha256": "D653B5BF24AF4AD45CC94B5E48804343999EF80E9CCD621E1C304E650327A0C1",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloGamebox-OpenSource.apk",
         "shortDesc": "Open-source retro NES console APK for Android TV & Phone with bundled titles, open catalog & dual gamepads.",
         "about": "Hello Gamebox (Open-Source Edition, com.hello.gamebox) bundles ready-to-play classic NES titles and connects to the open-source ROM catalog right out of the box with TV remote, USB/Bluetooth, and Wi-Fi smartphone gamepad support.",
         "summaryBullets": [
@@ -539,7 +539,7 @@
           "Favorites, instant search & Page ±10 TV remote jump"
         ],
         "changelog": [
-          "v5.12.20: Adopted date.month.hour versioning across the Hello suite",
+          "v5.12.21: Verified identical signing key & monotonic versionCode 261205210 preserving favorites on update",
           "Native C++ core built for arm64-v8a & armeabi-v7a with bundled classics & Wi-Fi remote"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"

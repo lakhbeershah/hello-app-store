@@ -1019,3 +1019,23 @@ html, body {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
   z-index: 90;
 }
+
+/* Unmistakable TV D-Pad & Keyboard Focus Ring */
+a:focus,
+button:focus,
+input:focus,
+[tabindex]:focus,
+a:focus-visible,
+button:focus-visible,
+.tv-focused {
+  outline: 3px solid #00E5FF !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 6px rgba(0, 229, 255, 0.25), 0 8px 24px rgba(0, 0, 0, 0.55) !important;
+  position: relative;
+  z-index: 5;
+}
+
+.app-card:has(a:focus, button:focus, .tv-focused) {
+  border-color: rgba(0, 229, 255, 0.55) !important;
+  background: var(--card-hover);
+}

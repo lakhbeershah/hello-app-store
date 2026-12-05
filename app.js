@@ -453,30 +453,151 @@
     btn.addEventListener('click', () => openLegal(btn.dataset.legal));
   });
 
-  els.closeDetailBtn.addEventListener('click', () => { els.detailModal.hidden = true; });
-  els.closeVideoBtn.addEventListener('click', closeVideoModal);
-  els.closeLightboxBtn.addEventListener('click', () => { els.lightboxModal.hidden = true; });
-  els.closeLegalBtn.addEventListener('click', () => { els.legalModal.hidden = true; });
+  let lastFocusBeforeModal = null;
+
+  function setTvFocus(el) {
+    if (!el || typeof el.focus !== 'function') return;
+    document.querySelectorAll('.tv-focused').forEach((n) => n.classList.remove('tv-focused'));
+    el.classList.add('tv-focused');
+    try { el.focus({ preventScroll: true }); } catch (_) { el.focus(); }
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' }); } catch (_) {}
+  }
+
+  function closeOpenModals() {
+    els.detailModal.hidden = true;
+    closeVideoModal();
+    els.lightboxModal.hidden = true;
+    els.legalModal.hidden = true;
+    if (lastFocusBeforeModal && document.contains(lastFocusBeforeModal)) {
+      const target = lastFocusBeforeModal;
+      lastFocusBeforeModal = null;
+      setTimeout(() => setTvFocus(target), 30);
+    }
+  }
+
+  function activeModalRoot() {
+    const modals = [els.lightboxModal, els.videoModal, els.detailModal, els.legalModal];
+    return modals.find((m) => m && !m.hidden) || null;
+  }
+
+  function collectFocusable(root) {
+    const scope = root || document;
+    const nodes = Array.from(scope.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])'));
+    return nodes.filter((el) => {
+      if (el.closest('[hidden]')) return false;
+      const cs = window.getComputedStyle(el);
+      if (cs.display === 'none' || cs.visibility === 'hidden' || cs.pointerEvents === 'none') return false;
+      const r = el.getBoundingClientRect();
+      return r.width > 4 && r.height > 4;
+    }).map((el) => {
+      const r = el.getBoundingClientRect();
+      return { el, r, cx: r.left + r.width / 2, cy: r.top + r.height / 2 };
+    });
+  }
+
+  function moveSpatialFocus(arrowKey) {
+    const modal = activeModalRoot();
+    const cands = collectFocusable(modal);
+    if (!cands.length) return false;
+
+    const active = document.activeElement;
+    const cur = cands.find((c) => c.el === active);
+    if (!cur) {
+      setTvFocus(cands[0].el);
+      return true;
+    }
+
+    let best = null;
+    let bestScore = Infinity;
+    for (const c of cands) {
+      if (c.el === cur.el) continue;
+      const dx = c.cx - cur.cx;
+      const dy = c.cy - cur.cy;
+      let valid = false;
+      let pri = 0;
+      let perp = 0;
+      let aligned = false;
+
+      if (arrowKey === 'ArrowDown' && dy > 4) {
+        valid = true; pri = dy; perp = Math.abs(dx);
+        aligned = c.r.right > cur.r.left + 4 && c.r.left < cur.r.right - 4;
+      } else if (arrowKey === 'ArrowUp' && dy < -4) {
+        valid = true; pri = -dy; perp = Math.abs(dx);
+        aligned = c.r.right > cur.r.left + 4 && c.r.left < cur.r.right - 4;
+      } else if (arrowKey === 'ArrowRight' && dx > 4) {
+        valid = true; pri = dx; perp = Math.abs(dy);
+        aligned = c.r.bottom > cur.r.top + 4 && c.r.top < cur.r.bottom - 4;
+      } else if (arrowKey === 'ArrowLeft' && dx < -4) {
+        valid = true; pri = -dx; perp = Math.abs(dy);
+        aligned = c.r.bottom > cur.r.top + 4 && c.r.top < cur.r.bottom - 4;
+      }
+
+      if (valid) {
+        const sameCardBonus = (cur.el.closest('.app-card') && cur.el.closest('.app-card') === c.el.closest('.app-card')) ? -400 : 0;
+        const alignBonus = aligned ? -5000 : 0;
+        const score = pri + perp * (aligned ? 1.1 : 8.5) + alignBonus + sameCardBonus;
+        if (score < bestScore) {
+          bestScore = score;
+          best = c.el;
+        }
+      }
+    }
+
+    if (best) {
+      setTvFocus(best);
+      return true;
+    }
+    return false;
+  }
+
+  document.addEventListener('focusin', (e) => {
+    document.querySelectorAll('.tv-focused').forEach((n) => n.classList.remove('tv-focused'));
+    if (e.target && typeof e.target.classList?.add === 'function') {
+      e.target.classList.add('tv-focused');
+    }
+  });
+
+  els.closeDetailBtn.addEventListener('click', closeOpenModals);
+  els.closeVideoBtn.addEventListener('click', closeOpenModals);
+  els.closeLightboxBtn.addEventListener('click', closeOpenModals);
+  els.closeLegalBtn.addEventListener('click', closeOpenModals);
 
   [els.detailModal, els.videoModal, els.lightboxModal, els.legalModal].forEach((m) => {
     m.addEventListener('click', (e) => {
-      if (e.target === m) {
-        if (m === els.videoModal) closeVideoModal();
-        else m.hidden = true;
-      }
+      if (e.target === m) closeOpenModals();
     });
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      els.detailModal.hidden = true;
-      closeVideoModal();
-      els.lightboxModal.hidden = true;
-      els.legalModal.hidden = true;
+    if (e.key === 'Escape' || e.key === 'GoBack' || e.key === 'BrowserBack') {
+      if (activeModalRoot()) {
+        e.preventDefault();
+        closeOpenModals();
+      }
+      return;
+    }
+    if (e.key === 'ArrowUp' || e.key === 'ArrowDown' || e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      const ae = document.activeElement;
+      if (ae && ae.tagName === 'INPUT' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) return;
+      if (moveSpatialFocus(e.key)) {
+        e.preventDefault();
+      }
     }
   });
 
-  loadCatalog(false);
+  // Focus first spotlight or search action for TV remotes on load, and preserve lastFocusBeforeModal when opening modals
+  document.addEventListener('click', (e) => {
+    const trigger = e.target.closest('[data-action="detail"], [data-action="reel"], [data-legal], #brandInfoBtn, #spotlightReelBtn');
+    if (trigger && !activeModalRoot()) {
+      lastFocusBeforeModal = trigger;
+    }
+  }, true);
+
+  loadCatalog(false).then(() => {
+    if (!activeModalRoot() && (!document.activeElement || document.activeElement === document.body)) {
+      if (els.spotlightDownloadBtn) setTvFocus(els.spotlightDownloadBtn);
+    }
+  });
   setInterval(() => {
     if (!document.hidden) loadCatalog(false, true);
   }, 30000);
