@@ -1,13 +1,93 @@
 {
+  "schemaVersion": 2,
   "storeName": "Om App Store",
   "shortName": "OM",
+  "generatedAt": "2026-12-05T18:00:00+05:30",
   "developer": {
     "name": "Lanbir Shah",
     "role": "Data Engineer & App Developer",
     "location": "New Delhi, India",
     "github": "https://github.com/lakhbeershah"
   },
+  "storeSelfUpdate": {
+    "packageId": "com.om.appstore",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "apkSize": "2.62 MB",
+    "apkSha256": "2CFA29AF829F1E152BBF4D14AE202033C0B9278156C3895DF1DE80BEF6F2C223",
+    "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/store-v1.0.0/OmAppStore-v1.0.0.apk",
+    "changelog": [
+      "v1.0.0: Native Android & Android TV storefront with Install, Update, Uninstall, SHA-256 checks, and inline launch reels."
+    ]
+  },
   "apps": [
+    {
+      "id": "om-app-store",
+      "name": "Om App Store",
+      "category": "App Store & Updater",
+      "rating": "5.0",
+      "gradStart": "#10B981",
+      "gradEnd": "#047857",
+      "iconType": "store",
+      "githubRepo": "https://github.com/lakhbeershah/om-app-store",
+      "promoVideo": null,
+      "screenshots": [],
+      "permissions": [
+        "INTERNET (Fetch live apps.json & GitHub Release APKs)",
+        "REQUEST_INSTALL_PACKAGES (Install & update signed APKs via PackageInstaller)",
+        "REQUEST_DELETE_PACKAGES (1-tap uninstall installed Om apps)",
+        "POST_NOTIFICATIONS (12-hour WorkManager update alerts)",
+        "<queries> scoped to com.om.* & com.gamebox.nes"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "Live PackageManager Detection",
+          "desc": "Automatically compares installed versionCode against GitHub catalog to surface Install, Update, Open, or Uninstall actions."
+        },
+        {
+          "title": "SHA-256 Verified Downloads",
+          "desc": "Streams APK binaries via OkHttp with live progress and validates the full SHA-256 digest before launching Android PackageInstaller."
+        },
+        {
+          "title": "Phone + Android TV Leanback UI",
+          "desc": "Built with Jetpack Compose + Material 3 Obsidian Emerald theme supporting both touch phones and D-Pad Android TV remotes."
+        },
+        {
+          "title": "12-Hour Background Update Checker",
+          "desc": "WorkManager periodically checks GitHub Pages apps.json and notifies when a newer version or store client update is available."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "Om TV Community",
+          "stars": 5,
+          "date": "2026-12-05",
+          "text": "One tap to install, update, and uninstall the entire Om suite on both Xiaomi/Acer TV and Android phone with SHA-256 verification."
+        }
+      ],
+      "opensource": {
+        "packageId": "com.om.appstore",
+        "version": "1.0.0",
+        "versionCode": 1,
+        "minSdk": "Android 8.0+",
+        "targetSdk": "Android 15",
+        "apkSize": "2.62 MB",
+        "apkSha256": "2CFA29AF829F1E152BBF4D14AE202033C0B9278156C3895DF1DE80BEF6F2C223",
+        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/store-v1.0.0/OmAppStore-v1.0.0.apk",
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
+        "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Om Studio app.",
+        "about": "Om App Store connects directly to lakhbeershah.github.io/om-app-store to install, update, open, or uninstall Om Launcher, Om Browser, Om File Manager, Cable TV, and GameBox TV Console with SHA-256 integrity checks.",
+        "summaryBullets": [
+          "Live installed vs catalog version detection",
+          "SHA-256 verified APK streaming & PackageInstaller",
+          "Inline ExoPlayer promo reels & 12h update alerts"
+        ],
+        "changelog": [
+          "v1.0.0: Initial native Jetpack Compose Phone + Android TV release with self-update, SHA-256 verification, and Media3 video previews."
+        ]
+      },
+      "playstore": null
+    },
     {
       "id": "om-launcher",
       "name": "Om Launcher",
@@ -17,11 +97,26 @@
       "gradEnd": "#01875F",
       "iconType": "launcher",
       "screenshots": [
-        { "src": "screenshots/launcher-home.png", "caption": "Clean Ad-Free TV Home & App Dock" },
-        { "src": "screenshots/launcher-control.png", "caption": "Translucent Control Center, Live RAM & Sleep Timer" },
-        { "src": "screenshots/launcher-studio-layout.png", "caption": "Studio Tab 1: Tile Size, Corner Radius & Wallpaper Dim" },
-        { "src": "screenshots/launcher-studio-clock.png", "caption": "Studio Tab 2: Synced Clock, Sound Profile & AdGuard DNS" },
-        { "src": "screenshots/launcher-studio-perms.png", "caption": "Studio Tab 3: Accessibility, Bluetooth & Default Home" }
+        {
+          "src": "screenshots/launcher-home.png",
+          "caption": "Clean Ad-Free TV Home & App Dock"
+        },
+        {
+          "src": "screenshots/launcher-control.png",
+          "caption": "Translucent Control Center, Live RAM & Sleep Timer"
+        },
+        {
+          "src": "screenshots/launcher-studio-layout.png",
+          "caption": "Studio Tab 1: Tile Size, Corner Radius & Wallpaper Dim"
+        },
+        {
+          "src": "screenshots/launcher-studio-clock.png",
+          "caption": "Studio Tab 2: Synced Clock, Sound Profile & AdGuard DNS"
+        },
+        {
+          "src": "screenshots/launcher-studio-perms.png",
+          "caption": "Studio Tab 3: Accessibility, Bluetooth & Default Home"
+        }
       ],
       "permissions": [
         "Accessibility Service (optional: maps remote Home/Menu keys cleanly)",
@@ -71,9 +166,9 @@
         "versionCode": 9,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "36.8 MB",
+        "apkSize": "36.82 MB",
         "apkSha256": "ADBFE8ECF8BE13F3057824D273AE653C8A3522B7EC4559D0247CB2D7D2EF60C9",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmLauncher-OpenSource.apk",
+        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-launcher-v3.0_2026-12-05/OmLauncher-OpenSource.apk",
         "shortDesc": "Clean, ad-free Android TV home launcher with Control Center, 3-tab Studio & Ambient Photo Screensaver.",
         "about": "Om Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Includes the 3-tab Studio (Layout, Clock & System, Permissions), Ambient Screensaver sync, Control Center, and full LAN Web Remote Stream Hub.",
         "summaryBullets": [
@@ -87,7 +182,8 @@
           "Added unified Clock & Date format settings inside Studio synced directly to Screensaver",
           "Added Permissions & Default Home manager tab inside Studio",
           "Fixed Bluetooth Nearby Devices runtime prompt on Android 12–15 TV builds"
-        ]
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
         "packageId": "com.om.tvlauncher",
@@ -95,12 +191,12 @@
         "versionCode": 9,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "36.8 MB",
+        "apkSize": "36.81 MB",
         "apkSha256": "01224EAC32739036512723FCA73A715A30262E22DD1F185A8EB9DEE88B718F6F",
-        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmLauncher-PlayStore.apk",
-        "aabSize": "18.5 MB",
+        "apkUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-launcher-v3.0_2026-12-05/OmLauncher-PlayStore.apk",
+        "aabSize": "18.45 MB",
         "aabSha256": "2B18A2B0712491BA0F84082AB6A81FE7D2B1A117DEF8235320084B59539CADEA",
-        "aabUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-suite-v2/OmLauncher-PlayStore.aab",
+        "aabUrl": "https://github.com/lakhbeershah/om-app-store/releases/download/om-launcher-v3.0_2026-12-05/OmLauncher-PlayStore.aab",
         "shortDesc": "Play-compliant clean TV launcher with Studio customizer, Control Center & Ambient Photo Screensaver.",
         "about": "Om Launcher (Play Store Clean Edition) removes the internal Stream Hub activity and third-party streaming templates while keeping the complete ad-free Home grid, 3-tab Studio customizer, Control Center, and Ambient Screensaver.",
         "summaryBullets": [
@@ -113,7 +209,16 @@
           "Play Store Edition: Removed StreamHubActivity and external streaming presets cleanly",
           "Unified Clock & Date Studio settings synced with Screensaver",
           "Passed lintPlaystoreRelease and R8 shrink for slim 18.5 MB .AAB distribution"
-        ]
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
+      },
+      "githubRepo": "https://github.com/lakhbeershah/om-launcher",
+      "promoVideo": {
+        "mp4Url": "https://github.com/lakhbeershah/om-app-store/releases/download/om-launcher-v3.0_2026-12-05/OmLauncher-Viral-Launch_v3.mp4",
+        "posterUrl": "https://lakhbeershah.github.io/om-app-store/screenshots/launcher-home.png",
+        "durationSec": 25.0,
+        "aspect": "9:16",
+        "title": "Om Launcher v3.0 — Viraj Fast-Cut Launch Reel"
       }
     },
     {
@@ -125,9 +230,18 @@
       "gradEnd": "#0B57D0",
       "iconType": "browser",
       "screenshots": [
-        { "src": "screenshots/browser-home.png", "caption": "Speed Dial, Modes & Quick Navigation" },
-        { "src": "screenshots/browser-vault.png", "caption": "Private Vault 4-Digit Remote PIN Keypad" },
-        { "src": "screenshots/browser-menu.png", "caption": "Quick Actions, AdBlock Toggle & Mode Switcher" }
+        {
+          "src": "screenshots/browser-home.png",
+          "caption": "Speed Dial, Modes & Quick Navigation"
+        },
+        {
+          "src": "screenshots/browser-vault.png",
+          "caption": "Private Vault 4-Digit Remote PIN Keypad"
+        },
+        {
+          "src": "screenshots/browser-menu.png",
+          "caption": "Quick Actions, AdBlock Toggle & Mode Switcher"
+        }
       ],
       "permissions": [
         "Internet & Network State (for web browsing and adaptive HTML5 video playback)",
@@ -191,7 +305,8 @@
           "Added Private PIN Vault triggered by UP, UP, DOWN, DOWN, LEFT, LEFT, RIGHT, RIGHT",
           "Added AdBlock ON/OFF toggle in Quick Menu with popup & in-video ad suppression",
           "Fixed top Vault bar mouse lock and preserved persistent D-Pad focus across navigation"
-        ]
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
         "packageId": "com.om.tvbrowser",
@@ -217,8 +332,10 @@
           "Play Store Edition: Replaced movie Speed Dial shortcuts & Stream Hub with clean Web Bookmarks",
           "Retained full AdBlock toggle, top-bar focus fix & 8-key PIN Vault",
           "Passed lintPlaystoreRelease cleanly for both 568 KB APK and 819 KB .AAB"
-        ]
-      }
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
+      },
+      "githubRepo": "https://github.com/lakhbeershah/om-browser"
     },
     {
       "id": "om-file-manager",
@@ -229,8 +346,14 @@
       "gradEnd": "#D97706",
       "iconType": "files",
       "screenshots": [
-        { "src": "screenshots/files-home.png", "caption": "Storage Dashboard & Wi-Fi QR Transfer" },
-        { "src": "screenshots/files-browse.png", "caption": "Dual-Pane Folder Explorer" }
+        {
+          "src": "screenshots/files-home.png",
+          "caption": "Storage Dashboard & Wi-Fi QR Transfer"
+        },
+        {
+          "src": "screenshots/files-browse.png",
+          "caption": "Dual-Pane Folder Explorer"
+        }
       ],
       "permissions": [
         "All Files / Media Storage (to browse internal storage, USB drives & APKs)",
@@ -289,7 +412,8 @@
         "changelog": [
           "Unified branding to Om File Manager (com.om.tvfilebox) v2.0.0",
           "Verified scoped storage & Wi-Fi QR transfer compatibility across Android 14 & 15 TVs"
-        ]
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
         "packageId": "com.om.tvfilebox",
@@ -314,8 +438,10 @@
         "changelog": [
           "Verified Play Store targetSdk 35 build with 152 KB signed .AAB bundle",
           "Dual-pane focus polish and fast local Wi-Fi transfer stability"
-        ]
-      }
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
+      },
+      "githubRepo": "https://github.com/lakhbeershah/om-file-manager"
     },
     {
       "id": "cable-tv",
@@ -326,7 +452,10 @@
       "gradEnd": "#EA580C",
       "iconType": "iptv",
       "screenshots": [
-        { "src": "screenshots/cabletv-live.png", "caption": "Live Channel Guide, Quality Badge & Clock/Weather HUD" }
+        {
+          "src": "screenshots/cabletv-live.png",
+          "caption": "Live Channel Guide, Quality Badge & Clock/Weather HUD"
+        }
       ],
       "permissions": [
         "Internet access (for HLS/M3U playlist playback, EPG metadata & optional weather HUD)"
@@ -383,7 +512,8 @@
         "changelog": [
           "v1.6: Added live CPCB weather/AQI indicator, larger clock HUD & stream quality badge",
           "Unified EPG auto-shift and instant category scrolling"
-        ]
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
         "packageId": "com.om.cabletv",
@@ -409,8 +539,10 @@
           "v1.6.0 Play Store Edition: Cleared bundled channels and added BYO M3U/M3U8 playlist manager",
           "Added D-pad friendly URL + file import modal and playlist switcher",
           "Built signed targetSdk 35 Release APK and .AAB bundle"
-        ]
-      }
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
+      },
+      "githubRepo": "https://github.com/lakhbeershah/cable-tv"
     },
     {
       "id": "gamebox-console",
@@ -421,8 +553,14 @@
       "gradEnd": "#2563EB",
       "iconType": "gamepad",
       "screenshots": [
-        { "src": "screenshots/gamebox-list.png", "caption": "GameBox Library, Favorites & Controller HUD" },
-        { "src": "screenshots/gamebox-play.png", "caption": "Instant Fullscreen Retro Playback on TV" }
+        {
+          "src": "screenshots/gamebox-list.png",
+          "caption": "GameBox Library, Favorites & Controller HUD"
+        },
+        {
+          "src": "screenshots/gamebox-play.png",
+          "caption": "Instant Fullscreen Retro Playback on TV"
+        }
       ],
       "permissions": [
         "Internet & Wi-Fi / Multicast (for wireless phone companion remote & Play Store Wi-Fi sync)",
@@ -481,7 +619,8 @@
         "changelog": [
           "Open-Source v1.0: Native C++ core built for arm64-v8a & armeabi-v7a with bundled classics",
           "Added Favorites filter, Page ±10 navigation & dual P1/P2 controller mapping"
-        ]
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
         "packageId": "com.OmGamebox.remoteplay",
@@ -506,8 +645,10 @@
         "changelog": [
           "Play Store v1.0 (com.OmGamebox.remoteplay): Built clean flavor with HAS_BUNDLED_ROMS = false",
           "Removed bundled ROM payload (90% smaller binary) and restricted permissions for Play compliance"
-        ]
-      }
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
+      },
+      "githubRepo": "https://github.com/lakhbeershah/gamebox-tv-console"
     }
   ]
 }

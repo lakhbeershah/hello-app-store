@@ -1,96 +1,215 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Om App Store — Open-Source &amp; Play Store Editions by Lanbir Shah</title>
-  <meta name="description" content="Om App Store by Lanbir Shah (Data Engineer, New Delhi, India). Download Open-Source APKs and Clean Play Store APK + AAB bundles for Android & Android TV." />
+  <title>Om App Store — Open-Source &amp; Android TV Suite</title>
+  <meta name="description" content="Official Om App Store by Lanbir Shah (lakhbeershah). Download verified Open-Source &amp; Play Store APKs, AABs, launch reels, and the native Android &amp; TV Store client." />
+  <meta name="theme-color" content="#0B0C10" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="container header-inner">
-      <button id="btnLogoHome" class="brand" type="button" aria-label="Om App Store Home">
-        <span class="brand-badge-3d">OM</span>
-        <span class="brand-text-wrap">
-          <span class="brand-name">Om App Store</span>
-          <span class="brand-origin">🇮🇳 Made in India</span>
-        </span>
-      </button>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-      <nav class="tabs" aria-label="App Editions">
-        <button class="tab-btn active" data-tab="opensource" type="button">
-          Open-Source Apps <span class="tab-count">5</span>
-        </button>
-        <button class="tab-btn" data-tab="playstore" type="button">
-          Play Store Apps <span class="tab-count">5</span>
-        </button>
-      </nav>
-
-      <div class="header-right">
-        <label class="search-wrap" aria-label="Search apps">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
-            <circle cx="11" cy="11" r="7" />
-            <path d="m20 20-3.5-3.5" />
+  <!-- Top Store Bar (matches reference dark manager aesthetic) -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Om App Store Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="url(#omGrad)"/>
+            <path d="M11 12.5C11 9.8 13.2 7.8 16 7.8C18.8 7.8 21 9.8 21 12.5V14H22.2C23.2 14 24 14.8 24 15.8V22.2C24 23.2 23.2 24 22.2 24H9.8C8.8 24 8 23.2 8 22.2V15.8C8 14.8 8.8 14 9.8 14H11V12.5ZM13.4 14H18.6V12.5C18.6 11.1 17.5 10.1 16 10.1C14.5 10.1 13.4 11.1 13.4 12.5V14Z" fill="#041F15"/>
+            <defs>
+              <linearGradient id="omGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#34D399"/>
+                <stop offset="1" stop-color="#01875F"/>
+              </linearGradient>
+            </defs>
           </svg>
-          <input id="searchInput" type="search" placeholder="Search apps..." autocomplete="off" />
-          <kbd>/</kbd>
-        </label>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Om App Store</span>
+          <span class="brand-sub">by lakhbeershah · Verified Releases</span>
+        </span>
+      </a>
 
-        <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Switch Light or Dark theme">
-          <span id="themeIcon">☾</span>
-          <span id="themeLabel">Dark</span>
+      <div class="topbar-actions">
+        <button id="searchToggleBtn" class="icon-btn" type="button" title="Search apps" aria-label="Toggle search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </button>
+
+        <div class="sort-wrap">
+          <button id="sortBtn" class="icon-btn" type="button" title="Sort apps" aria-label="Sort apps" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M6 12h12M10 18h4"/></svg>
+          </button>
+          <div id="sortMenu" class="dropdown-menu" hidden>
+            <button type="button" class="sort-opt active" data-sort="recommended">Recommended</button>
+            <button type="button" class="sort-opt" data-sort="updated">Recently Updated</button>
+            <button type="button" class="sort-opt" data-sort="name">Name (A–Z)</button>
+          </div>
+        </div>
+
+        <button id="refreshBtn" class="icon-btn" type="button" title="Reload apps.json" aria-label="Reload catalog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+        </button>
+
+        <button class="icon-btn" type="button" data-legal="about" title="Store &amp; signing info" aria-label="About Om App Store">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="searchDrawer" class="search-drawer" hidden>
+      <div class="container search-drawer-inner">
+        <input id="searchInput" type="search" placeholder="Search Om Launcher, Browser, Cable TV, GameBox, App Store..." autocomplete="off" />
+        <button id="clearSearchBtn" type="button" class="chip-clear">Clear</button>
       </div>
     </div>
   </header>
 
-  <main id="mainContent" class="container main-content"></main>
+  <main id="top" class="container main-content">
+    <!-- Filter & Edition Tabs -->
+    <nav class="filter-strip" aria-label="Store views">
+      <button class="filter-pill active" data-filter="all" type="button">
+        All <span id="countAll" class="pill-count">6</span>
+      </button>
+      <button class="filter-pill" data-filter="opensource" type="button">
+        Open-Source <span id="countOS" class="pill-count">6</span>
+      </button>
+      <button class="filter-pill" data-filter="playstore" type="button">
+        Play Store Clean <span id="countPS" class="pill-count">5</span>
+      </button>
+      <button class="filter-pill" data-filter="video" type="button">
+        With Launch Reel <span id="countVid" class="pill-count">1</span>
+      </button>
+    </nav>
 
-  <footer class="footer container">
-    <div class="footer-tricolor"></div>
-    <div class="footer-card">
-      <div class="footer-left">
-        <div class="footer-brand">
-          <span class="brand-badge-3d sm">OM</span>
-          <div>
-            <div class="footer-title">Built with ❤️ in New Delhi, India 🇮🇳</div>
-            <div class="footer-sub">Crafted by <strong>Lanbir Shah</strong> · Data Engineer &amp; Indie Android Developer</div>
-          </div>
+    <!-- Store Native APK + Promo Reel Spotlight Banner -->
+    <section class="spotlight-banner" aria-label="Native Store APK and Featured Launch Reel">
+      <div class="spotlight-copy">
+        <div class="spotlight-badge">
+          <span class="pulse-dot"></span>
+          <span>NATIVE ANDROID &amp; TV STORE · SIGNED &amp; VERIFIED</span>
         </div>
+        <h1>Install, Update &amp; Manage All Om Apps in 1 App</h1>
+        <p id="spotlightSub">
+          Get <strong>Om App Store v1.0.0</strong> (2.62 MB) for Android Phone &amp; Android TV — automatic GitHub version tracking, SHA-256 verification, 1-tap uninstall, and inline launch reels.
+        </p>
       </div>
+      <div class="spotlight-actions">
+        <a id="spotlightDownloadBtn" class="btn-emerald" href="https://github.com/lakhbeershah/om-app-store/releases/download/store-v1.0.0/OmAppStore-v1.0.0.apk" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          <span>Download Store APK</span>
+        </a>
+        <button id="spotlightReelBtn" class="btn-amber-ghost" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <span>Watch Om Launcher Reel</span>
+        </button>
+      </div>
+    </section>
 
+    <!-- Active Edition Context Strip -->
+    <section class="status-strip" aria-live="polite">
+      <div class="status-left">
+        <span class="status-icon">✓</span>
+        <span id="statusSummary">Showing 6 verified releases · SHA-256 Cert: 51:4D:50...FE:75:6B</span>
+      </div>
+      <div class="status-right">
+        <label class="mode-switch" title="Switch primary APK card link between Open-Source and Play Store Clean builds">
+          <span>Card Track:</span>
+          <select id="trackSelect" aria-label="Download track">
+            <option value="opensource">Open-Source / Direct</option>
+            <option value="playstore">Play Store Clean</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <!-- Apps Catalog Grid -->
+    <section id="appsGrid" class="apps-grid" aria-label="Applications Catalog"></section>
+    <div id="emptyState" class="empty-state" hidden>
+      <p>No matching apps found. Try clearing your search filter.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Om App Store</strong> · Signed releases hosted on GitHub Releases (`lakhbeershah/om-app-store`).
+      </div>
       <div class="footer-links">
-        <button class="footer-link-btn" data-modal="about" type="button">About Us</button>
-        <button class="footer-link-btn" data-modal="contact" type="button">Contact Us</button>
-        <button class="footer-link-btn" data-modal="privacy" type="button">Privacy Policy</button>
-        <button class="footer-link-btn" data-modal="terms" type="button">Terms &amp; License</button>
-        <a class="footer-link-btn" href="https://github.com/lakhbeershah/om-app-store" target="_blank" rel="noopener">GitHub Repo ↗</a>
+        <button type="button" class="link-btn" data-legal="about">About</button>
+        <button type="button" class="link-btn" data-legal="contact">Developer</button>
+        <button type="button" class="link-btn" data-legal="privacy">Privacy</button>
+        <button type="button" class="link-btn" data-legal="terms">Terms</button>
+        <a href="https://github.com/lakhbeershah" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>
 
-  <!-- Screenshot Lightbox -->
-  <div id="lightbox" class="lightbox" hidden>
-    <button id="lightboxClose" class="lightbox-close" type="button">Close</button>
-    <img id="lightboxImg" src="" alt="App screenshot preview" />
-  </div>
-
-  <!-- Info Modal (About Us / Contact Us / Privacy Policy / Terms) -->
-  <div id="infoModal" class="info-modal" hidden>
-    <div class="info-dialog" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
-      <div class="info-dialog-head">
-        <h2 id="infoModalTitle">Info</h2>
-        <button id="infoModalClose" class="btn-secondary" type="button">Close</button>
+  <!-- App Detail Modal (Overview + Video Player + Screenshots + Checksums + Reviews) -->
+  <div id="detailModal" class="modal-backdrop" hidden>
+    <div class="modal-card modal-xl" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <div class="modal-header">
+        <div class="modal-app-head">
+          <div id="detailIcon" class="app-icon-lg"></div>
+          <div>
+            <div class="detail-badges" id="detailBadges"></div>
+            <h2 id="detailTitle">App Title</h2>
+            <p id="detailPkg" class="mono muted-sm"></p>
+          </div>
+        </div>
+        <button id="closeDetailBtn" class="icon-btn" type="button" aria-label="Close details">✕</button>
       </div>
-      <div id="infoModalBody" class="info-dialog-body"></div>
+
+      <div class="modal-body" id="detailBody"></div>
     </div>
   </div>
 
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <!-- Quick Promo Video Modal -->
+  <div id="videoModal" class="modal-backdrop" hidden>
+    <div class="modal-card modal-video" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="pill-mini">OFFICIAL PROMO REEL</span>
+          <h3 id="videoModalTitle">Launch Reel</h3>
+        </div>
+        <button id="closeVideoBtn" class="icon-btn" type="button" aria-label="Close video">✕</button>
+      </div>
+      <div class="video-stage">
+        <video id="promoVideoEl" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="video-footer">
+        <span id="videoMetaText" class="muted-sm"></span>
+        <a id="videoDownloadLink" class="btn-secondary-sm" href="#" download>Download MP4</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox -->
+  <div id="lightboxModal" class="modal-backdrop" hidden>
+    <div class="lightbox-wrap">
+      <button id="closeLightboxBtn" class="icon-btn lightbox-close" type="button" aria-label="Close screenshot">✕</button>
+      <img id="lightboxImg" src="" alt="Screenshot preview" />
+      <p id="lightboxCap" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Legal / About Modal -->
+  <div id="legalModal" class="modal-backdrop" hidden>
+    <div class="modal-card modal-md" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+      <div class="modal-header">
+        <h2 id="legalTitle">About</h2>
+        <button id="closeLegalBtn" class="icon-btn" type="button" aria-label="Close info">✕</button>
+      </div>
+      <div id="legalBody" class="modal-body legal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="app.js"></script>
 </body>
