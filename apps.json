@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-05T19:05:00+05:30",
+  "generatedAt": "2026-12-05T19:45:00+05:30",
   "developer": {
     "name": "Lanbir Shah",
     "role": "Data Engineer & App Developer",
@@ -11,13 +11,14 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "1.0.0",
-    "versionCode": 1,
+    "versionName": "1.1.1",
+    "versionCode": 3,
     "apkSize": "2.62 MB",
-    "apkSha256": "D6C7BD16326A8B8D67B6BC67BC7763A813FAFA71CE53AA6786E7C8F331BA5F68",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.0.0/HelloAppStore-v1.0.0.apk",
+    "apkSha256": "EF29B809D9E37B5B3A847508903CE252CC0A68A5FB34C93DE364BBACB33B0E52",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.1.1/HelloAppStore-v1.1.1.apk",
     "changelog": [
-      "v1.0.0: Native Hello App Store client for Android Phones & Android TVs (com.hello.appstore) with live updates, SHA-256 verification, and inline launch reels."
+      "v1.1.1: Detects all legacy com.om.*/upstream package IDs in Updates & launch Update Available popup.",
+      "v1.1.0: Added launch Update Available checklist dialog, foreground PackageInstaller flow, and Open/Update/Delete buttons."
     ]
   },
   "apps": [
@@ -67,13 +68,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "1.0.0",
-        "versionCode": 1,
+        "version": "1.1.1",
+        "versionCode": 3,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "2.62 MB",
-        "apkSha256": "D6C7BD16326A8B8D67B6BC67BC7763A813FAFA71CE53AA6786E7C8F331BA5F68",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.0.0/HelloAppStore-v1.0.0.apk",
+        "apkSha256": "EF29B809D9E37B5B3A847508903CE252CC0A68A5FB34C93DE364BBACB33B0E52",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.1.1/HelloAppStore-v1.1.1.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Hello Studio app.",
         "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Hello Gamebox Console with SHA-256 integrity checks.",
@@ -83,10 +84,14 @@
           "Inline ExoPlayer promo reels & 12h update alerts"
         ],
         "changelog": [
-          "v1.0.0: Initial native Jetpack Compose Phone + Android TV release with self-update, SHA-256 verification, and Media3 video previews."
+          "v1.1.1: Detects all legacy com.om.*/upstream package IDs in Updates & launch Update Available popup.",
+          "v1.1.0: Added launch Update Available checklist dialog, foreground PackageInstaller flow, and Open/Update/Delete buttons."
         ]
       },
-      "playstore": null
+      "playstore": null,
+      "legacyPackageIds": [
+        "com.om.appstore"
+      ]
     },
     {
       "id": "hello-tv-launcher",
@@ -219,7 +224,11 @@
         "durationSec": 25.0,
         "aspect": "9:16",
         "title": "Hello TV Launcher v3.0 — Viraj Fast-Cut Launch Reel"
-      }
+      },
+      "legacyPackageIds": [
+        "com.om.tvlauncher",
+        "com.gathin.tvhome"
+      ]
     },
     {
       "id": "hello-tv-browser",
@@ -335,7 +344,11 @@
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/hello-tv-browser"
+      "githubRepo": "https://github.com/lakhbeershah/hello-tv-browser",
+      "legacyPackageIds": [
+        "com.om.tvbrowser",
+        "com.clean.browser"
+      ]
     },
     {
       "id": "hello-tv-file-manager",
@@ -441,7 +454,11 @@
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/hello-tv-file-manager"
+      "githubRepo": "https://github.com/lakhbeershah/hello-tv-file-manager",
+      "legacyPackageIds": [
+        "com.om.tvfilebox",
+        "com.example.tvfilebox"
+      ]
     },
     {
       "id": "hello-tv",
@@ -542,7 +559,12 @@
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/hello-tv"
+      "githubRepo": "https://github.com/lakhbeershah/hello-tv",
+      "legacyPackageIds": [
+        "com.om.cabletv",
+        "com.xiaomi.tvplus.copy",
+        "com.hinditv.live"
+      ]
     },
     {
       "id": "hello-gamebox",
@@ -648,7 +670,11 @@
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
-      "githubRepo": "https://github.com/lakhbeershah/hello-gamebox"
+      "githubRepo": "https://github.com/lakhbeershah/hello-gamebox",
+      "legacyPackageIds": [
+        "com.gamebox.nes",
+        "com.OmGamebox.remoteplay"
+      ]
     }
   ]
 }

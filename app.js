@@ -3,8 +3,6 @@
 
   const state = {
     catalog: null,
-    filter: 'all',
-    track: 'opensource',
     sort: 'recommended',
     query: '',
   };
@@ -13,10 +11,6 @@
     grid: document.getElementById('appsGrid'),
     empty: document.getElementById('emptyState'),
     statusSummary: document.getElementById('statusSummary'),
-    countAll: document.getElementById('countAll'),
-    countOS: document.getElementById('countOS'),
-    countPS: document.getElementById('countPS'),
-    countVid: document.getElementById('countVid'),
     searchToggleBtn: document.getElementById('searchToggleBtn'),
     searchDrawer: document.getElementById('searchDrawer'),
     searchInput: document.getElementById('searchInput'),
@@ -24,7 +18,6 @@
     sortBtn: document.getElementById('sortBtn'),
     sortMenu: document.getElementById('sortMenu'),
     refreshBtn: document.getElementById('refreshBtn'),
-    trackSelect: document.getElementById('trackSelect'),
     spotlightDownloadBtn: document.getElementById('spotlightDownloadBtn'),
     spotlightReelBtn: document.getElementById('spotlightReelBtn'),
     spotlightSub: document.getElementById('spotlightSub'),
@@ -86,18 +79,17 @@
       case 'files':
         return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg>';
       case 'cable':
+      case 'iptv':
         return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="m8 3 4 3 4-3M10 10l5 2.5-5 2.5v-5Z"/></svg>';
       case 'gamebox':
+      case 'gamepad':
       default:
         return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M6 12h4M8 10v4M15.5 11.5h.01M18 13.5h.01"/></svg>';
     }
   }
 
-  function pickEdition(app) {
-    if (state.filter === 'playstore') return { key: 'playstore', ed: app.playstore || app.opensource };
-    if (state.filter === 'opensource') return { key: 'opensource', ed: app.opensource || app.playstore };
-    if (state.track === 'playstore' && app.playstore) return { key: 'playstore', ed: app.playstore };
-    return { key: app.opensource ? 'opensource' : 'playstore', ed: app.opensource || app.playstore };
+  function primaryEdition(app) {
+    return app.opensource || app.playstore;
   }
 
   function filteredApps() {
@@ -105,31 +97,23 @@
     const q = state.query.trim().toLowerCase();
 
     let list = apps.filter((a) => {
-      if (state.filter === 'opensource' && !a.opensource) return false;
-      if (state.filter === 'playstore' && !a.playstore) return false;
-      if (state.filter === 'video' && !(a.promoVideo && a.promoVideo.mp4Url)) return false;
       if (!q) return true;
-      const hay = `${a.name} ${a.category} ${a.opensource?.packageId || ''} ${a.playstore?.packageId || ''} ${a.opensource?.shortDesc || ''}`.toLowerCase();
+      const ed = primaryEdition(a);
+      const hay = `${a.name} ${a.category} ${ed?.packageId || ''} ${ed?.shortDesc || ''}`.toLowerCase();
       return hay.includes(q);
     });
 
     if (state.sort === 'name') {
       list.sort((a, b) => a.name.localeCompare(b.name));
     } else if (state.sort === 'updated') {
-      list.sort((a, b) => (b.opensource?.versionCode || 0) - (a.opensource?.versionCode || 0));
+      list.sort((a, b) => ((primaryEdition(b)?.versionCode || 0) - (primaryEdition(a)?.versionCode || 0)));
     }
     return list;
   }
 
   function render() {
-    const apps = state.catalog?.apps || [];
-    els.countAll.textContent = apps.length;
-    els.countOS.textContent = apps.filter((a) => !!a.opensource).length;
-    els.countPS.textContent = apps.filter((a) => !!a.playstore).length;
-    els.countVid.textContent = apps.filter((a) => !!(a.promoVideo && a.promoVideo.mp4Url)).length;
-
     const list = filteredApps();
-    els.statusSummary.textContent = `Showing ${list.length} verified release${list.length === 1 ? '' : 's'} · Track: ${state.track === 'playstore' ? 'Play Store Clean' : 'Open-Source / Direct'} · Schema v${state.catalog?.schemaVersion || 2}`;
+    els.statusSummary.textContent = `Showing ${list.length} verified app${list.length === 1 ? '' : 's'} · Signed & SHA-256 Verified`;
 
     if (!list.length) {
       els.grid.innerHTML = '';
@@ -139,10 +123,8 @@
     els.empty.hidden = true;
 
     els.grid.innerHTML = list.map((app) => {
-      const { key, ed } = pickEdition(app);
-      const trackLabel = key === 'playstore' ? 'Play Store Clean' : 'Open-Source';
+      const ed = primaryEdition(app);
       const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
-      const aabBadge = ed?.aabUrl ? `<span class="tag-pill">AAB ${esc(ed.aabSize || '')}</span>` : '';
 
       return `
         <article class="app-card" data-app-id="${esc(app.id)}">
@@ -156,7 +138,6 @@
                 <span class="verified-dot" title="SHA-256 Verified">✓</span>
               </div>
               <div class="card-versions">
-                <span>Track: <strong>${esc(trackLabel)}</strong></span>
                 <span class="ver-latest">Latest: v${esc(ed?.version || '1.0')}</span>
                 <span>• ${esc(ed?.apkSize || '')}</span>
               </div>
@@ -169,13 +150,12 @@
           <div class="card-tags">
             <span class="tag-pill">★ ${esc(app.rating || '4.9')}</span>
             <span class="tag-pill">${esc(ed?.minSdk || 'Android 8.0+')}</span>
-            ${aabBadge}
             ${hasReel ? `<button type="button" class="tag-pill video" data-action="reel" data-id="${esc(app.id)}">▶ Watch Reel (${Math.round(app.promoVideo.durationSec || 25)}s)</button>` : ''}
           </div>
 
           <div class="card-actions">
-            <a class="${key === 'playstore' ? 'btn-act-amber' : 'btn-act-primary'}" href="${esc(ed?.apkUrl || '#')}" download>
-              ⬇ Download APK
+            <a class="btn-act-primary" href="${esc(ed?.apkUrl || '#')}" download>
+              ⬇ Install APK
             </a>
             <button type="button" class="btn-act-secondary" data-action="detail" data-id="${esc(app.id)}">
               Details
@@ -188,14 +168,11 @@
     }).join('');
   }
 
-  function openDetail(appId, forcedEdition) {
+  function openDetail(appId) {
     const app = (state.catalog?.apps || []).find((x) => x.id === appId);
     if (!app) return;
 
-    const picked = forcedEdition
-      ? { key: forcedEdition, ed: app[forcedEdition] || app.opensource || app.playstore }
-      : pickEdition(app);
-    const { key, ed } = picked;
+    const ed = primaryEdition(app);
 
     els.detailIcon.style.background = `linear-gradient(135deg, ${app.gradStart || '#10B981'}, ${app.gradEnd || '#01875F'})`;
     els.detailIcon.innerHTML = iconSvg(app.iconType);
@@ -207,13 +184,6 @@
       <span class="pill-mini">★ ${esc(app.rating || '4.9')}</span>
       ${app.promoVideo?.mp4Url ? '<span class="pill-mini">Launch Reel</span>' : ''}
     `;
-
-    const edSwitcher = (app.opensource && app.playstore) ? `
-      <div class="edition-switch">
-        <button type="button" class="ed-tab ${key === 'opensource' ? 'active' : ''}" data-ed="opensource">Open-Source (${esc(app.opensource.apkSize)})</button>
-        <button type="button" class="ed-tab ${key === 'playstore' ? 'active' : ''}" data-ed="playstore">Play Store Clean (${esc(app.playstore.apkSize)})</button>
-      </div>
-    ` : '';
 
     const videoBlock = app.promoVideo?.mp4Url ? `
       <div class="detail-section">
@@ -240,7 +210,7 @@
 
     const featBlock = (app.detailedFunctions || []).length ? `
       <div class="detail-section">
-        <h3>Architecture &amp; Capabilities</h3>
+        <h3>Capabilities</h3>
         <div class="feature-grid">
           ${app.detailedFunctions.map((f) => `
             <div class="feature-item">
@@ -283,10 +253,8 @@
     ` : '';
 
     els.detailBody.innerHTML = `
-      ${edSwitcher}
       <div class="card-actions">
-        <a class="btn-act-primary" href="${esc(ed?.apkUrl || '#')}" download>⬇ Download APK (${esc(ed?.apkSize || '')})</a>
-        ${ed?.aabUrl ? `<a class="btn-act-amber" href="${esc(ed.aabUrl)}" download>⬇ Download AAB (${esc(ed.aabSize || '')})</a>` : ''}
+        <a class="btn-act-primary" href="${esc(ed?.apkUrl || '#')}" download>⬇ Install APK (${esc(ed?.apkSize || '')})</a>
         ${app.githubRepo ? `<a class="btn-act-secondary" href="${esc(app.githubRepo)}" target="_blank" rel="noopener">GitHub Repo ↗</a>` : ''}
       </div>
 
@@ -313,9 +281,6 @@
       ${reviewBlock}
     `;
 
-    els.detailBody.querySelectorAll('.ed-tab').forEach((btn) => {
-      btn.addEventListener('click', () => openDetail(appId, btn.dataset.ed));
-    });
     els.detailBody.querySelectorAll('.shot-thumb').forEach((btn) => {
       btn.addEventListener('click', () => {
         els.lightboxImg.src = btn.dataset.src;
@@ -353,8 +318,8 @@
       about: {
         title: 'About Hello App Store',
         html: `
-          <p><strong>Hello App Store</strong> distributes signed Open-Source and Play Store Clean builds for Android phones and Android TVs directly from GitHub Releases.</p>
-          <p>Every binary listed in <code>apps.json</code> is signed with the central Hello Studio certificate (<code>51:4D:50...FE:75:6B</code>) and validated with SHA-256 checksums before installation in the native Android client.</p>
+          <p><strong>Hello App Store</strong> distributes signed releases for Android phones and Android TVs directly from GitHub Releases.</p>
+          <p>Inside the native Hello App Store app, you get 1-tap Install, Update, Open, Uninstall, and launch update checklists with SHA-256 verification.</p>
         `,
       },
       contact: {
@@ -375,8 +340,7 @@
       terms: {
         title: 'Terms & Verification',
         html: `
-          <p>Open-Source tracks are provided free of ads and trackers. Play Store Clean tracks include Google Play-compliant AAB bundles without non-Play self-update code.</p>
-          <p>Always verify APK SHA-256 digests when sideloading manually; the native Hello App Store app checks every SHA-256 automatically before invoking Android PackageInstaller.</p>
+          <p>All apps are signed with the same Hello Studio certificate and verified by SHA-256 checksums before Android PackageInstaller installs or updates them.</p>
         `,
       },
     };
@@ -394,28 +358,13 @@
       if (state.catalog?.storeSelfUpdate) {
         const su = state.catalog.storeSelfUpdate;
         els.spotlightDownloadBtn.href = su.apkUrl || els.spotlightDownloadBtn.href;
-        els.spotlightSub.innerHTML = `Get <strong>Hello App Store v${esc(su.versionName)}</strong> (${esc(su.apkSize)}) for Android Phone &amp; Android TV — automatic GitHub version tracking, SHA-256 verification, 1-tap uninstall, and inline launch reels.`;
+        els.spotlightSub.innerHTML = `Get <strong>Hello App Store v${esc(su.versionName)}</strong> (${esc(su.apkSize)}) on your Android Phone or TV — automatic update popups on launch, instant 1-tap Install/Update/Open/Uninstall, and inline launch reels.`;
       }
       render();
     } catch (err) {
       els.statusSummary.textContent = `Failed to load apps.json: ${err.message}`;
     }
   }
-
-  // Wire events
-  document.querySelectorAll('.filter-pill').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter-pill').forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
-      state.filter = btn.dataset.filter;
-      render();
-    });
-  });
-
-  els.trackSelect.addEventListener('change', () => {
-    state.track = els.trackSelect.value;
-    render();
-  });
 
   els.searchToggleBtn.addEventListener('click', () => {
     els.searchDrawer.hidden = !els.searchDrawer.hidden;

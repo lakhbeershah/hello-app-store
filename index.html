@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello App Store — Open-Source &amp; Android TV Suite</title>
-  <meta name="description" content="Official Hello App Store by Lanbir Shah (lakhbeershah). Download verified Open-Source &amp; Play Store APKs, AABs, launch reels, and the native Android &amp; TV Store client." />
+  <title>Hello App Store — Android &amp; Android TV Suite</title>
+  <meta name="description" content="Official Hello App Store by Lanbir Shah (lakhbeershah). Install and update verified Hello TV Launcher, Browser, File Manager, Hello TV, Hello Gamebox, and Hello App Store APKs." />
   <meta name="theme-color" content="#0B0C10" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,7 +14,6 @@
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
 
-  <!-- Top Store Bar (matches reference dark manager aesthetic) -->
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand" href="#top" aria-label="Hello App Store Home">
@@ -52,7 +51,7 @@
           </div>
         </div>
 
-        <button id="refreshBtn" class="icon-btn" type="button" title="Reload apps.json" aria-label="Reload catalog">
+        <button id="refreshBtn" class="icon-btn" type="button" title="Reload catalog" aria-label="Reload catalog">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
         </button>
 
@@ -64,45 +63,29 @@
 
     <div id="searchDrawer" class="search-drawer" hidden>
       <div class="container search-drawer-inner">
-        <input id="searchInput" type="search" placeholder="Search Hello TV Launcher, Browser, Hello TV, Gamebox, App Store..." autocomplete="off" />
+        <input id="searchInput" type="search" placeholder="Search Hello App Store, Launcher, Browser, Hello TV, Gamebox..." autocomplete="off" />
         <button id="clearSearchBtn" type="button" class="chip-clear">Clear</button>
       </div>
     </div>
   </header>
 
   <main id="top" class="container main-content">
-    <!-- Filter & Edition Tabs -->
-    <nav class="filter-strip" aria-label="Store views">
-      <button class="filter-pill active" data-filter="all" type="button">
-        All <span id="countAll" class="pill-count">6</span>
-      </button>
-      <button class="filter-pill" data-filter="opensource" type="button">
-        Open-Source <span id="countOS" class="pill-count">6</span>
-      </button>
-      <button class="filter-pill" data-filter="playstore" type="button">
-        Play Store Clean <span id="countPS" class="pill-count">5</span>
-      </button>
-      <button class="filter-pill" data-filter="video" type="button">
-        With Launch Reel <span id="countVid" class="pill-count">1</span>
-      </button>
-    </nav>
-
-    <!-- Store Native APK + Promo Reel Spotlight Banner -->
+    <!-- Native Store APK Spotlight Banner -->
     <section class="spotlight-banner" aria-label="Native Store APK and Featured Launch Reel">
       <div class="spotlight-copy">
         <div class="spotlight-badge">
           <span class="pulse-dot"></span>
-          <span>NATIVE ANDROID &amp; TV STORE · SIGNED &amp; VERIFIED</span>
+          <span>NATIVE ANDROID &amp; TV STORE · 1-TAP INSTALL, UPDATE &amp; UNINSTALL</span>
         </div>
         <h1>Install, Update &amp; Manage All Hello Apps in 1 App</h1>
         <p id="spotlightSub">
-          Get <strong>Hello App Store v1.0.0</strong> (2.62 MB) for Android Phone &amp; Android TV — automatic GitHub version tracking, SHA-256 verification, 1-tap uninstall, and inline launch reels.
+          Get <strong>Hello App Store v1.1.1</strong> (2.62 MB) on your Android Phone or TV — automatic update popups on launch, instant 1-tap Install/Update/Open/Uninstall, and inline launch reels.
         </p>
       </div>
       <div class="spotlight-actions">
-        <a id="spotlightDownloadBtn" class="btn-emerald" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.0.0/HelloAppStore-v1.0.0.apk" download>
+        <a id="spotlightDownloadBtn" class="btn-emerald" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.1.1/HelloAppStore-v1.1.1.apk" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          <span>Download Store APK</span>
+          <span>Install Hello App Store APK</span>
         </a>
         <button id="spotlightReelBtn" class="btn-amber-ghost" type="button">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -111,24 +94,15 @@
       </div>
     </section>
 
-    <!-- Active Edition Context Strip -->
+    <!-- Status Strip -->
     <section class="status-strip" aria-live="polite">
       <div class="status-left">
         <span class="status-icon">✓</span>
-        <span id="statusSummary">Showing 6 verified releases · SHA-256 Cert: 51:4D:50...FE:75:6B</span>
-      </div>
-      <div class="status-right">
-        <label class="mode-switch" title="Switch primary APK card link between Open-Source and Play Store Clean builds">
-          <span>Card Track:</span>
-          <select id="trackSelect" aria-label="Download track">
-            <option value="opensource">Open-Source / Direct</option>
-            <option value="playstore">Play Store Clean</option>
-          </select>
-        </label>
+        <span id="statusSummary">Showing 6 verified apps · Signed &amp; SHA-256 Verified</span>
       </div>
     </section>
 
-    <!-- Apps Catalog Grid -->
+    <!-- Clean Single App Catalog Grid -->
     <section id="appsGrid" class="apps-grid" aria-label="Applications Catalog"></section>
     <div id="emptyState" class="empty-state" hidden>
       <p>No matching apps found. Try clearing your search filter.</p>
@@ -150,7 +124,7 @@
     </div>
   </footer>
 
-  <!-- App Detail Modal (Overview + Video Player + Screenshots + Checksums + Reviews) -->
+  <!-- App Detail Modal -->
   <div id="detailModal" class="modal-backdrop" hidden>
     <div class="modal-card modal-xl" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
       <div class="modal-header">
