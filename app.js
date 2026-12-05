@@ -1,12 +1,12 @@
 (() => {
   'use strict';
 
-  const DUAL_IDS = new Set(['hello-tv-browser', 'hello-tv', 'hello-gamebox']);
-
   const state = {
     catalog: null,
     sort: 'recommended',
     query: '',
+    etag: null,
+    lastRaw: '',
   };
 
   const els = {
@@ -97,10 +97,6 @@
     return app.opensource || app.playstore;
   }
 
-  function isDual(app) {
-    return (app.dualEditionButtons || DUAL_IDS.has(app.id)) && app.opensource && app.playstore;
-  }
-
   function filteredApps() {
     const apps = (state.catalog?.apps || []).filter((a) => a.id !== 'hello-app-store');
     const q = state.query.trim().toLowerCase();
@@ -108,7 +104,7 @@
     let list = apps.filter((a) => {
       if (!q) return true;
       const ed = primaryEdition(a);
-      const hay = `${a.name} ${a.category} ${ed?.packageId || ''} ${a.playstore?.packageId || ''} ${ed?.shortDesc || ''}`.toLowerCase();
+      const hay = `${a.name} ${a.category} ${ed?.packageId || ''} ${ed?.shortDesc || ''}`.toLowerCase();
       return hay.includes(q);
     });
 
@@ -121,16 +117,6 @@
   }
 
   function renderDownloadButtons(app) {
-    if (isDual(app)) {
-      return `
-        <a class="btn-act-blue" href="${esc(app.opensource.apkUrl || '#')}" download title="Open Source APK (${esc(app.opensource.apkSize || '')})">
-          ${dlSvg}<span>Open Source</span>
-        </a>
-        <a class="btn-act-clean" href="${esc(app.playstore.apkUrl || '#')}" download title="Clean Play-Safe APK (${esc(app.playstore.apkSize || '')})">
-          ${dlSvg}<span>Clean APK</span>
-        </a>
-      `;
-    }
     const ed = primaryEdition(app);
     return `
       <a class="btn-act-blue" href="${esc(ed?.apkUrl || '#')}" download>
@@ -153,7 +139,7 @@
     els.grid.innerHTML = list.map((app) => {
       const ed = primaryEdition(app);
       const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
-      const pkgText = isDual(app) ? `${ed?.packageId || ''} / .clean` : (ed?.packageId || '');
+      const pkgText = ed?.packageId || '';
 
       return `
         <article class="app-card" data-app-id="${esc(app.id)}">
@@ -290,13 +276,8 @@
         <p style="margin:0;color:#CBD5E1;font-size:0.9rem;">${esc(ed?.about || ed?.shortDesc || '')}</p>
         ${ed?.apkSha256 ? `
           <div style="margin-top:12px;">
-            <span class="muted-sm">${isDual(app) ? 'Open Source APK SHA-256' : 'APK SHA-256 Checksum'}</span>
+            <span class="muted-sm">Open Source APK SHA-256 Checksum</span>
             <div class="checksum-box">${esc(ed.apkSha256)}</div>
-          </div>` : ''}
-        ${(isDual(app) && app.playstore?.apkSha256) ? `
-          <div style="margin-top:10px;">
-            <span class="muted-sm">Clean APK SHA-256 (${esc(app.playstore.packageId)})</span>
-            <div class="checksum-box">${esc(app.playstore.apkSha256)}</div>
           </div>` : ''}
         ${ed?.signingCertSha256 ? `
           <div style="margin-top:10px;">
@@ -352,8 +333,8 @@
       about: {
         title: 'About Hello App Store & Verified Security',
         html: `
-          <p><strong>Hello App Store ${su ? `v${esc(su.versionName)}` : ''}</strong> distributes signed releases for Android phones and Android TVs directly from GitHub Releases.</p>
-          <p>Apps with restricted links (Browser, Hello TV, Hello Gamebox) provide both <strong>Open Source</strong> and <strong>Clean APK</strong> downloads. Installing the native store client gives automatic update popups matching the edition already on your phone.</p>
+          <p><strong>Hello App Store ${su ? `v${esc(su.versionName)}` : ''}</strong> distributes 100% Open Source signed releases for Android phones and Android TVs directly from GitHub Releases.</p>
+          <p>Installing the native store app provides instant real-time update popups whenever a new build deploys, plus 1-tap Open &amp; Delete management.</p>
           <p class="muted-sm">Signing Certificate SHA-256:</p>
           <div class="checksum-box">${esc(cert)}</div>
           <p style="margin-top:12px;">Repository: <a href="https://github.com/lakhbeershah/hello-app-store" target="_blank" rel="noopener" style="color:#34D399">github.com/lakhbeershah/hello-app-store ↗</a></p>
@@ -387,19 +368,32 @@
     els.legalModal.hidden = false;
   }
 
-  async function loadCatalog(force = false) {
+  async function loadCatalog(force = false, fromAutoCheck = false) {
     try {
-      const res = await fetch(`apps.json${force ? `?t=${Date.now()}` : ''}`, { cache: force ? 'no-store' : 'default' });
+      const headers = {};
+      if (!force && state.etag) headers['If-None-Match'] = state.etag;
+      const res = await fetch(`apps.json${force ? `?t=${Date.now()}` : ''}`, {
+        cache: force ? 'no-store' : 'no-cache',
+        headers,
+      });
+      if (res.status === 304) return;
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      state.catalog = await res.json();
+      const nextEtag = res.headers.get('ETag');
+      if (nextEtag) state.etag = nextEtag;
+      const raw = await res.text();
+      if (fromAutoCheck && raw === state.lastRaw) return;
+      const changed = Boolean(state.lastRaw && raw !== state.lastRaw);
+      state.lastRaw = raw;
+      state.catalog = JSON.parse(raw);
       if (state.catalog?.storeSelfUpdate) {
         const su = state.catalog.storeSelfUpdate;
         els.spotlightDownloadBtn.href = su.apkUrl || els.spotlightDownloadBtn.href;
-        els.spotlightSub.innerHTML = `Download <strong>Hello App Store v${esc(su.versionName)}</strong> (${esc(su.apkSize)}) for Android Phone &amp; Android TV — automatic update popups on launch, matching Open Source / Clean APK updates, and 1-tap Open &amp; Delete.`;
+        els.spotlightSub.innerHTML = `Download <strong>Hello App Store v${esc(su.versionName)}</strong> (${esc(su.apkSize)}) for Android Phone &amp; Android TV — real-time automatic update popups when new releases deploy, verified Open Source APKs, and 1-tap Open &amp; Delete.`;
       }
       render();
+      if (changed) showToast('New release live! Catalog auto-updated.');
     } catch (err) {
-      els.statusSummary.textContent = `Failed to load apps.json: ${err.message}`;
+      if (!fromAutoCheck) els.statusSummary.textContent = `Failed to load apps.json: ${err.message}`;
     }
   }
 
@@ -483,4 +477,7 @@
   });
 
   loadCatalog(false);
+  setInterval(() => {
+    if (!document.hidden) loadCatalog(false, true);
+  }, 30000);
 })();
