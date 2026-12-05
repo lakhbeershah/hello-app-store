@@ -246,10 +246,30 @@
 
     const changelogBlock = (ed?.changelog || []).length ? `
       <div class="detail-section">
-        <h3>Changelog (v${esc(ed.version)})</h3>
+        <h3>What's New (v${esc(ed.version)})</h3>
         <ul class="detail-list">
           ${ed.changelog.map((c) => `<li>${esc(c)}</li>`).join('')}
         </ul>
+      </div>
+    ` : '';
+
+    const historyBlock = (app.versionHistory || []).length ? `
+      <div class="detail-section">
+        <h3>Version History &amp; Previous APKs</h3>
+        <div class="history-list">
+          ${app.versionHistory.map((vh, idx) => `
+            <div class="history-card ${idx === 0 ? 'latest' : ''}">
+              <div class="history-head">
+                <div>
+                  <div class="history-title">v${esc(vh.version)} ${idx === 0 ? '(Latest)' : '(Previous)'}</div>
+                  <div class="history-meta mono">${esc(vh.apkFileName || '')} · ${esc(vh.apkSize || '')} · ${esc(vh.releaseDate || '')}</div>
+                </div>
+                ${vh.apkUrl ? `<a class="btn-mini-apk" href="${esc(vh.apkUrl)}" download>${dlSvg}<span>Download v${esc(vh.version)}</span></a>` : ''}
+              </div>
+              ${(vh.changes || []).length ? `<ul class="detail-list" style="margin-top:8px;">${vh.changes.map((ch) => `<li>${esc(ch)}</li>`).join('')}</ul>` : ''}
+            </div>
+          `).join('')}
+        </div>
       </div>
     ` : '';
 
@@ -290,6 +310,7 @@
       ${shotsBlock}
       ${featBlock}
       ${changelogBlock}
+      ${historyBlock}
       ${permBlock}
       ${reviewBlock}
     `;
@@ -299,10 +320,12 @@
         els.lightboxImg.src = btn.dataset.src;
         els.lightboxCap.textContent = btn.dataset.cap || '';
         els.lightboxModal.hidden = false;
+        pushModalHistory();
       });
     });
 
     els.detailModal.hidden = false;
+    pushModalHistory();
   }
 
   function openReel(appId) {
@@ -315,6 +338,7 @@
     els.videoMetaText.textContent = `${app.name} · ${pv.aspect || '9:16'} · ~${Math.round(pv.durationSec || 25)}s MP4`;
     els.videoDownloadLink.href = pv.mp4Url;
     els.videoModal.hidden = false;
+    pushModalHistory();
     els.promoVideoEl.play().catch(() => {});
   }
 
@@ -331,13 +355,33 @@
     const cert = state.catalog?.apps?.[0]?.opensource?.signingCertSha256 || '51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B';
     const map = {
       about: {
-        title: 'About Hello App Store & Verified Security',
+        title: 'About Hello App Store & Release History',
         html: `
           <p><strong>Hello App Store ${su ? `v${esc(su.versionName)}` : ''}</strong> distributes 100% Open Source signed releases for Android phones and Android TVs directly from GitHub Releases.</p>
           <p>Installing the native store app provides instant real-time update popups whenever a new build deploys, plus 1-tap Open &amp; Delete management.</p>
           <p class="muted-sm">Signing Certificate SHA-256:</p>
           <div class="checksum-box">${esc(cert)}</div>
           <p style="margin-top:12px;">Repository: <a href="https://github.com/lakhbeershah/hello-app-store" target="_blank" rel="noopener" style="color:#34D399">github.com/lakhbeershah/hello-app-store ↗</a></p>
+          ${(() => {
+            const selfApp = (state.catalog?.apps || []).find((a) => a.id === 'hello-app-store');
+            const vhs = selfApp?.versionHistory || [];
+            if (!vhs.length) return '';
+            return `<h3 style="margin-top:16px;font-size:0.95rem;">Hello App Store Version History</h3>
+              <div class="history-list" style="margin-top:8px;">
+                ${vhs.map((vh, idx) => `
+                  <div class="history-card ${idx === 0 ? 'latest' : ''}">
+                    <div class="history-head">
+                      <div>
+                        <div class="history-title">v${esc(vh.version)} ${idx === 0 ? '(Latest)' : ''}</div>
+                        <div class="history-meta mono">${esc(vh.apkFileName || '')} · ${esc(vh.apkSize || '')} · ${esc(vh.releaseDate || '')}</div>
+                      </div>
+                      ${vh.apkUrl ? `<a class="btn-mini-apk" href="${esc(vh.apkUrl)}" download>${dlSvg}<span>APK</span></a>` : ''}
+                    </div>
+                    ${(vh.changes || []).length ? `<ul class="detail-list" style="margin-top:6px;">${vh.changes.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
+                  </div>
+                `).join('')}
+              </div>`;
+          })()}
         `,
       },
       contact: {
@@ -366,6 +410,7 @@
     els.legalTitle.textContent = item.title;
     els.legalBody.innerHTML = item.html;
     els.legalModal.hidden = false;
+    pushModalHistory();
   }
 
   async function loadCatalog(force = false, fromAutoCheck = false) {
@@ -454,6 +499,14 @@
   });
 
   let lastFocusBeforeModal = null;
+  let modalHistoryDepth = 0;
+
+  function pushModalHistory() {
+    try {
+      history.pushState({ helloModal: true }, '');
+      modalHistoryDepth++;
+    } catch (_) {}
+  }
 
   function setTvFocus(el) {
     if (!el || typeof el.focus !== 'function') return;
@@ -463,17 +516,37 @@
     try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' }); } catch (_) {}
   }
 
-  function closeOpenModals() {
+  function closeOpenModals(fromPopState = false) {
     els.detailModal.hidden = true;
     closeVideoModal();
     els.lightboxModal.hidden = true;
     els.legalModal.hidden = true;
+    if (!fromPopState && modalHistoryDepth > 0) {
+      const steps = modalHistoryDepth;
+      modalHistoryDepth = 0;
+      try { history.go(-steps); } catch (_) {}
+    } else if (fromPopState && modalHistoryDepth > 0) {
+      modalHistoryDepth = Math.max(0, modalHistoryDepth - 1);
+    }
     if (lastFocusBeforeModal && document.contains(lastFocusBeforeModal)) {
       const target = lastFocusBeforeModal;
       lastFocusBeforeModal = null;
       setTimeout(() => setTvFocus(target), 30);
     }
   }
+
+  window.addEventListener('popstate', () => {
+    if (activeModalRoot()) {
+      closeOpenModals(true);
+    }
+  });
+
+  window._cleanTvCloseTopModal = function () {
+    const m = activeModalRoot();
+    if (!m) return false;
+    closeOpenModals(false);
+    return true;
+  };
 
   function activeModalRoot() {
     const modals = [els.lightboxModal, els.videoModal, els.detailModal, els.legalModal];
@@ -557,14 +630,14 @@
     }
   });
 
-  els.closeDetailBtn.addEventListener('click', closeOpenModals);
-  els.closeVideoBtn.addEventListener('click', closeOpenModals);
-  els.closeLightboxBtn.addEventListener('click', closeOpenModals);
-  els.closeLegalBtn.addEventListener('click', closeOpenModals);
+  els.closeDetailBtn.addEventListener('click', () => closeOpenModals(false));
+  els.closeVideoBtn.addEventListener('click', () => closeOpenModals(false));
+  els.closeLightboxBtn.addEventListener('click', () => closeOpenModals(false));
+  els.closeLegalBtn.addEventListener('click', () => closeOpenModals(false));
 
   [els.detailModal, els.videoModal, els.lightboxModal, els.legalModal].forEach((m) => {
     m.addEventListener('click', (e) => {
-      if (e.target === m) closeOpenModals();
+      if (e.target === m) closeOpenModals(false);
     });
   });
 
@@ -572,7 +645,7 @@
     if (e.key === 'Escape' || e.key === 'GoBack' || e.key === 'BrowserBack') {
       if (activeModalRoot()) {
         e.preventDefault();
-        closeOpenModals();
+        closeOpenModals(false);
       }
       return;
     }

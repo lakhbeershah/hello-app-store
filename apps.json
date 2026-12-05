@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-05T21:30:00+05:30",
+  "generatedAt": "2026-12-05T22:01:00+05:30",
   "developer": {
     "name": "Lanbir Shah",
     "role": "Data Engineer & App Developer",
@@ -12,12 +12,12 @@
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
     "versionName": "5.12.21",
-    "versionCode": 261205210,
+    "versionCode": 261205212,
     "apkSize": "2.63 MB",
-    "apkSha256": "1FCA4E114829403B41C6A1E37352DDB726F0E7EE97B4135A2E8CCC15FB9FAEED",
+    "apkSha256": "BC58C9C52E8DDC83C7C5824A68AB240B5113430DA3CAF4F7E99131D6218F7C23",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.21/HelloAppStore-5.12.21.apk",
     "changelog": [
-      "v5.12.21: Fixed Android TV D-Pad card focus vs Open/Delete buttons, unmistakable Cyan focus highlights, exact scroll & D-Pad focus restoration on Back, and confirmed true in-place updates preserving all app settings."
+      "v5.12.21: Fixed Android TV foreground Cyan focus outline across cards, chips & buttons, added full Version History + previous APKs archive, and Update summary notes in popup."
     ]
   },
   "apps": [
@@ -68,24 +68,55 @@
       "opensource": {
         "packageId": "com.hello.appstore",
         "version": "5.12.21",
-        "versionCode": 261205210,
+        "versionCode": 261205212,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "2.63 MB",
-        "apkSha256": "1FCA4E114829403B41C6A1E37352DDB726F0E7EE97B4135A2E8CCC15FB9FAEED",
+        "apkSha256": "BC58C9C52E8DDC83C7C5824A68AB240B5113430DA3CAF4F7E99131D6218F7C23",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.21/HelloAppStore-5.12.21.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Open Source Hello Studio app.",
         "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks and live release popups.",
         "summaryBullets": [
-          "True TV D-Pad navigation with Neon Cyan focus rings & Back focus restoration",
-          "In-place package updates preserving all app data and user settings",
-          "Real-time ETag live update popups when screen is open (zero battery drain)"
+          "True TV D-Pad foreground Cyan focus rings on filter chips, cards & buttons",
+          "What's New notes in Update popup & Version History with downloadable previous APKs",
+          "In-place package updates preserving all app data and user settings"
         ],
         "changelog": [
-          "v5.12.21: Fixed TV D-Pad Open/Delete button reachability, added Cyan focus highlight ring, preserved grid scroll & D-Pad focus on Back, and improved update status clarity."
+          "v5.12.21: Fixed TV focus disappearance below Search (foreground drawWithContent Neon Cyan outline), added Update changelog bullets in popup, Version History with archived APKs, and preserved scroll/focus on Back."
         ]
       },
+      "versionHistory": [
+        {
+          "version": "5.12.21",
+          "versionCode": 261205212,
+          "releaseDate": "2026-12-05 22:00 IST",
+          "apkFileName": "HelloAppStore-5.12.21.apk",
+          "apkSize": "2.63 MB",
+          "apkSha256": "BC58C9C52E8DDC83C7C5824A68AB240B5113430DA3CAF4F7E99131D6218F7C23",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.21/HelloAppStore-5.12.21.apk",
+          "changes": [
+            "Fixed invisible D-Pad selection below Search using foreground drawWithContent Neon Cyan outline",
+            "Split outer card focus trap so Open / Update / Delete / Details are directly selectable on TV",
+            "Added Update changelog summary inside Update Available popup + full Version History & archived APK downloads",
+            "Preserved grid scroll & exact D-Pad focus when returning via Back"
+          ]
+        },
+        {
+          "version": "5.12.20",
+          "versionCode": 26120520,
+          "releaseDate": "2026-12-05 20:40 IST",
+          "apkFileName": "HelloAppStore-5.12.20.apk",
+          "apkSize": "2.63 MB",
+          "apkSha256": "D073FF2DC915AE5E171FCD3A2DF8343630678B31820A7F92FF968C21020A79AF",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-archive-5.12.20/HelloAppStore-5.12.20.apk",
+          "changes": [
+            "Adopted date.month.hour versioning across entire Hello suite",
+            "Added real-time ETag live update popups while active + removed 6h polling bloat",
+            "Unified 100% Open Source single Blue Download button"
+          ]
+        }
+      ],
       "playstore": null,
       "legacyPackageIds": [
         "com.om.appstore"
@@ -202,6 +233,34 @@
         "com.om.tvlauncher",
         "com.gathin.tvhome"
       ],
+      "versionHistory": [
+        {
+          "version": "5.12.21",
+          "versionCode": 261205210,
+          "releaseDate": "2026-12-05 21:30 IST",
+          "apkFileName": "HelloTvLauncher-OpenSource.apk",
+          "apkSize": "36.82 MB",
+          "apkSha256": "BF0DD0E7E15EE363C57101FA8B5A80420B87E7F40F758DC6D64A29E48F5013E8",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTvLauncher-OpenSource.apk",
+          "changes": [
+            "Verified identical signing certificate & monotonic versionCode 261205210 for settings-preserving in-place updates",
+            "3-tab Studio (Layout, Clock/System synced with Screensaver, Permissions & Default Home)"
+          ]
+        },
+        {
+          "version": "5.12.20",
+          "versionCode": 26120520,
+          "releaseDate": "2026-12-05 20:28 IST",
+          "apkFileName": "HelloTvLauncher-5.12.20.apk",
+          "apkSize": "36.82 MB",
+          "apkSha256": "E48A14D80982CA11513080A6EFE92A0AAAE4028F3EFBA1DC657E6FE77FAA1CB6",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-archive-5.12.20/HelloTvLauncher-5.12.20.apk",
+          "changes": [
+            "Adopted date.month.hour versioning (5.12.20)",
+            "Control Center breathing glow, Ambient Screensaver clock sync & Android 12–15 Bluetooth permission fix"
+          ]
+        }
+      ],
       "dualEditionButtons": false
     },
     {
@@ -270,24 +329,22 @@
       "opensource": {
         "packageId": "com.hello.tvbrowser",
         "version": "5.12.21",
-        "versionCode": 261205210,
+        "versionCode": 261205212,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "585 KB",
-        "apkSha256": "887BAB5D7B5A49B6E4CE5A2014E2A43E177475FB67E1A830FC03748FD4DD0F14",
+        "apkSha256": "D0EA2F9D6D7228D0F3F98292EFFCB531AF9034D95322C4603B199A862AA0251F",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTvBrowser-OpenSource.apk",
-        "shortDesc": "585 KB TV & Phone browser with Home Hello App Store tile, built-in Downloader/APK Installer/Image Viewer & aligned D-Pad navigation.",
-        "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on Android Phones and TVs in under 600 KB. Features Hello App Store pinned right on the Home Speed Dial, a complete built-in Downloads manager (APKs, images, media) with 1-click Install & inline Image Viewer, and aligned D-Pad web navigation.",
+        "shortDesc": "585 KB TV & Phone browser with Home Hello App Store tile, built-in Downloader/APK Installer/Image Viewer & aligned D-Pad nav.",
+        "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on Android Phones and TVs in under 600 KB. Features Hello App Store pinned right on the Home Speed Dial, a complete built-in Downloads manager (APKs, images, media) with crisp button contrast & inline Image Viewer, and column-aligned D-Pad web navigation.",
         "summaryBullets": [
           "Hello App Store tile pinned directly on Browser Home Page + Stream Hub",
-          "Built-in File Downloader with HUD progress, Downloads Manager, APK Installer & Image Viewer",
-          "Fixed column-aligned D-Pad webpage navigation (Up/Down stays aligned per card)",
-          "8-key sequence (U-U-D-D-L-L-R-R) PIN Private Vault with 4 tabs"
+          "Built-in File Downloader, Downloads Manager, APK Installer & Image Viewer with sharp focus contrast",
+          "Fixed Back button on website Promo Reels so it returns to App list instead of Speed Dial",
+          "Column-aligned D-Pad webpage navigation (Up/Down stays aligned per card)"
         ],
         "changelog": [
-          "v5.12.21: Added Hello App Store tile & Downloads button on Browser Home Speed Dial + Quick Actions menu",
-          "Added full WebView DownloadListener, Downloads modal, FileProvider APK installer, and inline Image Viewer",
-          "Fixed D-Pad spatial step navigation so Up/Down stay aligned to the active column"
+          "v5.12.21: Fixed Downloads button text contrast when focused (dark navy on cyan), prevented Back button from jumping to Speed Dial when closing website Promo Reels, plus built-in APK/Image downloader & Home Store card."
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -296,6 +353,36 @@
       "legacyPackageIds": [
         "com.om.tvbrowser",
         "com.clean.browser"
+      ],
+      "versionHistory": [
+        {
+          "version": "5.12.21",
+          "versionCode": 261205212,
+          "releaseDate": "2026-12-05 21:55 IST",
+          "apkFileName": "HelloTvBrowser-OpenSource.apk",
+          "apkSize": "585 KB",
+          "apkSha256": "D0EA2F9D6D7228D0F3F98292EFFCB531AF9034D95322C4603B199A862AA0251F",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTvBrowser-OpenSource.apk",
+          "changes": [
+            "Pinned Hello App Store & Downloads directly onto Home Speed Dial + Quick Actions menu",
+            "Added built-in File Downloader, APK Installer & Image Viewer with fixed high-contrast Install/Open text",
+            "Fixed Back button when watching Promo Reels on websites (closes Reel instead of jumping to Speed Dial)",
+            "Aligned D-Pad spatial step navigation per vertical column"
+          ]
+        },
+        {
+          "version": "5.12.20",
+          "versionCode": 26120520,
+          "releaseDate": "2026-12-05 20:30 IST",
+          "apkFileName": "HelloTvBrowser-5.12.20.apk",
+          "apkSize": "577 KB",
+          "apkSha256": "CDF7CC478BB2ECC162E6A18CF8AD9D89C6EDE524A06D1D95A05ADF11D58E5B40",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-archive-5.12.20/HelloTvBrowser-5.12.20.apk",
+          "changes": [
+            "Added Hello App Store card after HDMovie2 inside Stream Hub",
+            "Unlocked Phone portrait orientation & adaptive touchscreen controls"
+          ]
+        }
       ],
       "dualEditionButtons": false
     },
@@ -383,6 +470,34 @@
         "com.om.tvfilebox",
         "com.example.tvfilebox"
       ],
+      "versionHistory": [
+        {
+          "version": "5.12.21",
+          "versionCode": 261205210,
+          "releaseDate": "2026-12-05 21:30 IST",
+          "apkFileName": "HelloTvFileManager-5.12.21.apk",
+          "apkSize": "99 KB",
+          "apkSha256": "AA85B3529CB82B790F50F2D8421A6279862C514C16E8058FBA10A3FF956B5EFA",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTvFileManager-5.12.21.apk",
+          "changes": [
+            "Verified identical signing key & monotonic versionCode 261205210 for in-place updates",
+            "Adaptive Phone portrait + scrollable action bar & landscape preview toggle"
+          ]
+        },
+        {
+          "version": "5.12.20",
+          "versionCode": 26120520,
+          "releaseDate": "2026-12-05 20:31 IST",
+          "apkFileName": "HelloTvFileManager-5.12.20.apk",
+          "apkSize": "99 KB",
+          "apkSha256": "0783A4887C01FAB19F5F03D28CA58A683DD415AAA7FC070E568DAB179FF73BDA",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-archive-5.12.20/HelloTvFileManager-5.12.20.apk",
+          "changes": [
+            "Adopted date.month.hour versioning (5.12.20)",
+            "Dual-pane TV/Phone explorer + Wi-Fi QR Transfer"
+          ]
+        }
+      ],
       "dualEditionButtons": false
     },
     {
@@ -463,6 +578,34 @@
         "com.om.cabletv",
         "com.xiaomi.tvplus.copy",
         "com.hinditv.live"
+      ],
+      "versionHistory": [
+        {
+          "version": "5.12.21",
+          "versionCode": 261205210,
+          "releaseDate": "2026-12-05 21:30 IST",
+          "apkFileName": "HelloTV-OpenSource.apk",
+          "apkSize": "3.03 MB",
+          "apkSha256": "D097E1BBFBC521BBD13074CFDDEDF7BE8ECB4DFAF1D0251012A7BFB60C82BDAA",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloTV-OpenSource.apk",
+          "changes": [
+            "Verified identical signing key & monotonic versionCode 261205210 preserving favorites & custom playlists",
+            "Full Phone touch/swipe/hold gestures + adaptive portrait EPG guide & floating touch bar"
+          ]
+        },
+        {
+          "version": "5.12.20",
+          "versionCode": 26120520,
+          "releaseDate": "2026-12-05 20:32 IST",
+          "apkFileName": "HelloTV-5.12.20.apk",
+          "apkSize": "3.03 MB",
+          "apkSha256": "B6C2523B7A4076609E7950D9EC8D7CE5048E986B1094BABEB549B249DAD49740",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-archive-5.12.20/HelloTV-5.12.20.apk",
+          "changes": [
+            "Adopted date.month.hour versioning (5.12.20)",
+            "Added phone swipe gestures (Up/Down channel, Swipe Right guide, Long-press favorite)"
+          ]
+        }
       ],
       "dualEditionButtons": false
     },
@@ -549,6 +692,34 @@
       "legacyPackageIds": [
         "com.gamebox.nes",
         "com.OmGamebox.remoteplay"
+      ],
+      "versionHistory": [
+        {
+          "version": "5.12.21",
+          "versionCode": 261205210,
+          "releaseDate": "2026-12-05 21:30 IST",
+          "apkFileName": "HelloGamebox-OpenSource.apk",
+          "apkSize": "16.71 MB",
+          "apkSha256": "D653B5BF24AF4AD45CC94B5E48804343999EF80E9CCD621E1C304E650327A0C1",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/HelloGamebox-OpenSource.apk",
+          "changes": [
+            "Verified identical signing key & monotonic versionCode 261205210 preserving favorites & ROM settings",
+            "Native C++ retro engine with Wi-Fi phone companion & dual P1/P2 controllers"
+          ]
+        },
+        {
+          "version": "5.12.20",
+          "versionCode": 26120520,
+          "releaseDate": "2026-12-05 20:34 IST",
+          "apkFileName": "HelloGamebox-5.12.20.apk",
+          "apkSize": "16.71 MB",
+          "apkSha256": "22E8478663913C1A9BD6F2694A7C6756B6F21F73495C9C859CD373BBA369F16E",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-archive-5.12.20/HelloGamebox-5.12.20.apk",
+          "changes": [
+            "Adopted date.month.hour versioning (5.12.20)",
+            "Bundled NES library + favorites filter & Page ±10 jump"
+          ]
+        }
       ],
       "dualEditionButtons": false,
       "legacyPlaystorePackageIds": [
