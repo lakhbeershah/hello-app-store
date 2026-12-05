@@ -6,6 +6,8 @@
   <title>Hello App Store — Android &amp; Android TV Suite</title>
   <meta name="description" content="Official Hello App Store by Lakhbeer Shah (lakhbeershah). Download verified Open Source APKs for Hello TV Launcher, Browser, File Manager, Hello TV, and Hello Gamebox." />
   <meta name="theme-color" content="#0B0C10" />
+  <link rel="icon" type="image/png" href="assets/icons/hello-app-store.png" />
+  <link rel="apple-touch-icon" href="assets/icons/hello-app-store.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -18,16 +20,7 @@
     <div class="container topbar-inner">
       <button id="brandInfoBtn" class="brand" type="button" style="background:transparent;border:0;padding:0;text-align:left;cursor:pointer;" aria-label="Hello App Store About and Verified Security Info">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none">
-            <rect width="32" height="32" rx="9" fill="url(#helloGrad)"/>
-            <path d="M11 12.5C11 9.8 13.2 7.8 16 7.8C18.8 7.8 21 9.8 21 12.5V14H22.2C23.2 14 24 14.8 24 15.8V22.2C24 23.2 23.2 24 22.2 24H9.8C8.8 24 8 23.2 8 22.2V15.8C8 14.8 8.8 14 9.8 14H11V12.5ZM13.4 14H18.6V12.5C18.6 11.1 17.5 10.1 16 10.1C14.5 10.1 13.4 11.1 13.4 12.5V14Z" fill="#041F15"/>
-            <defs>
-              <linearGradient id="helloGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#34D399"/>
-                <stop offset="1" stop-color="#01875F"/>
-              </linearGradient>
-            </defs>
-          </svg>
+          <img src="assets/hello-h-mascot.png" alt="Hello" />
         </span>
         <span class="brand-text">
           <span class="brand-title">Hello App Store</span>
@@ -72,18 +65,21 @@
 
   <main id="top" class="container main-content">
     <section class="spotlight-banner" aria-label="Native Store APK and Featured Launch Reel">
-      <div class="spotlight-copy">
-        <div class="spotlight-badge">
-          <span class="pulse-dot"></span>
-          <span>NATIVE ANDROID &amp; TV STORE · SIGNED &amp; VERIFIED</span>
+      <div class="spotlight-copy spotlight-with-icon">
+        <img src="assets/icons/hello-app-store.png" alt="Hello App Store" class="spotlight-app-icon" />
+        <div>
+          <div class="spotlight-badge">
+            <span class="pulse-dot"></span>
+            <span>NATIVE ANDROID &amp; TV STORE · SIGNED &amp; VERIFIED</span>
+          </div>
+          <h1>Get the Official Hello App Store App</h1>
+          <p id="spotlightSub">
+            Download <strong>Hello App Store v5.12.23</strong> for Android Phone &amp; Android TV — custom 3D Hello Suite artwork, auto-focused TV D-Pad highlights, Update changelogs &amp; Version History, and verified Open Source APKs.
+          </p>
         </div>
-        <h1>Get the Official Hello App Store App</h1>
-        <p id="spotlightSub">
-          Download <strong>Hello App Store v5.12.22</strong> for Android Phone &amp; Android TV — auto-focused TV D-Pad highlights, Neon Cyan selection rings, Update changelogs &amp; Version History, and verified Open Source APKs.
-        </p>
       </div>
       <div class="spotlight-actions">
-        <a id="spotlightDownloadBtn" class="btn-blue-hero" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.22/HelloAppStore-5.12.22.apk" download>
+        <a id="spotlightDownloadBtn" class="btn-blue-hero" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.23/HelloAppStore-5.12.23.apk" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
           <span>Download Store APK</span>
         </a>

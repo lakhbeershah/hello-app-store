@@ -251,10 +251,38 @@ html, body {
   text-decoration: none;
 }
 
+.brand-mark img,
 .brand-mark svg {
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   display: block;
+  object-fit: contain;
+}
+
+.spotlight-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.spotlight-app-icon {
+  width: 68px;
+  height: 68px;
+  flex: 0 0 auto;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 560px) {
+  .spotlight-with-icon {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .spotlight-app-icon {
+    width: 56px;
+    height: 56px;
+  }
 }
 
 .brand-text {
@@ -623,9 +651,9 @@ html, body {
 .app-icon,
 .app-icon-lg {
   flex: 0 0 auto;
-  width: 50px;
-  height: 50px;
-  border-radius: 13px;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -634,9 +662,23 @@ html, body {
 }
 
 .app-icon-lg {
-  width: 60px;
-  height: 60px;
+  width: 66px;
+  height: 66px;
   border-radius: 16px;
+}
+
+.app-icon.has-img,
+.app-icon-lg.has-img {
+  background: transparent !important;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.app-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .app-icon svg,

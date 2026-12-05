@@ -74,6 +74,20 @@
     );
   }
 
+  const APP_ICONS = {
+    'hello-app-store': 'assets/icons/hello-app-store.png',
+    'hello-tv-launcher': 'assets/icons/hello-tv-launcher.png',
+    'hello-tv-browser': 'assets/icons/hello-tv-browser.png',
+    'hello-tv-file-manager': 'assets/icons/hello-file-manager.png',
+    'hello-file-manager': 'assets/icons/hello-file-manager.png',
+    'hello-tv': 'assets/icons/hello-tv.png',
+    'hello-gamebox': 'assets/icons/hello-gamebox.png',
+  };
+
+  function appIconUrl(app) {
+    return app?.iconUrl || APP_ICONS[app?.id] || '';
+  }
+
   function iconSvg(type) {
     switch (type) {
       case 'store':
@@ -144,11 +158,12 @@
       const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
       const pkgText = ed?.packageId || '';
 
+      const iconSrc = appIconUrl(app);
       return `
         <article class="app-card" data-app-id="${esc(app.id)}">
           <div class="card-head">
-            <div class="app-icon" style="background:linear-gradient(135deg, ${esc(app.gradStart || '#10B981')}, ${esc(app.gradEnd || '#01875F')})">
-              ${iconSvg(app.iconType)}
+            <div class="app-icon ${iconSrc ? 'has-img' : ''}" style="${iconSrc ? '' : `background:linear-gradient(135deg, ${esc(app.gradStart || '#10B981')}, ${esc(app.gradEnd || '#01875F')})`}">
+              ${iconSrc ? `<img class="app-icon-img" src="${esc(iconSrc)}" alt="${esc(app.name)}" loading="lazy" />` : iconSvg(app.iconType)}
             </div>
             <div class="card-meta">
               <div class="card-title-row">
@@ -190,8 +205,10 @@
 
     const ed = primaryEdition(app);
 
-    els.detailIcon.style.background = `linear-gradient(135deg, ${app.gradStart || '#10B981'}, ${app.gradEnd || '#01875F'})`;
-    els.detailIcon.innerHTML = iconSvg(app.iconType);
+    const detailIconSrc = appIconUrl(app);
+    els.detailIcon.className = `app-icon-lg ${detailIconSrc ? 'has-img' : ''}`;
+    els.detailIcon.style.background = detailIconSrc ? 'transparent' : `linear-gradient(135deg, ${app.gradStart || '#10B981'}, ${app.gradEnd || '#01875F'})`;
+    els.detailIcon.innerHTML = detailIconSrc ? `<img class="app-icon-img" src="${esc(detailIconSrc)}" alt="${esc(app.name)}" />` : iconSvg(app.iconType);
     els.detailTitle.textContent = app.name;
     els.detailPkg.textContent = `${ed?.packageId || ''} · v${ed?.version || ''} (code ${ed?.versionCode || 1})`;
 
