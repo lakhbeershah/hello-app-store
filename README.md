@@ -1,4 +1,4 @@
-# OM — Hello App Store
+# Hello App Store
 
 Official distribution hub for lightweight, ad-free **Android & Android TV** software crafted in **New Delhi, India** by **Lanbir Shah (Data Engineer)**.
 
@@ -29,8 +29,8 @@ Official distribution hub for lightweight, ad-free **Android & Android TV** soft
 | **Hello TV Launcher** | `com.hello.tvlauncher` (`3.0`) | 36.8 MB | `com.hello.tvlauncher` (`3.0`) | 36.8 MB APK · 18.5 MB `.AAB` |
 | **Hello TV Browser** | `com.hello.tvbrowser` (`2.0.0`) | 577 KB | `com.hello.tvbrowser` (`2.0.0`) | 568 KB APK · 819 KB `.AAB` |
 | **Hello TV File Manager** | `com.hello.tvfilebox` (`2.0.0`) | 99 KB | `com.hello.tvfilebox` (`2.0.0`) | 99 KB APK · 152 KB `.AAB` |
-| **Hello TV (IPTV)** | `com.xiaomi.tvplus.copy` (`1.6`) | 3.81 MB | `com.hello.cabletv` (`1.6.0` BYO-M3U) | 3.01 MB APK · 2.88 MB `.AAB` |
-| **Hello Gamebox** | `com.gamebox.nes` (`1.0`) | 16.7 MB | `com.OmGamebox.remoteplay` (`1.0` Clean) | 1.78 MB APK · 2.63 MB `.AAB` |
+| **Hello TV** | `com.hello.tv` (`1.6`) | 3.81 MB | `com.hello.tv` (`1.6.0` BYO-M3U) | 3.01 MB APK · 2.88 MB `.AAB` |
+| **Hello Gamebox** | `com.hello.gamebox` (`1.0`) | 16.7 MB | `com.hello.gamebox.remoteplay` (`1.0` Clean) | 1.78 MB APK · 2.63 MB `.AAB` |
 
 ## Integrity Verification
 Every `.apk` and `.aab` in `om-suite-v2` carries its SHA-256 checksum inside [`apps.json`](apps.json) so users and reviewers can verify downloads before installing on Android TV or uploading to Play Console.

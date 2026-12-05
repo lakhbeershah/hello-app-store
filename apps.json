@@ -35,7 +35,7 @@
       "permissions": [
         "INTERNET (Fetch live apps.json & GitHub Release APKs)",
         "REQUEST_INSTALL_PACKAGES (Install & update signed APKs via PackageInstaller)",
-        "REQUEST_DELETE_PACKAGES (1-tap uninstall installed Om apps)",
+        "REQUEST_DELETE_PACKAGES (1-tap uninstall installed Hello apps)",
         "POST_NOTIFICATIONS (12-hour WorkManager update alerts)",
         "<queries> scoped to com.hello.* & com.hello.gamebox"
       ],
@@ -59,10 +59,10 @@
       ],
       "reviews": [
         {
-          "author": "Om TV Community",
+          "author": "Hello TV Community",
           "stars": 5,
           "date": "2026-12-05",
-          "text": "One tap to install, update, and uninstall the entire Om suite on both Xiaomi/Acer TV and Android phone with SHA-256 verification."
+          "text": "One tap to install, update, and uninstall the entire Hello suite on both Xiaomi/Acer TV and Android phone with SHA-256 verification."
         }
       ],
       "opensource": {
@@ -76,7 +76,7 @@
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.0.0/HelloAppStore-v1.0.0.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Hello Studio app.",
-        "about": "Hello App Store connects directly to lakhbeershah.github.io/om-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox TV Console with SHA-256 integrity checks.",
+        "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Hello Gamebox Console with SHA-256 integrity checks.",
         "summaryBullets": [
           "Live installed vs catalog version detection",
           "SHA-256 verified APK streaming & PackageInstaller",
