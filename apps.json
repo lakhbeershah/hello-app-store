@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-05T22:01:00+05:30",
+  "generatedAt": "2026-12-05T22:30:00+05:30",
   "developer": {
     "name": "Lanbir Shah",
     "role": "Data Engineer & App Developer",
@@ -11,13 +11,13 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "5.12.21",
-    "versionCode": 261205212,
+    "versionName": "5.12.22",
+    "versionCode": 261205220,
     "apkSize": "2.63 MB",
-    "apkSha256": "BC58C9C52E8DDC83C7C5824A68AB240B5113430DA3CAF4F7E99131D6218F7C23",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.21/HelloAppStore-5.12.21.apk",
+    "apkSha256": "71440B6E37FEBAA57C12815A44D3200422523B44E9F689165A528B9711544D53",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.22/HelloAppStore-5.12.22.apk",
     "changelog": [
-      "v5.12.21: Fixed Android TV foreground Cyan focus outline across cards, chips & buttons, added full Version History + previous APKs archive, and Update summary notes in popup."
+      "v5.12.22: Added automatic first-item focus on launch & popup dismiss, explicit collectIsFocusedAsState() + solid Cyan chip fill & bright double borders for unmistakable TV D-Pad selection."
     ]
   },
   "apps": [
@@ -67,26 +67,40 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "5.12.21",
-        "versionCode": 261205212,
+        "version": "5.12.22",
+        "versionCode": 261205220,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "2.63 MB",
-        "apkSha256": "BC58C9C52E8DDC83C7C5824A68AB240B5113430DA3CAF4F7E99131D6218F7C23",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.21/HelloAppStore-5.12.21.apk",
+        "apkSha256": "71440B6E37FEBAA57C12815A44D3200422523B44E9F689165A528B9711544D53",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.22/HelloAppStore-5.12.22.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Open Source Hello Studio app.",
         "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks and live release popups.",
         "summaryBullets": [
-          "True TV D-Pad foreground Cyan focus rings on filter chips, cards & buttons",
+          "Auto-focused TV D-Pad highlights with solid Cyan chip fills & double borders",
           "What's New notes in Update popup & Version History with downloadable previous APKs",
           "In-place package updates preserving all app data and user settings"
         ],
         "changelog": [
-          "v5.12.21: Fixed TV focus disappearance below Search (foreground drawWithContent Neon Cyan outline), added Update changelog bullets in popup, Version History with archived APKs, and preserved scroll/focus on Back."
+          "v5.12.22: Added automatic initial card focus on launch & popup dismiss, interaction-state Cyan fills + borders on chips/cards/buttons, and DPAD_DOWN Search-to-Filter shortcut."
         ]
       },
       "versionHistory": [
+        {
+          "version": "5.12.22",
+          "versionCode": 261205220,
+          "releaseDate": "2026-12-05 22:30 IST",
+          "apkFileName": "HelloAppStore-5.12.22.apk",
+          "apkSize": "2.63 MB",
+          "apkSha256": "71440B6E37FEBAA57C12815A44D3200422523B44E9F689165A528B9711544D53",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.22/HelloAppStore-5.12.22.apk",
+          "changes": [
+            "Auto-focuses first app card on launch & after closing Update popup so D-Pad Down never starts hidden",
+            "Added collectIsFocusedAsState() + bright Cyan fill on focused FilterChips, Card headers, and action buttons",
+            "Added smooth DPAD_DOWN focus exit from Search field straight to FilterChips"
+          ]
+        },
         {
           "version": "5.12.21",
           "versionCode": 261205212,
@@ -94,9 +108,8 @@
           "apkFileName": "HelloAppStore-5.12.21.apk",
           "apkSize": "2.63 MB",
           "apkSha256": "BC58C9C52E8DDC83C7C5824A68AB240B5113430DA3CAF4F7E99131D6218F7C23",
-          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-5.12.21/HelloAppStore-5.12.21.apk",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-archive-5.12.20/HelloAppStore-5.12.21.apk",
           "changes": [
-            "Fixed invisible D-Pad selection below Search using foreground drawWithContent Neon Cyan outline",
             "Split outer card focus trap so Open / Update / Delete / Details are directly selectable on TV",
             "Added Update changelog summary inside Update Available popup + full Version History & archived APK downloads",
             "Preserved grid scroll & exact D-Pad focus when returning via Back"

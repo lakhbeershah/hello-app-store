@@ -21,6 +21,80 @@
   --radius-pill: 999px;
 }
 
+html[data-theme="light"] {
+  --bg: #F1F5F9;
+  --bg-elev: #FFFFFF;
+  --card: #FFFFFF;
+  --card-hover: #F8FAFC;
+  --border: rgba(15, 23, 42, 0.12);
+  --border-strong: rgba(15, 23, 42, 0.24);
+  --text: #0F172A;
+  --text-muted: #475569;
+  --text-dim: #64748B;
+  --emerald: #059669;
+  --emerald-dark: #047857;
+  --emerald-soft: rgba(5, 150, 105, 0.12);
+  --amber: #D97706;
+  --amber-soft: rgba(217, 119, 6, 0.12);
+}
+
+html[data-theme="light"] .topbar {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+html[data-theme="light"] .spotlight-banner {
+  background: linear-gradient(135deg, #ECFDF5, #EFF6FF);
+}
+
+html[data-theme="light"] .spotlight-banner p,
+html[data-theme="light"] .card-desc {
+  color: #334155;
+}
+
+html[data-theme="light"] .card-versions .ver-latest {
+  color: #059669;
+}
+
+html[data-theme="light"] .tag-pill {
+  background: #F1F5F9;
+  color: #334155;
+}
+
+html[data-theme="light"] .tag-pill.video {
+  background: rgba(217, 119, 6, 0.12);
+  color: #B45309;
+}
+
+html[data-theme="light"] .btn-act-secondary,
+html[data-theme="light"] .btn-act-icon,
+html[data-theme="light"] .btn-secondary-sm {
+  background: #E2E8F0;
+  color: #0F172A;
+}
+
+html[data-theme="light"] .dropdown-menu,
+html[data-theme="light"] .modal-card {
+  background: #FFFFFF;
+}
+
+html[data-theme="light"] .detail-section h3 {
+  color: #0F172A;
+}
+
+html[data-theme="light"] .checksum-box {
+  background: #F1F5F9;
+  color: #047857;
+}
+
+html[data-theme="light"] .btn-mini-apk {
+  color: #1D4ED8;
+  background: rgba(37, 99, 235, 0.1);
+}
+
+html[data-theme="light"] .toast {
+  color: #FFFFFF;
+}
+
 * {
   box-sizing: border-box;
 }

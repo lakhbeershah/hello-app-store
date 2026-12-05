@@ -21,6 +21,9 @@
     sortBtn: document.getElementById('sortBtn'),
     sortMenu: document.getElementById('sortMenu'),
     refreshBtn: document.getElementById('refreshBtn'),
+    themeToggleBtn: document.getElementById('themeToggleBtn'),
+    themeIconSun: document.getElementById('themeIconSun'),
+    themeIconMoon: document.getElementById('themeIconMoon'),
     spotlightDownloadBtn: document.getElementById('spotlightDownloadBtn'),
     spotlightReelBtn: document.getElementById('spotlightReelBtn'),
     spotlightSub: document.getElementById('spotlightSub'),
@@ -482,6 +485,30 @@
   els.refreshBtn.addEventListener('click', () => {
     loadCatalog(true).then(() => showToast('Catalog refreshed'));
   });
+
+  function applyTheme(theme) {
+    const mode = theme === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', mode);
+    if (els.themeIconSun && els.themeIconMoon) {
+      els.themeIconSun.hidden = mode === 'light';
+      els.themeIconMoon.hidden = mode === 'dark';
+    }
+    try { localStorage.setItem('hello_store_theme', mode); } catch (_) {}
+    return mode;
+  }
+
+  let currentTheme = 'dark';
+  try {
+    currentTheme = localStorage.getItem('hello_store_theme') || 'dark';
+  } catch (_) {}
+  currentTheme = applyTheme(currentTheme);
+
+  if (els.themeToggleBtn) {
+    els.themeToggleBtn.addEventListener('click', () => {
+      currentTheme = applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+      showToast(currentTheme === 'light' ? 'Light Mode ON' : 'Dark Mode ON');
+    });
+  }
 
   els.spotlightReelBtn.addEventListener('click', () => openReel('hello-tv-launcher'));
 
