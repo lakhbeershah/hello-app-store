@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-05T19:45:00+05:30",
+  "generatedAt": "2026-12-05T20:06:00+05:30",
   "developer": {
     "name": "Lanbir Shah",
     "role": "Data Engineer & App Developer",
@@ -11,14 +11,13 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "1.1.1",
-    "versionCode": 3,
-    "apkSize": "2.62 MB",
-    "apkSha256": "EF29B809D9E37B5B3A847508903CE252CC0A68A5FB34C93DE364BBACB33B0E52",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.1.1/HelloAppStore-v1.1.1.apk",
+    "versionName": "1.2.0",
+    "versionCode": 4,
+    "apkSize": "2.63 MB",
+    "apkSha256": "0EE3F2CA7C8D0C4AD31EAFE9F1DF66ABED06BFEB3C6C667D16311DFC11F4803D",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.2.0/HelloAppStore-v1.2.0.apk",
     "changelog": [
-      "v1.1.1: Detects all legacy com.om.*/upstream package IDs in Updates & launch Update Available popup.",
-      "v1.1.0: Added launch Update Available checklist dialog, foreground PackageInstaller flow, and Open/Update/Delete buttons."
+      "v1.2.0: Blue Download buttons (Open Source + Clean APK for Browser, Hello TV, Hello Gamebox), track-matched Updates, clickable top-left Info & Security sheet, and cleaner 5-app feed."
     ]
   },
   "apps": [
@@ -68,13 +67,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "1.1.1",
-        "versionCode": 3,
+        "version": "1.2.0",
+        "versionCode": 4,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "2.62 MB",
-        "apkSha256": "EF29B809D9E37B5B3A847508903CE252CC0A68A5FB34C93DE364BBACB33B0E52",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.1.1/HelloAppStore-v1.1.1.apk",
+        "apkSize": "2.63 MB",
+        "apkSha256": "0EE3F2CA7C8D0C4AD31EAFE9F1DF66ABED06BFEB3C6C667D16311DFC11F4803D",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.2.0/HelloAppStore-v1.2.0.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Hello Studio app.",
         "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Hello Gamebox Console with SHA-256 integrity checks.",
@@ -84,14 +83,14 @@
           "Inline ExoPlayer promo reels & 12h update alerts"
         ],
         "changelog": [
-          "v1.1.1: Detects all legacy com.om.*/upstream package IDs in Updates & launch Update Available popup.",
-          "v1.1.0: Added launch Update Available checklist dialog, foreground PackageInstaller flow, and Open/Update/Delete buttons."
+          "v1.2.0: Blue Download buttons (Open Source + Clean APK for Browser, Hello TV, Hello Gamebox), track-matched Updates, clickable top-left Info & Security sheet, and cleaner 5-app feed."
         ]
       },
       "playstore": null,
       "legacyPackageIds": [
         "com.om.appstore"
-      ]
+      ],
+      "dualEditionButtons": false
     },
     {
       "id": "hello-tv-launcher",
@@ -228,7 +227,8 @@
       "legacyPackageIds": [
         "com.om.tvlauncher",
         "com.gathin.tvhome"
-      ]
+      ],
+      "dualEditionButtons": false
     },
     {
       "id": "hello-tv-browser",
@@ -300,7 +300,7 @@
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "577 KB",
-        "apkSha256": "D3E954898D6BBBAD2B9C8BF79E458E8F7A6757D34459F88A3FAC81A429831932",
+        "apkSha256": "B3B5DEDAD04B8D42A0D169A9327DABAA38A5AA950955513AB94CB63E4E4FBD8D",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvBrowser-OpenSource.apk",
         "shortDesc": "577 KB TV browser with virtual mouse, persistent D-Pad mode, Ad/Popup Shield & 4-tab PIN Vault.",
         "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on Android TV remotes in under 600 KB. Includes Speed Dial media bookmarks, toggleable AdBlock Shield, 1080p playback optimization, and the hidden 8-key PIN Private Vault.",
@@ -318,16 +318,16 @@
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
-        "packageId": "com.hello.tvbrowser",
+        "packageId": "com.hello.tvbrowser.clean",
         "version": "2.0.0",
         "versionCode": 2,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "568 KB",
-        "apkSha256": "9A4EA9C1DAA613651E944A55A82E3990C9700157154A9F35D545FCF5678F953D",
+        "apkSha256": "A028C4E08E272E7585653EB538DB63ED7858EF2CA14013C9A9DAEAA5BB88FDC6",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvBrowser-PlayStore.apk",
         "aabSize": "819 KB",
-        "aabSha256": "609B765195ECCD4B6CF86114C99892B423A90A7193EC160BD74813761DBEACB4",
+        "aabSha256": "4687A7F11D1C37D80BE8E412D5BE8A60236D640A4AA6B852B2B1FB9AF36481ED",
         "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTvBrowser-PlayStore.aab",
         "shortDesc": "Clean 568 KB Play-compliant TV browser with virtual cursor, Ad Shield & PIN-locked tabs.",
         "about": "Hello TV Browser (Play Store Clean Edition) replaces all third-party video Speed Dial shortcuts with clean web utilities (Google, Wikipedia, Web Bookmarks, Internet Archive, DuckDuckGo) while keeping the full Mouse/D-Pad engine, AdBlock Shield, and Private PIN Vault.",
@@ -348,7 +348,8 @@
       "legacyPackageIds": [
         "com.om.tvbrowser",
         "com.clean.browser"
-      ]
+      ],
+      "dualEditionButtons": true
     },
     {
       "id": "hello-tv-file-manager",
@@ -458,7 +459,8 @@
       "legacyPackageIds": [
         "com.om.tvfilebox",
         "com.example.tvfilebox"
-      ]
+      ],
+      "dualEditionButtons": false
     },
     {
       "id": "hello-tv",
@@ -515,11 +517,11 @@
         "versionCode": 8,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "3.01 MB",
-        "apkSha256": "D99817E46959ECB010C28F785DC8B1601AADBAF623189F94A1CB81F2BAE96BAE",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-v1.6.0.apk",
-        "shortDesc": "Open-source TV IPTV player with 276 curated live channels, unified EPG & live weather HUD.",
-        "about": "Hello TV (Open-Source Edition) delivers an instant 276-channel live TV experience tuned for Android TV remotes, featuring 60fps channel surfing, auto-shifting EPG, resolution badges, and live clock + weather/AQI HUD.",
+        "apkSize": "3.03 MB",
+        "apkSha256": "9DABE10EBF3F1BC4BD538246240554FCE102B6C710F3FBC9252D0E37F69EEB9C",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-OpenSource.apk",
+        "shortDesc": "276-channel live IPTV TV player + custom M3U support, zero bloatware & TV remote HUD.",
+        "about": "Hello TV (Open Source Edition, com.hello.tv) bundles the 276-channel live IPTV guide plus custom M3U playlist import for Android TV and phone.",
         "summaryBullets": [
           "276 curated live IPTV channels ready immediately after install",
           "60fps smooth category jump & unified EPG guide",
@@ -533,17 +535,17 @@
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
       "playstore": {
-        "packageId": "com.hello.tv",
+        "packageId": "com.hello.tv.clean",
         "version": "1.6.0",
         "versionCode": 8,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.01 MB",
-        "apkSha256": "D99817E46959ECB010C28F785DC8B1601AADBAF623189F94A1CB81F2BAE96BAE",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-v1.6.0.apk",
+        "apkSha256": "FC7F0E0826DC6F2A2046B1B687B516B784D2E621928D931E8D1D19D20339D8C4",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-PlayStore.apk",
         "aabSize": "2.88 MB",
-        "aabSha256": "293588DE6C4B388EB6EB0C8AD33371AF336AFDA3C4AF6A7DAB2DEA95DFE6C71E",
-        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-v1.6.0.aab",
+        "aabSha256": "DA1E7F62182633FCF2D591ABAFD8C4578CE56C43883F68C987DEA9F1BF544070",
+        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-v1.0/HelloTV-PlayStore.aab",
         "shortDesc": "Clean Bring-Your-Own-Playlist (BYO M3U/M3U8) IPTV player for Play Store with zero bundled streams.",
         "about": "Hello TV (Play Store Clean Edition) contains zero preloaded channels or copyrighted streams. Paste any legal .m3u / .m3u8 URL or import a local playlist file from TV or phone to unlock the full 60fps Hello TV UI and EPG player.",
         "summaryBullets": [
@@ -564,7 +566,8 @@
         "com.om.cabletv",
         "com.xiaomi.tvplus.copy",
         "com.hinditv.live"
-      ]
+      ],
+      "dualEditionButtons": true
     },
     {
       "id": "hello-gamebox",
@@ -673,6 +676,10 @@
       "githubRepo": "https://github.com/lakhbeershah/hello-gamebox",
       "legacyPackageIds": [
         "com.gamebox.nes",
+        "com.OmGamebox.remoteplay"
+      ],
+      "dualEditionButtons": true,
+      "legacyPlaystorePackageIds": [
         "com.OmGamebox.remoteplay"
       ]
     }

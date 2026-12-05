@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hello App Store — Android &amp; Android TV Suite</title>
-  <meta name="description" content="Official Hello App Store by Lanbir Shah (lakhbeershah). Install and update verified Hello TV Launcher, Browser, File Manager, Hello TV, Hello Gamebox, and Hello App Store APKs." />
+  <meta name="description" content="Official Hello App Store by Lanbir Shah (lakhbeershah). Download verified Open Source and Clean APKs for Hello TV Launcher, Browser, File Manager, Hello TV, and Hello Gamebox." />
   <meta name="theme-color" content="#0B0C10" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,7 +16,7 @@
 
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="#top" aria-label="Hello App Store Home">
+      <button id="brandInfoBtn" class="brand" type="button" style="background:transparent;border:0;padding:0;text-align:left;cursor:pointer;" aria-label="Hello App Store About and Verified Security Info">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none">
             <rect width="32" height="32" rx="9" fill="url(#helloGrad)"/>
@@ -31,9 +31,9 @@
         </span>
         <span class="brand-text">
           <span class="brand-title">Hello App Store</span>
-          <span class="brand-sub">by lakhbeershah · Verified Releases</span>
+          <span class="brand-sub">by lakhbeershah · About &amp; Security Info</span>
         </span>
-      </a>
+      </button>
 
       <div class="topbar-actions">
         <button id="searchToggleBtn" class="icon-btn" type="button" title="Search apps" aria-label="Toggle search">
@@ -63,29 +63,28 @@
 
     <div id="searchDrawer" class="search-drawer" hidden>
       <div class="container search-drawer-inner">
-        <input id="searchInput" type="search" placeholder="Search Hello App Store, Launcher, Browser, Hello TV, Gamebox..." autocomplete="off" />
+        <input id="searchInput" type="search" placeholder="Search Hello TV Launcher, Browser, File Manager, Hello TV, Gamebox..." autocomplete="off" />
         <button id="clearSearchBtn" type="button" class="chip-clear">Clear</button>
       </div>
     </div>
   </header>
 
   <main id="top" class="container main-content">
-    <!-- Native Store APK Spotlight Banner -->
     <section class="spotlight-banner" aria-label="Native Store APK and Featured Launch Reel">
       <div class="spotlight-copy">
         <div class="spotlight-badge">
           <span class="pulse-dot"></span>
-          <span>NATIVE ANDROID &amp; TV STORE · 1-TAP INSTALL, UPDATE &amp; UNINSTALL</span>
+          <span>NATIVE ANDROID &amp; TV STORE · SIGNED &amp; VERIFIED</span>
         </div>
-        <h1>Install, Update &amp; Manage All Hello Apps in 1 App</h1>
+        <h1>Get the Official Hello App Store App</h1>
         <p id="spotlightSub">
-          Get <strong>Hello App Store v1.1.1</strong> (2.62 MB) on your Android Phone or TV — automatic update popups on launch, instant 1-tap Install/Update/Open/Uninstall, and inline launch reels.
+          Download <strong>Hello App Store v1.2.0</strong> (2.62 MB) for Android Phone &amp; Android TV — automatic update popups on launch, matching Open Source / Clean APK updates, and 1-tap Open &amp; Delete.
         </p>
       </div>
       <div class="spotlight-actions">
-        <a id="spotlightDownloadBtn" class="btn-emerald" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.1.1/HelloAppStore-v1.1.1.apk" download>
+        <a id="spotlightDownloadBtn" class="btn-blue-hero" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-app-store-v1.2.0/HelloAppStore-v1.2.0.apk" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          <span>Install Hello App Store APK</span>
+          <span>Download Store APK</span>
         </a>
         <button id="spotlightReelBtn" class="btn-amber-ghost" type="button">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
@@ -94,15 +93,13 @@
       </div>
     </section>
 
-    <!-- Status Strip -->
     <section class="status-strip" aria-live="polite">
       <div class="status-left">
         <span class="status-icon">✓</span>
-        <span id="statusSummary">Showing 6 verified apps · Signed &amp; SHA-256 Verified</span>
+        <span id="statusSummary">Showing 5 verified apps · Signed &amp; SHA-256 Verified</span>
       </div>
     </section>
 
-    <!-- Clean Single App Catalog Grid -->
     <section id="appsGrid" class="apps-grid" aria-label="Applications Catalog"></section>
     <div id="emptyState" class="empty-state" hidden>
       <p>No matching apps found. Try clearing your search filter.</p>
@@ -115,7 +112,7 @@
         <strong>Hello App Store</strong> · Signed releases hosted on GitHub Releases (`lakhbeershah/hello-app-store`).
       </div>
       <div class="footer-links">
-        <button type="button" class="link-btn" data-legal="about">About</button>
+        <button type="button" class="link-btn" data-legal="about">About &amp; Security</button>
         <button type="button" class="link-btn" data-legal="contact">Developer</button>
         <button type="button" class="link-btn" data-legal="privacy">Privacy</button>
         <button type="button" class="link-btn" data-legal="terms">Terms</button>
@@ -172,7 +169,7 @@
     </div>
   </div>
 
-  <!-- Legal / About Modal -->
+  <!-- About / Security / Legal Modal -->
   <div id="legalModal" class="modal-backdrop" hidden>
     <div class="modal-card modal-md" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
       <div class="modal-header">

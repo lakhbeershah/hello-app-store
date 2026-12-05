@@ -1,6 +1,8 @@
 (() => {
   'use strict';
 
+  const DUAL_IDS = new Set(['hello-tv-browser', 'hello-tv', 'hello-gamebox']);
+
   const state = {
     catalog: null,
     sort: 'recommended',
@@ -11,6 +13,7 @@
     grid: document.getElementById('appsGrid'),
     empty: document.getElementById('emptyState'),
     statusSummary: document.getElementById('statusSummary'),
+    brandInfoBtn: document.getElementById('brandInfoBtn'),
     searchToggleBtn: document.getElementById('searchToggleBtn'),
     searchDrawer: document.getElementById('searchDrawer'),
     searchInput: document.getElementById('searchInput'),
@@ -88,18 +91,24 @@
     }
   }
 
+  const dlSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>';
+
   function primaryEdition(app) {
     return app.opensource || app.playstore;
   }
 
+  function isDual(app) {
+    return (app.dualEditionButtons || DUAL_IDS.has(app.id)) && app.opensource && app.playstore;
+  }
+
   function filteredApps() {
-    const apps = state.catalog?.apps ? [...state.catalog.apps] : [];
+    const apps = (state.catalog?.apps || []).filter((a) => a.id !== 'hello-app-store');
     const q = state.query.trim().toLowerCase();
 
     let list = apps.filter((a) => {
       if (!q) return true;
       const ed = primaryEdition(a);
-      const hay = `${a.name} ${a.category} ${ed?.packageId || ''} ${ed?.shortDesc || ''}`.toLowerCase();
+      const hay = `${a.name} ${a.category} ${ed?.packageId || ''} ${a.playstore?.packageId || ''} ${ed?.shortDesc || ''}`.toLowerCase();
       return hay.includes(q);
     });
 
@@ -109,6 +118,25 @@
       list.sort((a, b) => ((primaryEdition(b)?.versionCode || 0) - (primaryEdition(a)?.versionCode || 0)));
     }
     return list;
+  }
+
+  function renderDownloadButtons(app) {
+    if (isDual(app)) {
+      return `
+        <a class="btn-act-blue" href="${esc(app.opensource.apkUrl || '#')}" download title="Open Source APK (${esc(app.opensource.apkSize || '')})">
+          ${dlSvg}<span>Open Source</span>
+        </a>
+        <a class="btn-act-clean" href="${esc(app.playstore.apkUrl || '#')}" download title="Clean Play-Safe APK (${esc(app.playstore.apkSize || '')})">
+          ${dlSvg}<span>Clean APK</span>
+        </a>
+      `;
+    }
+    const ed = primaryEdition(app);
+    return `
+      <a class="btn-act-blue" href="${esc(ed?.apkUrl || '#')}" download>
+        ${dlSvg}<span>Download APK</span>
+      </a>
+    `;
   }
 
   function render() {
@@ -125,6 +153,7 @@
     els.grid.innerHTML = list.map((app) => {
       const ed = primaryEdition(app);
       const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
+      const pkgText = isDual(app) ? `${ed?.packageId || ''} / .clean` : (ed?.packageId || '');
 
       return `
         <article class="app-card" data-app-id="${esc(app.id)}">
@@ -141,7 +170,7 @@
                 <span class="ver-latest">Latest: v${esc(ed?.version || '1.0')}</span>
                 <span>• ${esc(ed?.apkSize || '')}</span>
               </div>
-              <div class="card-sub mono">${esc(ed?.packageId || '')} · ${esc(app.category || '')}</div>
+              <div class="card-sub mono">${esc(pkgText)} · ${esc(app.category || '')}</div>
             </div>
           </div>
 
@@ -154,9 +183,7 @@
           </div>
 
           <div class="card-actions">
-            <a class="btn-act-primary" href="${esc(ed?.apkUrl || '#')}" download>
-              ⬇ Install APK
-            </a>
+            ${renderDownloadButtons(app)}
             <button type="button" class="btn-act-secondary" data-action="detail" data-id="${esc(app.id)}">
               Details
             </button>
@@ -254,7 +281,7 @@
 
     els.detailBody.innerHTML = `
       <div class="card-actions">
-        <a class="btn-act-primary" href="${esc(ed?.apkUrl || '#')}" download>⬇ Install APK (${esc(ed?.apkSize || '')})</a>
+        ${renderDownloadButtons(app)}
         ${app.githubRepo ? `<a class="btn-act-secondary" href="${esc(app.githubRepo)}" target="_blank" rel="noopener">GitHub Repo ↗</a>` : ''}
       </div>
 
@@ -263,8 +290,13 @@
         <p style="margin:0;color:#CBD5E1;font-size:0.9rem;">${esc(ed?.about || ed?.shortDesc || '')}</p>
         ${ed?.apkSha256 ? `
           <div style="margin-top:12px;">
-            <span class="muted-sm">APK SHA-256 Checksum</span>
+            <span class="muted-sm">${isDual(app) ? 'Open Source APK SHA-256' : 'APK SHA-256 Checksum'}</span>
             <div class="checksum-box">${esc(ed.apkSha256)}</div>
+          </div>` : ''}
+        ${(isDual(app) && app.playstore?.apkSha256) ? `
+          <div style="margin-top:10px;">
+            <span class="muted-sm">Clean APK SHA-256 (${esc(app.playstore.packageId)})</span>
+            <div class="checksum-box">${esc(app.playstore.apkSha256)}</div>
           </div>` : ''}
         ${ed?.signingCertSha256 ? `
           <div style="margin-top:10px;">
@@ -314,12 +346,17 @@
 
   function openLegal(type) {
     const dev = state.catalog?.developer || { name: 'Lanbir Shah', github: 'https://github.com/lakhbeershah', location: 'New Delhi, India' };
+    const su = state.catalog?.storeSelfUpdate;
+    const cert = state.catalog?.apps?.[0]?.opensource?.signingCertSha256 || '51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B';
     const map = {
       about: {
-        title: 'About Hello App Store',
+        title: 'About Hello App Store & Verified Security',
         html: `
-          <p><strong>Hello App Store</strong> distributes signed releases for Android phones and Android TVs directly from GitHub Releases.</p>
-          <p>Inside the native Hello App Store app, you get 1-tap Install, Update, Open, Uninstall, and launch update checklists with SHA-256 verification.</p>
+          <p><strong>Hello App Store ${su ? `v${esc(su.versionName)}` : ''}</strong> distributes signed releases for Android phones and Android TVs directly from GitHub Releases.</p>
+          <p>Apps with restricted links (Browser, Hello TV, Hello Gamebox) provide both <strong>Open Source</strong> and <strong>Clean APK</strong> downloads. Installing the native store client gives automatic update popups matching the edition already on your phone.</p>
+          <p class="muted-sm">Signing Certificate SHA-256:</p>
+          <div class="checksum-box">${esc(cert)}</div>
+          <p style="margin-top:12px;">Repository: <a href="https://github.com/lakhbeershah/hello-app-store" target="_blank" rel="noopener" style="color:#34D399">github.com/lakhbeershah/hello-app-store ↗</a></p>
         `,
       },
       contact: {
@@ -358,13 +395,15 @@
       if (state.catalog?.storeSelfUpdate) {
         const su = state.catalog.storeSelfUpdate;
         els.spotlightDownloadBtn.href = su.apkUrl || els.spotlightDownloadBtn.href;
-        els.spotlightSub.innerHTML = `Get <strong>Hello App Store v${esc(su.versionName)}</strong> (${esc(su.apkSize)}) on your Android Phone or TV — automatic update popups on launch, instant 1-tap Install/Update/Open/Uninstall, and inline launch reels.`;
+        els.spotlightSub.innerHTML = `Download <strong>Hello App Store v${esc(su.versionName)}</strong> (${esc(su.apkSize)}) for Android Phone &amp; Android TV — automatic update popups on launch, matching Open Source / Clean APK updates, and 1-tap Open &amp; Delete.`;
       }
       render();
     } catch (err) {
       els.statusSummary.textContent = `Failed to load apps.json: ${err.message}`;
     }
   }
+
+  els.brandInfoBtn.addEventListener('click', () => openLegal('about'));
 
   els.searchToggleBtn.addEventListener('click', () => {
     els.searchDrawer.hidden = !els.searchDrawer.hidden;

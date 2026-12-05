@@ -578,27 +578,79 @@ html, body {
   gap: 8px;
 }
 
-.btn-act-primary {
+.btn-act-primary,
+.btn-act-blue {
   flex: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  padding: 10px 12px;
+  gap: 6px;
+  padding: 10px 10px;
   border-radius: 10px;
-  background: #0F9D58;
+  background: #2563EB;
   color: #FFFFFF;
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.83rem;
   font-weight: 700;
   text-decoration: none;
   border: 0;
   cursor: pointer;
   transition: filter 0.15s ease;
+  white-space: nowrap;
 }
 
-.btn-act-primary:hover {
+.btn-act-clean {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 10px;
+  border-radius: 10px;
+  background: #0284C7;
+  color: #FFFFFF;
+  font: inherit;
+  font-size: 0.83rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn-act-primary:hover,
+.btn-act-blue:hover,
+.btn-act-clean:hover {
+  filter: brightness(1.1);
+}
+
+.btn-blue-hero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+  background: linear-gradient(135deg, #2563EB, #1D4ED8);
+  color: #FFFFFF;
+  transition: transform 0.14s ease, filter 0.14s ease;
+}
+
+.btn-blue-hero svg {
+  width: 17px;
+  height: 17px;
+}
+
+.btn-blue-hero:hover {
   filter: brightness(1.08);
+  transform: translateY(-1px);
 }
 
 .btn-act-amber {
