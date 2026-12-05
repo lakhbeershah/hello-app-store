@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-06T02:15:00+05:30",
+  "generatedAt": "2026-12-06T02:45:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -252,9 +252,9 @@
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "38.45 MB",
-        "apkSha256": "FED6EB802A23C122156D9F4771AAB68CF993725AC13547B2848B8FFBF7DCF435",
+        "apkSha256": "C14A699EC937DE682D96726F356FB53ADB231643B079C81E69FF61C963BAEBEE",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
-        "shortDesc": "Clean, ad-free Android TV home launcher with Top-Left Clock, Live Weather & AQI, Control Center & 4-tab Hello Studio. UI text refined — no emoji, clearer labels.",
+        "shortDesc": "Clean, ad-free Android TV home launcher with Top-Left Clock, Live Weather & AQI, Control Center & 4-tab Hello Studio. UI text refined — no emoji, clearer labels. Design tokens centralized for consistent theming.",
         "about": "Hello TV Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Features top-left left-aligned Clock & Date, live Weather & AQI via Open-Meteo API (Azadpur default with custom city selector), unified 4-tab Hello Studio, and Ambient Photo Screensaver.",
         "summaryBullets": [
           "Top-left left-aligned Clock, Date & Live Weather + AQI (Open-Meteo API)",
@@ -267,7 +267,8 @@
           "Moved Home Clock & Date to flush top-left alignment by default",
           "Added real-time Weather & AQI line (default Azadpur) powered by Open-Meteo API with City & Unit controls in Hello Studio",
           "Unified 4-tab HELLO STUDIO + 128dp Mute-safe Screensaver date margin",
-          "UI text cleanup: removed emoji, shortened labels, clarified copy across Settings, Control Center, First Run & Screensaver Setup"
+          "UI text cleanup: removed emoji, shortened labels, clarified copy across Settings, Control Center, First Run & Screensaver Setup",
+          "Design tokens centralized: colors.xml, dimens.xml, extended styles.xml for consistent theming"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -288,14 +289,15 @@
         {
           "version": "6.12.1",
           "versionCode": 261206030,
-          "releaseDate": "2026-12-06 01:14 IST",
+          "releaseDate": "2026-12-06 02:30 IST",
           "apkFileName": "HelloTvLauncher-OpenSource.apk",
           "apkSize": "38.45 MB",
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
           "changes": [
             "Moved Home Clock & Date to flush top-left alignment by default",
             "Added live API Weather & AQI (default Azadpur) with City, °C/°F & On/Off settings in Hello Studio",
-            "UI text cleanup: removed emoji, shortened labels, clarified copy across Settings, Control Center, First Run & Screensaver Setup"
+            "UI text cleanup: removed emoji, shortened labels, clarified copy across Settings, Control Center, First Run & Screensaver Setup",
+            "Design tokens centralized: colors.xml, dimens.xml, extended styles.xml for consistent theming"
           ]
         },
         {
