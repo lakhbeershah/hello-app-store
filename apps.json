@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-06T00:39:30+05:30",
+  "generatedAt": "2026-12-06T01:02:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -12,14 +12,14 @@
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
     "versionName": "6.12.0",
-    "versionCode": 261206000,
-    "apkSize": "3.93 MB",
-    "apkSha256": "7A8A6414C6406955309C52176ADCC1ECE9068B42FBFC261C2FD8DB905F649CA9",
+    "versionCode": 261206020,
+    "apkSize": "3.94 MB",
+    "apkSha256": "B6B6EEC854992755E5DE230F7ACE435294CBABEE7E06D14307BC54A56D329193",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
     "changelog": [
-      "v6.12.0: Doubled app card artwork size (96dp), cleaner 'App Store / by Lakhbeer Shah' header, and concise 'Installed: v...' label when up to date",
-      "Fixed TV D-Pad Search -> Down focus flow with explicit FocusRequester chain across Top Bar, Search, Filter Chips, and App Cards",
-      "Full-bleed textless 16:9 Android TV banners across the entire Hello Suite"
+      "Low-energy Auto-Update Engine with Settings ON/OFF toggle, Battery Saver pause, Doze-friendly scheduling, and HTTP 304 checks",
+      "Strict 1-by-1 Sequential FIFO Install Queue across both background auto-updates and manual Update All / Update Selected",
+      "Self-update automatically queued last so companion apps finish cleanly"
     ]
   },
   "apps": [
@@ -70,38 +70,37 @@
       "opensource": {
         "packageId": "com.hello.appstore",
         "version": "6.12.0",
-        "versionCode": 261206000,
+        "versionCode": 261206020,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "3.93 MB",
-        "apkSha256": "7A8A6414C6406955309C52176ADCC1ECE9068B42FBFC261C2FD8DB905F649CA9",
+        "apkSize": "3.94 MB",
+        "apkSha256": "B6B6EEC854992755E5DE230F7ACE435294CBABEE7E06D14307BC54A56D329193",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Open Source Hello Studio app.",
-        "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks and live release popups.",
+        "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks, low-energy background auto-updates, and a strict sequential install queue.",
         "summaryBullets": [
-          "Auto-focused TV D-Pad highlights with solid Cyan chip fills & double borders",
-          "What's New notes in Update popup & Version History with downloadable previous APKs",
+          "Low-energy background Auto-Update engine with Settings ON/OFF toggle & Battery Saver pause",
+          "Strict 1-by-1 sequential FIFO install queue for manual Update All and automatic updates",
           "In-place package updates preserving all app data and user settings"
         ],
         "changelog": [
-          "v6.12.0: Doubled app card artwork size (96dp), cleaner 'App Store / by Lakhbeer Shah' header, and concise 'Installed: v...' label when up to date",
-          "Fixed TV D-Pad Search -> Down focus flow with explicit FocusRequester chain across Top Bar, Search, Filter Chips, and App Cards",
-          "Full-bleed textless 16:9 Android TV banners across the entire Hello Suite"
+          "Low-energy Auto-Update Engine with Settings ON/OFF toggle, Battery Saver pause, Doze-friendly scheduling, and HTTP 304 checks",
+          "Strict 1-by-1 Sequential FIFO Install Queue across both background auto-updates and manual Update All / Update Selected",
+          "Self-update automatically queued last so companion apps finish cleanly"
         ]
       },
       "versionHistory": [
         {
           "version": "6.12.0",
-          "versionCode": 261206000,
-          "releaseDate": "2026-12-06 00:16 IST",
+          "versionCode": 261206020,
+          "releaseDate": "2026-12-06 01:02 IST",
           "apkFileName": "HelloAppStore-6.12.0.apk",
-          "apkSize": "3.93 MB",
+          "apkSize": "3.94 MB",
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
           "changes": [
-            "v6.12.0: Doubled app card artwork size (96dp), cleaner 'App Store / by Lakhbeer Shah' header, and concise 'Installed: v...' label when up to date",
-            "Fixed TV D-Pad Search -> Down focus flow with explicit FocusRequester chain across Top Bar, Search, Filter Chips, and App Cards",
-            "Full-bleed textless 16:9 Android TV banners across the entire Hello Suite"
+            "Low-energy Auto-Update Engine with Settings ON/OFF toggle, Battery Saver pause, and HTTP 304 checks",
+            "Strict 1-by-1 Sequential FIFO Install Queue across Update All and background auto-updates"
           ]
         },
         {
@@ -240,24 +239,24 @@
       "opensource": {
         "packageId": "com.hello.tvlauncher",
         "version": "6.12.0",
-        "versionCode": 261206000,
+        "versionCode": 261206020,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "37.55 MB",
-        "apkSha256": "C94A400F006566CB6B4B55839665C3ED1D129285679BAEE583945B4245551BA5",
+        "apkSha256": "05F5BF297C7C0858A96E25E91BC6F8C7F6A686DE53ED49F4AAEF9180499DDC9B",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloTvLauncher-OpenSource.apk",
-        "shortDesc": "Clean, ad-free Android TV home launcher with Control Center, 3-tab Studio & Ambient Photo Screensaver.",
-        "about": "Hello TV Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Includes the 3-tab Studio (Layout, Clock & System, Permissions), Ambient Screensaver sync, Control Center, and full LAN Web Remote Stream Hub.",
+        "shortDesc": "Clean, ad-free Android TV home launcher with Control Center, unified 4-tab Hello Studio & Ambient Photo Screensaver.",
+        "about": "Hello TV Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Includes the unified 4-tab Hello Studio (Home, Screensaver, Photos, System & Permissions), Ambient Screensaver sync with Mute-safe date inset, and Control Center.",
         "summaryBullets": [
           "Zero ads or sponsored recommendations on TV Home",
-          "3-tab Studio: Layout, unified Clock/System & Permissions manager",
-          "Ambient Google Photos / local screensaver with synced clock",
+          "Unified 4-tab Hello Studio: Home, Screensaver, Photos & System",
+          "Ambient Google Photos / local screensaver with synced clock & Mute-safe date alignment",
           "Breathing glow Control Center & Bluetooth permission flow",
           "Includes built-in LAN Web Remote Stream Hub tools"
         ],
         "changelog": [
-          "v6.12.0: Full-height textless Android TV banner artwork and tight-cropped 98% launcher icon fill",
-          "Enlarged 56dp waving Hello H mascot in Setup header"
+          "Merged Screensaver & Google Photos + Hello TV Launcher Studio into one unified HELLO STUDIO card with 4 logical tabs (Home, Screensaver, Photos, System)",
+          "Added 128dp right safe-margin on Screensaver Clock & Date so the year never collides with TV Mute/Volume icons, while preserving exact Home layout"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -277,14 +276,14 @@
       "versionHistory": [
         {
           "version": "6.12.0",
-          "versionCode": 261206000,
-          "releaseDate": "2026-12-06 00:16 IST",
+          "versionCode": 261206020,
+          "releaseDate": "2026-12-06 01:02 IST",
           "apkFileName": "HelloTvLauncher-OpenSource.apk",
           "apkSize": "37.55 MB",
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloTvLauncher-OpenSource.apk",
           "changes": [
-            "v6.12.0: Full-height textless Android TV banner artwork and tight-cropped 98% launcher icon fill",
-            "Enlarged 56dp waving Hello H mascot in Setup header"
+            "Merged Screensaver & Google Photos + Hello TV Launcher Studio into one unified HELLO STUDIO card with 4 logical tabs (Home, Screensaver, Photos, System)",
+            "Added 128dp right safe-margin on Screensaver Clock & Date so the year never overlaps the TV Mute icon"
           ]
         },
         {
