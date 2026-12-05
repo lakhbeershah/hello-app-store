@@ -16,7 +16,13 @@
       "gradStart": "#0EA674",
       "gradEnd": "#01875F",
       "iconType": "launcher",
-      "screenshots": [],
+      "screenshots": [
+        { "src": "screenshots/launcher-home.png", "caption": "Clean Ad-Free TV Home & App Dock" },
+        { "src": "screenshots/launcher-control.png", "caption": "Translucent Control Center, Live RAM & Sleep Timer" },
+        { "src": "screenshots/launcher-studio-layout.png", "caption": "Studio Tab 1: Tile Size, Corner Radius & Wallpaper Dim" },
+        { "src": "screenshots/launcher-studio-clock.png", "caption": "Studio Tab 2: Synced Clock, Sound Profile & AdGuard DNS" },
+        { "src": "screenshots/launcher-studio-perms.png", "caption": "Studio Tab 3: Accessibility, Bluetooth & Default Home" }
+      ],
       "permissions": [
         "Accessibility Service (optional: maps remote Home/Menu keys cleanly)",
         "Storage / Photos (for local & shared ambient screensaver wallpapers)",

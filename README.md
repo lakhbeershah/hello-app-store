@@ -5,6 +5,19 @@ Official distribution hub for lightweight, ad-free **Android & Android TV** soft
 ## Live Storefront
 - Hosted on GitHub Pages: **https://lakhbeershah.github.io/om-app-store/**
 
+## Om Launcher Showcase (Captured Live on Xiaomi Android TV)
+| Control Center & Live RAM | 3-Tab Studio (Clock, Sound & AdGuard DNS) |
+|---|---|
+| ![Om Launcher Control Center](screenshots/launcher-control.png) | ![Om Launcher Studio Clock](screenshots/launcher-studio-clock.png) |
+
+| Studio Layout Customizer | Permissions & Default Home |
+|---|---|
+| ![Om Launcher Studio Layout](screenshots/launcher-studio-layout.png) | ![Om Launcher Studio Permissions](screenshots/launcher-studio-perms.png) |
+
+| TV Home & App Dock | Live TV Preview |
+|---|---|
+| ![Om Launcher Home](screenshots/launcher-home.png) | All screenshots captured live on Xiaomi Android TV (`1280×720`) |
+
 ## Two Editions Inside One Store
 1. **Open-Source Apps (`.APK`)** — Full-featured direct sideload builds (includes bundled ROMs / curated 276-channel IPTV / Stream Hub tools).
 2. **Play Store Apps (`.APK` + `.AAB`)** — Policy-clean builds with zero third-party stream URLs, zero bundled ROMs, and signed Google Play App Bundles (`.aab`) ready for Play Console submission.
