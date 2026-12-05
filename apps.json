@@ -818,12 +818,12 @@
       ],
       "opensource": {
         "packageId": "com.hello.gamebox",
-        "version": "6.12.0",
-        "versionCode": 261206000,
+        "version": "6.12.1",
+        "versionCode": 261206030,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "17.42 MB",
-        "apkSha256": "51662816DCB01C1B6D61F4474910C1B4043E4013E2A8D74E4D6DD3AB66262B6F",
+        "apkSize": "17.29 MB",
+        "apkSha256": "9CC31719FDF1D2CC0237BE05A865C34B4D91AAAE2A1A5B575999D9F8E572BCFA",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloGamebox-OpenSource.apk",
         "shortDesc": "Open-source retro NES console APK for Android TV & Phone with bundled titles, open catalog & dual gamepads.",
         "about": "Hello Gamebox (Open-Source Edition, com.hello.gamebox) bundles ready-to-play classic NES titles and connects to the open-source ROM catalog right out of the box with TV remote, USB/Bluetooth, and Wi-Fi smartphone gamepad support.",
@@ -834,8 +834,8 @@
           "Favorites, instant search & Page ±10 TV remote jump"
         ],
         "changelog": [
-          "v6.12.0: Clean '[H Mascot] GAMEBOX' headers across TV Console, TV Setup & Phone Controller with larger waving H mascot",
-          "Full-height textless Android TV banner artwork and tight-cropped launcher icon"
+          "v6.12.1: Updated Hello Gamebox icon (centered full-size white Gamepad) and full-length 16:9 Android TV banner",
+          "v6.12.0: Clean '[H Mascot] GAMEBOX' headers across TV Console, TV Setup & Phone Controller"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -846,6 +846,17 @@
         "com.OmGamebox.remoteplay"
       ],
       "versionHistory": [
+        {
+          "version": "6.12.1",
+          "versionCode": 261206030,
+          "releaseDate": "2026-12-06 01:24 IST",
+          "apkFileName": "HelloGamebox-OpenSource.apk",
+          "apkSize": "17.29 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloGamebox-OpenSource.apk",
+          "changes": [
+            "v6.12.1: Centered maximized white Gamepad icon for phone & full-length edge-to-edge 16:9 Android TV banner"
+          ]
+        },
         {
           "version": "6.12.0",
           "versionCode": 261206000,
