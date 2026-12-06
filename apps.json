@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-07T02:08:00+05:30",
+  "generatedAt": "2026-12-07T02:25:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -272,26 +272,25 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "2026.12.7.02.05",
-        "versionCode": 612070205,
+        "version": "2026.12.7.02.22",
+        "versionCode": 612070222,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.32 MB",
-        "apkSha256": "4CB6B9B339A9626C95E15682EE3037CF79EF348B054C54113409F9392865FFB1",
+        "apkSha256": "C00FE1944458CF04B72A3874A8B7160BDD7C30F2208A61C019556B6A2D2F3151",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
         "shortDesc": "Ultra-lightweight (~1.3 MB) ad-free Android TV home launcher without ML Kit binaries. Fast on 1 GB RAM TVs.",
         "about": "Hello TV Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Features 5-zone Home Clock & Date, live Weather & AQI via Open-Meteo API (Azadpur default with custom city selector), proportional Obsidian Emerald Control Center & 4-tab Hello Studio, and Ambient Photo Screensaver.",
         "summaryBullets": [
-          "Top-Right pull-down Obsidian Emerald Control Center with proportional 5-preset Text & UI scaling",
+          "Top-Right / Top-Left dynamic pull-down Obsidian Emerald Control Center with proportional 5-preset Text & UI scaling",
           "5-zone TV Clock placement (Top Left/Center/Right, Bottom Left/Right) + Live Weather & AQI",
           "Unified 4-tab Hello Studio with TV Lookahead ScrollView",
           "Ambient Google Photos / local screensaver with Mute-safe date inset",
           "Includes built-in LAN Web Remote Stream Hub tools"
         ],
         "changelog": [
-          "v2026.12.7.02.05: Option 1 Obsidian Emerald 10-foot UI overhaul with 14.5sp-19.5sp typography, preserved focus+selected rings & Icon+Label Quick Tiles",
-          "v2026.12.7.02.05: Flush Top-Right pull-down notification shade animation with auto-hiding profile icon + 5-preset proportional Control Center Size & Text Scale",
-          "v2026.12.7.02.05: Added 5-zone Home Clock picker (Top Left/Center/Right, Bottom Left/Right) + TV Lookahead ScrollView"
+          "v2026.12.7.02.22: Control Center & Studio now open flush on whichever top corner holds the Profile icon (Top Left when Clock is Top Right, Top Right otherwise)",
+          "v2026.12.7.02.22: Smoother 420ms top-edge notification shade pull-down entrance and 240ms slide-up exit animation"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -309,6 +308,18 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.7.02.22",
+          "versionCode": 612070222,
+          "releaseDate": "2026-12-07 02:25 IST",
+          "apkFileName": "HelloTvLauncher-OpenSource.apk",
+          "apkSize": "1.32 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
+          "changes": [
+            "v2026.12.7.02.22: Control Center & Studio now open flush on whichever top corner holds the Profile icon (Top Left when Clock is Top Right, Top Right otherwise)",
+            "v2026.12.7.02.22: Smoother 420ms top-edge notification shade pull-down entrance and 240ms slide-up exit animation"
+          ]
+        },
         {
           "version": "2026.12.7.02.05",
           "versionCode": 612070205,
@@ -533,26 +544,25 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher.ml",
-        "version": "2026.12.7.02.05",
-        "versionCode": 612070205,
+        "version": "2026.12.7.02.22",
+        "versionCode": 612070222,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "37.57 MB",
-        "apkSha256": "2E861B8CDAB21BE4594FA2B8EC97D6C65495E28D8C092406E244B943EB129CD7",
+        "apkSha256": "D578102AD5784EAC43CD54E58E41EF6901CF7C8FDAF7E622B9C480440A0C1796",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-ML.apk",
         "shortDesc": "Full AI edition with on-device ML Kit Face Detection auto-rotation for Google Photos & local screensaver albums. Installs side-by-side.",
         "about": "Hello TV Launcher ML includes the complete Google ML Kit on-device face-detection engine to automatically orient portrait/landscape family photos in the ambient screensaver, alongside the distraction-free 4-tab Hello Studio, 5-zone Home Clock, Live Weather & AQI, and Obsidian Emerald Control Center.",
         "summaryBullets": [
-          "Top-Right pull-down Obsidian Emerald Control Center with proportional 5-preset Text & UI scaling",
+          "Top-Right / Top-Left dynamic pull-down Obsidian Emerald Control Center with proportional 5-preset Text & UI scaling",
           "5-zone TV Clock placement (Top Left/Center/Right, Bottom Left/Right) + Live Weather & AQI",
           "Unified 4-tab Hello Studio with TV Lookahead ScrollView",
           "Ambient Google Photos / local screensaver with Mute-safe date inset",
           "Includes built-in LAN Web Remote Stream Hub tools"
         ],
         "changelog": [
-          "v2026.12.7.02.05: Option 1 Obsidian Emerald 10-foot UI overhaul with 14.5sp-19.5sp typography, preserved focus+selected rings & Icon+Label Quick Tiles",
-          "v2026.12.7.02.05: Flush Top-Right pull-down notification shade animation with auto-hiding profile icon + 5-preset proportional Control Center Size & Text Scale",
-          "v2026.12.7.02.05: Added 5-zone Home Clock picker (Top Left/Center/Right, Bottom Left/Right) + TV Lookahead ScrollView"
+          "v2026.12.7.02.22: Control Center & Studio now open flush on whichever top corner holds the Profile icon (Top Left when Clock is Top Right, Top Right otherwise)",
+          "v2026.12.7.02.22: Smoother 420ms top-edge notification shade pull-down entrance and 240ms slide-up exit animation"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -567,6 +577,18 @@
       },
       "legacyPackageIds": [],
       "versionHistory": [
+        {
+          "version": "2026.12.7.02.22",
+          "versionCode": 612070222,
+          "releaseDate": "2026-12-07 02:25 IST",
+          "apkFileName": "HelloTvLauncher-ML.apk",
+          "apkSize": "37.57 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-ML.apk",
+          "changes": [
+            "v2026.12.7.02.22: Control Center & Studio now open flush on whichever top corner holds the Profile icon (Top Left when Clock is Top Right, Top Right otherwise)",
+            "v2026.12.7.02.22: Smoother 420ms top-edge notification shade pull-down entrance and 240ms slide-up exit animation"
+          ]
+        },
         {
           "version": "2026.12.7.02.05",
           "versionCode": 612070205,
