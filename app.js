@@ -77,6 +77,7 @@
   const APP_ICONS = {
     'hello-app-store': 'assets/icons/hello-app-store.png',
     'hello-tv-launcher': 'assets/icons/hello-tv-launcher.png',
+    'hello-tv-launcher-ml': 'assets/icons/hello-tv-launcher.png',
     'hello-tv-browser': 'assets/icons/hello-tv-browser.png',
     'hello-tv-file-manager': 'assets/icons/hello-file-manager.png',
     'hello-file-manager': 'assets/icons/hello-file-manager.png',
@@ -142,6 +143,51 @@
     `;
   }
 
+  function renderAppCardHtml(app) {
+    const ed = primaryEdition(app);
+    const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
+    const pkgText = ed?.packageId || '';
+    const iconSrc = appIconUrl(app);
+    return `
+      <article class="app-card" data-app-id="${esc(app.id)}">
+        <div class="card-head">
+          <div class="app-icon ${iconSrc ? 'has-img' : ''}" style="${iconSrc ? '' : `background:linear-gradient(135deg, ${esc(app.gradStart || '#10B981')}, ${esc(app.gradEnd || '#01875F')})`}">
+            ${iconSrc ? `<img class="app-icon-img" src="${esc(iconSrc)}" alt="${esc(app.name)}" loading="lazy" />` : iconSvg(app.iconType)}
+          </div>
+          <div class="card-meta">
+            <div class="card-title-row">
+              <h2 class="card-title">${esc(app.name)}</h2>
+              <span class="verified-dot" title="SHA-256 Verified">✓</span>
+            </div>
+            <div class="card-versions">
+              <span class="ver-latest">Latest: v${esc(ed?.version || '1.0')}</span>
+              <span>• ${esc(ed?.apkSize || '')}</span>
+            </div>
+            <div class="card-sub mono">${esc(pkgText)} · ${esc(app.category || '')}</div>
+          </div>
+        </div>
+
+        <p class="card-desc">${esc(ed?.shortDesc || ed?.about || '')}</p>
+
+        <div class="card-tags">
+          ${app.editionBadge ? `<span class="tag-pill edition-pill">${esc(app.editionBadge)}</span>` : ''}
+          <span class="tag-pill">★ ${esc(app.rating || '4.9')}</span>
+          <span class="tag-pill">${esc(ed?.minSdk || 'Android 8.0+')}</span>
+          ${hasReel ? `<button type="button" class="tag-pill video" data-action="reel" data-id="${esc(app.id)}">▶ Watch Reel (${Math.round(app.promoVideo.durationSec || 25)}s)</button>` : ''}
+        </div>
+
+        <div class="card-actions">
+          ${renderDownloadButtons(app)}
+          <button type="button" class="btn-act-secondary" data-action="detail" data-id="${esc(app.id)}">
+            Details
+          </button>
+          ${ed?.apkSha256 ? `<button type="button" class="btn-act-icon" data-action="copy-sha" data-sha="${esc(ed.apkSha256)}" title="Copy APK SHA-256">#</button>` : ''}
+          ${app.githubRepo ? `<a class="btn-act-icon" href="${esc(app.githubRepo)}" target="_blank" rel="noopener" title="Source Repository">↗</a>` : ''}
+        </div>
+      </article>
+    `;
+  }
+
   function render() {
     const list = filteredApps();
     els.statusSummary.textContent = `Showing ${list.length} verified app${list.length === 1 ? '' : 's'} · Signed & SHA-256 Verified`;
@@ -153,50 +199,40 @@
     }
     els.empty.hidden = true;
 
-    els.grid.innerHTML = list.map((app) => {
-      const ed = primaryEdition(app);
-      const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
-      const pkgText = ed?.packageId || '';
+    const groups = new Map();
+    list.forEach((a) => {
+      if (a.groupId) {
+        if (!groups.has(a.groupId)) groups.set(a.groupId, []);
+        groups.get(a.groupId).push(a);
+      }
+    });
 
-      const iconSrc = appIconUrl(app);
-      return `
-        <article class="app-card" data-app-id="${esc(app.id)}">
-          <div class="card-head">
-            <div class="app-icon ${iconSrc ? 'has-img' : ''}" style="${iconSrc ? '' : `background:linear-gradient(135deg, ${esc(app.gradStart || '#10B981')}, ${esc(app.gradEnd || '#01875F')})`}">
-              ${iconSrc ? `<img class="app-icon-img" src="${esc(iconSrc)}" alt="${esc(app.name)}" loading="lazy" />` : iconSvg(app.iconType)}
-            </div>
-            <div class="card-meta">
-              <div class="card-title-row">
-                <h2 class="card-title">${esc(app.name)}</h2>
-                <span class="verified-dot" title="SHA-256 Verified">✓</span>
+    const emittedGroups = new Set();
+    const blocks = [];
+    for (const app of list) {
+      if (app.groupId && (groups.get(app.groupId)?.length || 0) >= 2) {
+        if (emittedGroups.has(app.groupId)) continue;
+        emittedGroups.add(app.groupId);
+        const members = groups.get(app.groupId);
+        const title = members.find((m) => m.groupTitle)?.groupTitle || app.name;
+        blocks.push(`
+          <section class="app-group-card" data-group-id="${esc(app.groupId)}">
+            <div class="app-group-head">
+              <div class="app-group-title-wrap">
+                <h2 class="app-group-title">${esc(title)}</h2>
+                <span class="app-group-badge">${members.length} Editions · Install either or both</span>
               </div>
-              <div class="card-versions">
-                <span class="ver-latest">Latest: v${esc(ed?.version || '1.0')}</span>
-                <span>• ${esc(ed?.apkSize || '')}</span>
-              </div>
-              <div class="card-sub mono">${esc(pkgText)} · ${esc(app.category || '')}</div>
             </div>
-          </div>
-
-          <p class="card-desc">${esc(ed?.shortDesc || ed?.about || '')}</p>
-
-          <div class="card-tags">
-            <span class="tag-pill">★ ${esc(app.rating || '4.9')}</span>
-            <span class="tag-pill">${esc(ed?.minSdk || 'Android 8.0+')}</span>
-            ${hasReel ? `<button type="button" class="tag-pill video" data-action="reel" data-id="${esc(app.id)}">▶ Watch Reel (${Math.round(app.promoVideo.durationSec || 25)}s)</button>` : ''}
-          </div>
-
-          <div class="card-actions">
-            ${renderDownloadButtons(app)}
-            <button type="button" class="btn-act-secondary" data-action="detail" data-id="${esc(app.id)}">
-              Details
-            </button>
-            ${ed?.apkSha256 ? `<button type="button" class="btn-act-icon" data-action="copy-sha" data-sha="${esc(ed.apkSha256)}" title="Copy APK SHA-256">#</button>` : ''}
-            ${app.githubRepo ? `<a class="btn-act-icon" href="${esc(app.githubRepo)}" target="_blank" rel="noopener" title="Source Repository">↗</a>` : ''}
-          </div>
-        </article>
-      `;
-    }).join('');
+            <div class="app-group-grid">
+              ${members.map(renderAppCardHtml).join('')}
+            </div>
+          </section>
+        `);
+      } else {
+        blocks.push(renderAppCardHtml(app));
+      }
+    }
+    els.grid.innerHTML = blocks.join('');
   }
 
   function openDetail(appId) {

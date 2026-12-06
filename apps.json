@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-06T06:00:00+05:30",
+  "generatedAt": "2026-12-06T21:05:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -11,15 +11,17 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "6.12.1",
-    "versionCode": 261206030,
+    "versionName": "6.12.20",
+    "versionCode": 261206200,
     "apkSize": "3.90 MB",
-    "apkSha256": "C91275BED84AED8C46D0689C3DE837D56DD274637F4AAA386D6FF49BFC7F76E7",
+    "apkSha256": "4521C003804BA9A1B21B81DA39CF0193CFFCE9E2DFD50D6ADC50C050A13B2B4C",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
     "changelog": [
-      "v6.12.1: Updated Hello Gamebox card icon inside Store to the finalized centered white Gamepad",
-      "Low-energy Auto-Update Engine + strict 1-by-1 Sequential FIFO Install Queue"
-    ]
+      "v6.12.20: Server-driven app icons fetched dynamically from GitHub (fewer Store APK updates needed!)",
+      "v6.12.20: Grouped app suite cards (Hello TV Launcher Lite + Hello TV Launcher ML side-by-side)",
+      "v6.12.1: Updated Hello Gamebox card icon inside Store to the finalized centered white Gamepad"
+    ],
+    "iconUrl": "assets/icons/hello-app-store.png?v=61220"
   },
   "apps": [
     {
@@ -68,12 +70,12 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "6.12.1",
-        "versionCode": 261206030,
+        "version": "6.12.20",
+        "versionCode": 261206200,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "3.90 MB",
-        "apkSha256": "C91275BED84AED8C46D0689C3DE837D56DD274637F4AAA386D6FF49BFC7F76E7",
+        "apkSha256": "4521C003804BA9A1B21B81DA39CF0193CFFCE9E2DFD50D6ADC50C050A13B2B4C",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Open Source Hello Studio app.",
@@ -84,11 +86,23 @@
           "In-place package updates preserving all app data and user settings"
         ],
         "changelog": [
-          "v6.12.1: Updated Hello Gamebox card icon inside Store to the finalized centered white Gamepad",
-          "Low-energy Auto-Update Engine + strict 1-by-1 Sequential FIFO Install Queue"
+          "v6.12.20: Server-driven app icons fetched dynamically from GitHub (fewer Store APK updates needed!)",
+          "v6.12.20: Grouped app suite cards (Hello TV Launcher Lite + Hello TV Launcher ML side-by-side)",
+          "v6.12.1: Updated Hello Gamebox card icon inside Store to the finalized centered white Gamepad"
         ]
       },
       "versionHistory": [
+        {
+          "version": "6.12.20",
+          "versionCode": 261206200,
+          "releaseDate": "2026-12-06 21:05 IST",
+          "apkFileName": "HelloAppStore-6.12.0.apk",
+          "apkSize": "3.90 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
+          "changes": [
+            "v6.12.20: Server-driven app icons from GitHub + Grouped App Suite cards (Lite + ML)"
+          ]
+        },
         {
           "version": "6.12.1",
           "versionCode": 261206030,
@@ -171,7 +185,8 @@
       "legacyPackageIds": [
         "com.om.appstore"
       ],
-      "dualEditionButtons": false
+      "dualEditionButtons": false,
+      "iconUrl": "assets/icons/hello-app-store.png?v=61220"
     },
     {
       "id": "hello-tv-launcher",
@@ -247,14 +262,14 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "6.12.19",
-        "versionCode": 261206190,
+        "version": "6.12.20",
+        "versionCode": 261206200,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "37.55 MB",
-        "apkSha256": "9858666EEA1F4E17D34D8DD28056111D4E0C38E0D5513E8129E71A72F906FF5F",
+        "apkSize": "1.31 MB",
+        "apkSha256": "DCDBCA4C2F765C51F79FEFED82A936A9394E2FF5D0C21F599A11AB631FE968F5",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
-        "shortDesc": "Clean, ad-free Android TV home launcher with Top-Left Clock, Live Weather & AQI, Control Center & 4-tab Hello Studio.",
+        "shortDesc": "Ultra-lightweight (~1.3 MB) ad-free Android TV home launcher without ML Kit binaries. Fast on 1 GB RAM TVs.",
         "about": "Hello TV Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Features top-left left-aligned Clock & Date, live Weather & AQI via Open-Meteo API (Azadpur default with custom city selector), unified 4-tab Hello Studio, and Ambient Photo Screensaver.",
         "summaryBullets": [
           "Top-left left-aligned Clock, Date & Live Weather + AQI (Open-Meteo API)",
@@ -264,6 +279,7 @@
           "Includes built-in LAN Web Remote Stream Hub tools"
         ],
         "changelog": [
+          "v6.12.20: Split into ultra-lightweight Lite APK (1.31 MB, zero ML Kit) and separate Hello TV Launcher ML APK so you can install either or both!",
           "v6.12.19: Fixed Control Center ExtraText XML bug, wired all 8 Screensaver Settings buttons in LauncherSettingsActivity, and merged Phase A-G into main",
           "Unified 4-tab HELLO STUDIO + design tokens (colors, dimens, styles) + top-left Clock/Date & live Weather/AQI"
         ],
@@ -283,6 +299,17 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "6.12.20",
+          "versionCode": 261206200,
+          "releaseDate": "2026-12-06 21:05 IST",
+          "apkFileName": "HelloTvLauncher-OpenSource.apk",
+          "apkSize": "1.31 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
+          "changes": [
+            "v6.12.20: Ultra-lightweight 1.31 MB build (ML Kit face-detection moved to Hello TV Launcher ML)"
+          ]
+        },
         {
           "version": "6.12.19",
           "versionCode": 261206190,
@@ -364,7 +391,135 @@
           ]
         }
       ],
-      "dualEditionButtons": false
+      "dualEditionButtons": false,
+      "iconUrl": "assets/icons/hello-tv-launcher.png?v=61220",
+      "groupId": "hello-tv-launcher-suite",
+      "groupTitle": "Hello TV Launcher",
+      "editionBadge": "Lite · 1.3 MB"
+    },
+    {
+      "id": "hello-tv-launcher-ml",
+      "name": "Hello TV Launcher ML",
+      "category": "Personalization · Android TV",
+      "rating": "4.9",
+      "gradStart": "#0EA674",
+      "gradEnd": "#01875F",
+      "iconType": "launcher",
+      "screenshots": [
+        {
+          "src": "screenshots/launcher-home.png",
+          "caption": "Clean Ad-Free TV Home & App Dock"
+        },
+        {
+          "src": "screenshots/launcher-control.png",
+          "caption": "Translucent Control Center, Live RAM & Sleep Timer"
+        },
+        {
+          "src": "screenshots/launcher-studio-layout.png",
+          "caption": "Studio Tab 1: Tile Size, Corner Radius & Wallpaper Dim"
+        },
+        {
+          "src": "screenshots/launcher-studio-clock.png",
+          "caption": "Studio Tab 2: Synced Clock, Sound Profile & AdGuard DNS"
+        },
+        {
+          "src": "screenshots/launcher-studio-perms.png",
+          "caption": "Studio Tab 3: Accessibility, Bluetooth & Default Home"
+        }
+      ],
+      "permissions": [
+        "Accessibility Service (optional: maps remote Home/Menu keys cleanly)",
+        "Storage / Photos (for local & shared ambient screensaver wallpapers)",
+        "Nearby Devices / Bluetooth (for pairing TV remotes, speakers & gamepads)",
+        "Network / Wi-Fi State (for local web-remote companion & weather clock)"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "3-Tab Studio Customizer",
+          "desc": "Configure app grid density, wallpaper dimming, unified 12h/24h Clock & Date formats synced to Screensaver, and one-tap Permissions setup."
+        },
+        {
+          "title": "Breathing Control Center",
+          "desc": "Dedicated top bar trigger opens quick toggles for Wi-Fi, Bluetooth accessories, Display Inputs, Memory Booster, and System Settings."
+        },
+        {
+          "title": "Ambient & Google Photos Screensaver",
+          "desc": "Turns idle TVs into a clean digital photo frame powered by local artwork or shared albums with smooth transitions and synchronized clock overlay."
+        },
+        {
+          "title": "D-Pad Focus Memory & Low-RAM Architecture",
+          "desc": "Built in pure AndroidX Java with zero INTERNET telemetry trackers, designed to stay fast and responsive on 1 GB–4 GB Android TV hardware."
+        },
+        {
+          "title": "Clean App Drawer & Hidden App Vault",
+          "desc": "Reorder pinned favorites, hide system bloat icons cleanly, and launch sideloaded apps or external inputs in a single remote click."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "Rohit Verma",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "Runs super smooth on Android TV with zero ad clutter and a gorgeous photo screensaver."
+        },
+        {
+          "author": "Ankit Sharma",
+          "stars": 5,
+          "date": "Nov 2026",
+          "text": "The unified Clock and Permissions tab inside Studio makes initial TV setup effortless."
+        }
+      ],
+      "opensource": {
+        "packageId": "com.hello.tvlauncher.ml",
+        "version": "6.12.20",
+        "versionCode": 261206200,
+        "minSdk": "Android 8.0+",
+        "targetSdk": "Android 15 (API 35)",
+        "apkSize": "37.55 MB",
+        "apkSha256": "090CA2C57EBC00A4484818A931D87D989F0EED0F29260D854C603277E2F2E63C",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-ML.apk",
+        "shortDesc": "Full AI edition with on-device ML Kit Face Detection auto-rotation for Google Photos & local screensaver albums. Installs side-by-side.",
+        "about": "Hello TV Launcher ML includes the complete Google ML Kit on-device face-detection engine to automatically orient portrait/landscape family photos in the ambient screensaver, alongside the distraction-free 4-tab Hello Studio, Top-Left Clock, Live Weather & AQI, and Control Center.",
+        "summaryBullets": [
+          "Top-left left-aligned Clock, Date & Live Weather + AQI (Open-Meteo API)",
+          "Unified 4-tab Hello Studio: Home, Screensaver, Photos & System",
+          "Ambient Google Photos / local screensaver with Mute-safe date inset",
+          "Breathing glow Control Center & Bluetooth permission flow",
+          "Includes built-in LAN Web Remote Stream Hub tools"
+        ],
+        "changelog": [
+          "v6.12.20: Dedicated Hello TV Launcher ML package (com.hello.tvlauncher.ml) with ML Kit AI face-rotation, installable standalone or side-by-side with Lite"
+        ],
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
+      },
+      "playstore": null,
+      "githubRepo": "https://github.com/lakhbeershah/hello-tv-launcher",
+      "promoVideo": {
+        "mp4Url": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/Promo-Video.mp4",
+        "posterUrl": "https://lakhbeershah.github.io/hello-app-store/screenshots/launcher-home.png",
+        "durationSec": 25.0,
+        "aspect": "9:16",
+        "title": "Hello TV Launcher v5.12.21 — Official Launch Reel"
+      },
+      "legacyPackageIds": [],
+      "versionHistory": [
+        {
+          "version": "6.12.20",
+          "versionCode": 261206200,
+          "releaseDate": "2026-12-06 21:05 IST",
+          "apkFileName": "HelloTvLauncher-ML.apk",
+          "apkSize": "37.55 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-ML.apk",
+          "changes": [
+            "v6.12.20: Dedicated AI ML edition (com.hello.tvlauncher.ml) with ML Kit Face Detection"
+          ]
+        }
+      ],
+      "dualEditionButtons": false,
+      "iconUrl": "assets/icons/hello-tv-launcher.png?v=61220",
+      "groupId": "hello-tv-launcher-suite",
+      "groupTitle": "Hello TV Launcher",
+      "editionBadge": "AI ML · 37.6 MB"
     },
     {
       "id": "hello-tv-browser",
@@ -512,7 +667,8 @@
           ]
         }
       ],
-      "dualEditionButtons": false
+      "dualEditionButtons": false,
+      "iconUrl": "assets/icons/hello-tv-browser.png?v=61220"
     },
     {
       "id": "hello-tv-file-manager",
@@ -650,7 +806,8 @@
           ]
         }
       ],
-      "dualEditionButtons": false
+      "dualEditionButtons": false,
+      "iconUrl": "assets/icons/hello-file-manager.png?v=61220"
     },
     {
       "id": "hello-tv",
@@ -785,7 +942,8 @@
           ]
         }
       ],
-      "dualEditionButtons": false
+      "dualEditionButtons": false,
+      "iconUrl": "assets/icons/hello-tv.png?v=61220"
     },
     {
       "id": "hello-gamebox",
@@ -937,7 +1095,8 @@
       "dualEditionButtons": false,
       "legacyPlaystorePackageIds": [
         "com.OmGamebox.remoteplay"
-      ]
+      ],
+      "iconUrl": "assets/icons/hello-gamebox.png?v=61220"
     }
   ]
 }
