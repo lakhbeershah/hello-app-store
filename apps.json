@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-06T03:30:00+05:30",
+  "generatedAt": "2026-12-06T04:00:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -252,9 +252,9 @@
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "38.45 MB",
-        "apkSha256": "6DCE83B169E2CC8EC8535218D47A34DB987E79349ACEC1E6D3F5E6572E56FB09",
+        "apkSha256": "95500745A8C6C8A21CE0ED60EB63ED24566E865A670E3BD0EA6F84C426C1A142",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
-        "shortDesc": "Clean, ad-free Android TV home launcher with Top-Left Clock, Live Weather & AQI, Control Center & 4-tab Hello Studio. UI text refined — no emoji, clearer labels. Design tokens centralized. Control Center modernized with design tokens.",
+        "shortDesc": "Clean, ad-free Android TV home launcher with Top-Left Clock, Live Weather & AQI, Control Center & 4-tab Hello Studio. UI text refined — no emoji, clearer labels. Design tokens centralized. Control Center modernized. Settings grouped into Layout, Appearance, System sections.",
         "about": "Hello TV Launcher (Open-Source Edition) replaces cluttered Android TV stock home screens with a distraction-free wallpaper-and-dock experience. Features top-left left-aligned Clock & Date, live Weather & AQI via Open-Meteo API (Azadpur default with custom city selector), unified 4-tab Hello Studio, and Ambient Photo Screensaver.",
         "summaryBullets": [
           "Top-left left-aligned Clock, Date & Live Weather + AQI (Open-Meteo API)",
@@ -269,7 +269,8 @@
           "Unified 4-tab HELLO STUDIO + 128dp Mute-safe Screensaver date margin",
           "UI text cleanup: removed emoji, shortened labels, clarified copy across Settings, Control Center, First Run & Screensaver Setup",
           "Design tokens centralized: colors.xml, dimens.xml, extended styles.xml for consistent theming",
-          "Control Center Phase C: removed emoji from Studio tabs, updated all pills to use design tokens, simplified Sleep Timer labels, modernized Home panel (Tile Size, Corner Rounding, Wallpaper Dimming, Clock Position, Time/Date Format with live examples)"
+          "Control Center Phase C: removed emoji from Studio tabs, updated all pills to use design tokens, simplified Sleep Timer labels, modernized Home panel (Tile Size, Corner Rounding, Wallpaper Dimming, Clock Position, Time/Date Format with live examples)",
+          "Settings Phase D: grouped into Layout, Appearance, System sections; Dock Opacity percentages replaced with semantic labels (Solid, Light, Medium, Subtle); applied design tokens for spacing, typography, colors"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -290,7 +291,7 @@
         {
           "version": "6.12.1",
           "versionCode": 261206030,
-          "releaseDate": "2026-12-06 03:15 IST",
+          "releaseDate": "2026-12-06 03:45 IST",
           "apkFileName": "HelloTvLauncher-OpenSource.apk",
           "apkSize": "38.45 MB",
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
@@ -299,7 +300,8 @@
             "Added live API Weather & AQI (default Azadpur) with City, °C/°F & On/Off settings in Hello Studio",
             "UI text cleanup: removed emoji, shortened labels, clarified copy across Settings, Control Center, First Run & Screensaver Setup",
             "Design tokens centralized: colors.xml, dimens.xml, extended styles.xml for consistent theming",
-            "Control Center Phase C: removed emoji from Studio tabs, updated all pills to use design tokens, simplified Sleep Timer labels, modernized Home panel (Tile Size, Corner Rounding, Wallpaper Dimming, Clock Position, Time/Date Format with live examples)"
+            "Control Center Phase C: removed emoji from Studio tabs, updated all pills to use design tokens, simplified Sleep Timer labels, modernized Home panel (Tile Size, Corner Rounding, Wallpaper Dimming, Clock Position, Time/Date Format with live examples)",
+            "Settings Phase D: grouped into Layout, Appearance, System sections; Dock Opacity percentages replaced with semantic labels (Solid, Light, Medium, Subtle); applied design tokens for spacing, typography, colors"
           ]
         },
         {
