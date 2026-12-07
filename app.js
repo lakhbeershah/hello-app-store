@@ -77,7 +77,6 @@
   const APP_ICONS = {
     'hello-app-store': 'assets/icons/hello-app-store.png',
     'hello-tv-launcher': 'assets/icons/hello-tv-launcher.png',
-    'hello-tv-launcher-ml': 'assets/icons/hello-tv-launcher.png',
     'hello-tv-browser': 'assets/icons/hello-tv-browser.png',
     'hello-tv-file-manager': 'assets/icons/hello-file-manager.png',
     'hello-file-manager': 'assets/icons/hello-file-manager.png',
