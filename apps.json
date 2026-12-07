@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-07T19:05:00+05:30",
+  "generatedAt": "2026-12-07T19:33:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -627,22 +627,25 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvbrowser",
-        "version": "2026.12.7.18.58",
-        "versionCode": 612071858,
+        "version": "2026.12.7.19.31",
+        "versionCode": 612071931,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "1.26 MB",
-        "apkSha256": "85535215E5C2F342985837073F7C85DB7A0AC3786D068193FFF6651C4B92BC3B",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvBrowser-2026.12.7.18.58.apk",
-        "shortDesc": "585 KB TV & Phone browser with Home Hello App Store tile, built-in Downloader/APK Installer/Image Viewer & aligned D-Pad nav.",
+        "apkSize": "1.28 MB",
+        "apkSha256": "11FD6152D74C2BD55658B2C5498925A88E5A0AB49D1A2CDA7614033D2341171C",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvBrowser-2026.12.7.19.31.apk",
+        "shortDesc": "100% fullscreen TV & Phone browser with Hold-OK Priority Quick Actions, 8 customizable Home pins, Red-bordered Incognito Private Home (5 pins & 4 tabs) and Downloads.",
         "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on Android Phones and TVs in under 600 KB. Features Hello App Store pinned right on the Home Speed Dial, a complete built-in Downloads manager (APKs, images, media) with crisp button contrast & inline Image Viewer, and column-aligned D-Pad web navigation.",
         "summaryBullets": [
-          "Hello App Store tile pinned directly on Browser Home Page + Stream Hub",
-          "Built-in File Downloader, Downloads Manager, APK Installer & Image Viewer with sharp focus contrast",
-          "Fixed Back button on website Promo Reels so it returns to App list instead of Speed Dial",
-          "Column-aligned D-Pad webpage navigation (Up/Down stays aligned per card)"
+          "100% fullscreen Normal & Private browsing with zero persistent top bars — Hold OK anytime for URL, Forward, Home, Tabs & Settings",
+          "Private Browser shows a crisp Red 1px perimeter border + Top-Right Red Incognito badge + dedicated 5-pin Private Home & 4-Tab dock",
+          "Expanded Normal Home Speed Dial to 8 editable pinned slots + fixed black-screen bug on Home resume from Private Vault",
+          "Built-in Downloads Manager, APK Installer, Find-in-Page, AdBlock Shield & Mouse/D-Pad/Movie modes"
         ],
         "changelog": [
+          "v2026.12.7.19.31: 100% Fullscreen browsing in BOTH Normal & Private Browser with zero persistent top bar",
+          "v2026.12.7.19.31: Redesigned Hold-OK Quick Actions prioritizing Forward, Home (Speed Dial / Private Home), Mouse & D-Pad at the top, followed by 4-Tab Private Dock, URL/Search, Pin, Back, Reload, Downloads, Zoom, Desktop/Mobile UA, Dark, AdBlock, Find in Page & Settings",
+          "v2026.12.7.19.31: Added pure Red 1px fullscreen perimeter border + Top-Right Red Incognito badge + dedicated PRIVATE BROWSER Home screen (up to 5 pinned links), expanded Normal Home to 8 customizable pinned links, and fixed the Private-to-Home black-screen bug",
           "v2026.12.7.18.58: New Ocean Blue full-bleed Globe + Magnifier icon with Hello H standing playfully in front bottom-left, tight margins, 16:9 TV banner & updated Store tile",
           "v6.12.0: Clean '[H Mascot] TV BROWSER' home header with larger 66dp waving H mascot (removed redundant 'Hello' text)",
           "Full-height textless Android TV banner artwork and larger App Store Speed Dial icon"
@@ -656,6 +659,20 @@
         "com.clean.browser"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.7.19.31",
+          "versionCode": 612071931,
+          "releaseDate": "2026-12-07 19:33 IST",
+          "apkFileName": "HelloTvBrowser-2026.12.7.19.31.apk",
+          "apkSize": "1.28 MB",
+          "apkSha256": "11FD6152D74C2BD55658B2C5498925A88E5A0AB49D1A2CDA7614033D2341171C",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvBrowser-2026.12.7.19.31.apk",
+          "changes": [
+            "v2026.12.7.19.31: 100% Fullscreen browsing in BOTH Normal & Private Browser with zero persistent top bar",
+            "v2026.12.7.19.31: Redesigned Hold-OK Quick Actions prioritizing Forward, Home (Speed Dial / Private Home), Mouse & D-Pad at the top, followed by 4-Tab Private Dock, URL/Search, Pin, Back, Reload, Downloads, Zoom, Desktop/Mobile UA, Dark, AdBlock, Find in Page & Settings",
+            "v2026.12.7.19.31: Added pure Red 1px fullscreen perimeter border + Top-Right Red Incognito badge + dedicated PRIVATE BROWSER Home screen (up to 5 pinned links), expanded Normal Home to 8 customizable pinned links, and fixed the Private-to-Home black-screen bug"
+          ]
+        },
         {
           "version": "2026.12.7.18.58",
           "versionCode": 612071858,
