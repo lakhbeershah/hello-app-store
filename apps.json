@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-07T19:55:00+05:30",
+  "generatedAt": "2026-12-07T21:52:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -11,15 +11,15 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "2026.12.7.18.58",
-    "versionCode": 612071858,
+    "versionName": "2026.12.7.21.47",
+    "versionCode": 612072147,
     "apkSize": "3.45 MB",
-    "apkSha256": "CB5A9DCBF61469D94C759CFD523EEC745AD59294584A3F36CE041231C7FB66A4",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.18.58.apk",
+    "apkSha256": "5520B99F4C9F0E423C8E01DCCB9176F885A35AB6ECE064239BEE95D8FECA0442",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.21.47.apk",
     "changelog": [
+      "v2026.12.7.21.47: Fixed Settings focus highlight zoom cutting off left/right toggle labels (Compact UI, Auto-update apps), renamed frequency label to Auto-Update Frequency Check, and removed Wi-Fi Only check gating so Ethernet & Wi-Fi TVs auto-update seamlessly",
       "v2026.12.7.18.58: Refreshed Emerald Green full-bleed shopping bag + front waving Hello H icon, tight Gamebox-matched margins & crisp 16:9 Android TV banner across phone, TV, Store & web",
-      "v2026.12.7.18.16: Renders Hello App Store itself as a matching top Bento Card with an Update button whenever a Store update is available (auto-hides once updated)",
-      "v2026.12.7.18.16: Pins Store update & all UpdateAvailable apps to the top of the grid across every sort order (Recommended, Recently updated, Name)"
+      "v2026.12.7.18.16: Renders Hello App Store itself as a matching top Bento Card with an Update button whenever a Store update is available (auto-hides once updated)"
     ],
     "iconUrl": "assets/icons/hello-app-store.png?v=61272"
   },
@@ -70,13 +70,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "2026.12.7.18.58",
-        "versionCode": 612071858,
+        "version": "2026.12.7.21.47",
+        "versionCode": 612072147,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "3.45 MB",
-        "apkSha256": "CB5A9DCBF61469D94C759CFD523EEC745AD59294584A3F36CE041231C7FB66A4",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.18.58.apk",
+        "apkSha256": "5520B99F4C9F0E423C8E01DCCB9176F885A35AB6ECE064239BEE95D8FECA0442",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.21.47.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, silent/auto-updating, and managing every Open Source Hello Studio app.",
         "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, silently update (Android 12+ when permitted) or pre-cache 1-tap updates, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks, 30-minute background checks, live Launcher dock/Control Center sync, and strict sequential installs.",
@@ -86,12 +86,24 @@
           "Silent updates on Android 12+ TVs with 30-min checks, APK cache reuse & live sync with Hello TV Launcher"
         ],
         "changelog": [
+          "v2026.12.7.21.47: Fixed Settings focus highlight zoom cutting off left/right toggle labels, renamed frequency header to Auto-Update Frequency Check, and removed Wi-Fi Only check gating",
           "v2026.12.7.18.58: Refreshed Emerald Green full-bleed shopping bag + front waving Hello H icon, tight Gamebox-matched margins & crisp 16:9 Android TV banner across phone, TV, Store & web",
-          "v2026.12.7.18.16: Added full Store self-update grid card with Update button pinned at #1 when available (auto-hides once updated), plus top priority sorting for all updatable apps across every sort mode",
-          "v2026.12.7.17.58: Added UPDATE_PACKAGES_WITHOUT_USER_ACTION for silent background updates on Android 12+ TVs with 30-minute checks and live Launcher IPC sync"
+          "v2026.12.7.18.16: Added full Store self-update grid card with Update button pinned at #1 when available (auto-hides once updated), plus top priority sorting for all updatable apps across every sort mode"
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.7.21.47",
+          "versionCode": 612072147,
+          "releaseDate": "2026-12-07 21:52 IST",
+          "apkFileName": "HelloAppStore-2026.12.7.21.47.apk",
+          "apkSize": "3.45 MB",
+          "apkSha256": "5520B99F4C9F0E423C8E01DCCB9176F885A35AB6ECE064239BEE95D8FECA0442",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.21.47.apk",
+          "changes": [
+            "v2026.12.7.21.47: Fixed Settings focus highlight clipping on toggle labels, renamed Auto-Update Frequency Check, and enabled auto-updates on any active Wi-Fi or Ethernet connection"
+          ]
+        },
         {
           "version": "2026.12.7.18.58",
           "versionCode": 612071858,
@@ -308,26 +320,26 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "2026.12.7.18.58",
-        "versionCode": 612071858,
+        "version": "2026.12.7.21.46",
+        "versionCode": 612072146,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.10 MB",
-        "apkSha256": "816645E45B23DE3FE04800DD6A2265DE6D412F0CAEE87E84F0754E96B2CD8F57",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvLauncher-2026.12.7.18.58.apk",
-        "shortDesc": "Unified lightweight (~1.3 MB) ad-free Android TV home launcher with floating Dock update/updated banners, Control Center notifications, 7-zone Screensaver + Weather/AQI, and on-demand Face AI.",
-        "about": "Hello TV Launcher replaces cluttered Android TV stock home screens with a fast ~1.34 MB wallpaper-and-dock experience built for 1 GB-4 GB TVs. Syncs with Hello App Store every 30 minutes: floats an Update Available pill above the App Dock (and inside Control Center) when manual install confirmation is needed, auto-clears once updated, and displays a one-time 'is updated' notice after silent/completed installs.",
+        "apkSha256": "4D6EBA3327A9020B5B7D48600F685B04DCC30B4B8A021A0D9AED593EFAF01E4F",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvLauncher-2026.12.7.21.46.apk",
+        "shortDesc": "Unified lightweight (~1.1 MB) ad-free Android TV home launcher with floating Dock update/updated banners, Control Center live Wi-Fi & Remote status, 7-zone Screensaver + Weather/AQI, and on-demand Face AI.",
+        "about": "Hello TV Launcher replaces cluttered Android TV stock home screens with a fast ~1.10 MB wallpaper-and-dock experience built for 1 GB-4 GB TVs. Syncs with Hello App Store every 30 minutes: floats an Update Available pill above the App Dock (and inside Control Center) when manual install confirmation is needed, auto-clears once updated, and displays a one-time 'is updated' notice after silent/completed installs.",
         "summaryBullets": [
-          "Unified lightweight (~1.34 MB) TV Launcher — optional Smart Face AI downloads & deletes cleanly inside Studio -> Photos with zero extra APK install",
-          "30-minute App Update sync: floats Update Available pill right above the App Dock (+ Control Center card), auto-clears after update, and shows 'is updated' once",
-          "7-Zone Symmetric Screensaver Clock with live Temperature & AQI (synced directly from Clock Settings) and balanced 36dp side padding",
-          "Customizable 2x4 Control Center Quick Tiles + Power tile (Power Off / Reboot / Sleep) — hold OK on any tile and move Up/Down/Left/Right",
+          "Live Control Center Quick Tiles showing actual connected Wi-Fi SSID (green icon) and Bluetooth Remote green connected dot, plus real editable Wi-Fi QR sharing",
+          "Reliable 1-level Back navigation in Hello Studio returning cleanly onto Hello Studio focus + Screensaver Preview returning directly to Screensaver settings",
+          "Smart 2-minute idle Screensaver tracked from the last remote interaction across Home & Control Center and automatically paused during active media/video playback",
+          "Unified lightweight (~1.10 MB) TV Launcher — optional Smart Face AI downloads & deletes cleanly inside Studio -> Photos with zero extra APK install",
           "Clear Android TV Private DNS (Off / AdGuard / 1.1.1.1 / Google) live status, clean specifier reset on Off, and exact 1-time ADB unlock guide"
         ],
         "changelog": [
+          "v2026.12.7.21.46: Fixed Hello Studio Back stack & focus restoration, added green dot on Remote & live SSID + green icon on Wi-Fi, fixed real Wi-Fi QR + inline editor, removed Web Hub & Phone QR, renamed Saver/XL/APP BAR/Photo Sync Now, set 2-min idle screensaver guarded against active video playback, and made Screensaver Preview Back return directly to Screensaver settings",
           "v2026.12.7.18.58: Refreshed Jade Teal full-bleed home icon with Hello H peeking cheerfully from behind left roof eave, tight margins matching Gamebox & updated Store artwork",
-          "v2026.12.7.17.58: Added floating Update Available / 'is updated' notification pill above the App Dock + Control Center update card with 30-minute Store sync and auto-clear after install",
-          "v2026.12.7.17.23: Added live Temperature & AQI inside Screensaver synced directly from Clock Settings"
+          "v2026.12.7.17.58: Added floating Update Available / 'is updated' notification pill above the App Dock + Control Center update card with 30-minute Store sync and auto-clear after install"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -345,6 +357,18 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.7.21.46",
+          "versionCode": 612072146,
+          "releaseDate": "2026-12-07 21:52 IST",
+          "apkFileName": "HelloTvLauncher-2026.12.7.21.46.apk",
+          "apkSize": "1.10 MB",
+          "apkSha256": "4D6EBA3327A9020B5B7D48600F685B04DCC30B4B8A021A0D9AED593EFAF01E4F",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvLauncher-2026.12.7.21.46.apk",
+          "changes": [
+            "v2026.12.7.21.46: Fixed Hello Studio Back stack & focus restoration, live Wi-Fi SSID + green icon & Remote green dot, fixed real Wi-Fi QR, 2-min video-aware screensaver & Preview Back return to Screensaver settings, removed Web Hub & Phone QR"
+          ]
+        },
         {
           "version": "2026.12.7.18.58",
           "versionCode": 612071858,
