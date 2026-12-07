@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-07T18:04:00+05:30",
+  "generatedAt": "2026-12-07T18:19:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -11,14 +11,14 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "2026.12.7.17.58",
-    "versionCode": 612071758,
+    "versionName": "2026.12.7.18.16",
+    "versionCode": 612071816,
     "apkSize": "3.90 MB",
-    "apkSha256": "F8B7164F4417A9646089B26DFBF8D1CC357BBEA61A167CEA38DA184B5F4A8A13",
+    "apkSha256": "DF6664F5B8A8B002E51A9CCECC9A5F7AB878EF7E5DFC224E3A88E4A123874F54",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
     "changelog": [
-      "v2026.12.7.17.58: Added UPDATE_PACKAGES_WITHOUT_USER_ACTION for silent background updates on Android 12+ TVs with graceful fallback to pre-cached 1-tap install dialog",
-      "v2026.12.7.17.58: Added 30-minute background update checks + live update status bridge & completion sync with Hello TV Launcher"
+      "v2026.12.7.18.16: Renders Hello App Store itself as a matching top Bento Card with an Update button whenever a Store update is available (auto-hides once updated)",
+      "v2026.12.7.18.16: Pins Store update & all UpdateAvailable apps to the top of the grid across every sort order (Recommended, Recently updated, Name)"
     ],
     "iconUrl": "assets/icons/hello-app-store.png?v=61220"
   },
@@ -69,27 +69,38 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "2026.12.7.17.58",
-        "versionCode": 612071758,
+        "version": "2026.12.7.18.16",
+        "versionCode": 612071816,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "3.90 MB",
-        "apkSha256": "F8B7164F4417A9646089B26DFBF8D1CC357BBEA61A167CEA38DA184B5F4A8A13",
+        "apkSha256": "DF6664F5B8A8B002E51A9CCECC9A5F7AB878EF7E5DFC224E3A88E4A123874F54",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client for installing, silent/auto-updating, and managing every Open Source Hello Studio app.",
         "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, silently update (Android 12+ when permitted) or pre-cache 1-tap updates, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks, 30-minute background checks, live Launcher dock/Control Center sync, and strict sequential installs.",
         "summaryBullets": [
-          "Silent unattended updates on Android 12+ TVs with graceful fallback to pre-cached 1-tap Install popup on Android 8-11",
-          "30-minute low-energy background checks + instant SHA-256 APK cache reuse",
-          "Live sync with Hello TV Launcher's dock banner & Control Center status card"
+          "Auto-surfaces Hello App Store's own Update card right at the top when an update exists and hides it automatically once installed",
+          "Always pins all updatable apps to the top of the grid across every sort mode",
+          "Silent updates on Android 12+ TVs with 30-min checks, APK cache reuse & live sync with Hello TV Launcher"
         ],
         "changelog": [
-          "v2026.12.7.17.58: Added UPDATE_PACKAGES_WITHOUT_USER_ACTION for silent background updates on Android 12+ TVs with graceful fallback to pre-cached 1-tap install dialog",
-          "v2026.12.7.17.58: Added 30-minute background checks, cached-APK reuse, and live update-status sync with Hello TV Launcher"
+          "v2026.12.7.18.16: Added full Store self-update grid card with Update button pinned at #1 when available (auto-hides once updated), plus top priority sorting for all updatable apps across every sort mode",
+          "v2026.12.7.17.58: Added UPDATE_PACKAGES_WITHOUT_USER_ACTION for silent background updates on Android 12+ TVs with 30-minute checks and live Launcher IPC sync"
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.7.18.16",
+          "versionCode": 612071816,
+          "releaseDate": "2026.12.07 18:19 IST",
+          "apkFileName": "HelloAppStore-6.12.0.apk",
+          "apkSize": "3.90 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
+          "changes": [
+            "v2026.12.7.18.16: Renders Hello App Store itself as a matching grid card at index 0 when a Store update is available (auto-hides once updated) and sorts all updatable apps to the top across every sort mode"
+          ]
+        },
         {
           "version": "2026.12.7.17.58",
           "versionCode": 612071758,
