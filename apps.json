@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-07T17:26:00+05:30",
+  "generatedAt": "2026-12-07T18:04:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -11,14 +11,14 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "2026.12.6.22.14",
-    "versionCode": 612062214,
+    "versionName": "2026.12.7.17.58",
+    "versionCode": 612071758,
     "apkSize": "3.90 MB",
-    "apkSha256": "16BC67148271B5AB9BC9E017CCEAB660B1479F3EAAF3A3EAEF804B850DCFF59D",
+    "apkSha256": "F8B7164F4417A9646089B26DFBF8D1CC357BBEA61A167CEA38DA184B5F4A8A13",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
     "changelog": [
-      "v2026.12.6.22.14: Instant Cache-First launch (eliminates 10-15s startup loading spinner on TV)",
-      "v2026.12.6.22.14: Moved package signature scanning off the Main UI thread + 6s fast catalog HTTP timeout"
+      "v2026.12.7.17.58: Added UPDATE_PACKAGES_WITHOUT_USER_ACTION for silent background updates on Android 12+ TVs with graceful fallback to pre-cached 1-tap install dialog",
+      "v2026.12.7.17.58: Added 30-minute background update checks + live update status bridge & completion sync with Hello TV Launcher"
     ],
     "iconUrl": "assets/icons/hello-app-store.png?v=61220"
   },
@@ -69,27 +69,38 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "2026.12.6.22.14",
-        "versionCode": 612062214,
+        "version": "2026.12.7.17.58",
+        "versionCode": 612071758,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "3.90 MB",
-        "apkSha256": "16BC67148271B5AB9BC9E017CCEAB660B1479F3EAAF3A3EAEF804B850DCFF59D",
+        "apkSha256": "F8B7164F4417A9646089B26DFBF8D1CC357BBEA61A167CEA38DA184B5F4A8A13",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "Official native Android & Android TV client for installing, updating, and managing every Open Source Hello Studio app.",
-        "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, update, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks, low-energy background auto-updates, and a strict sequential install queue.",
+        "shortDesc": "Official native Android & Android TV client for installing, silent/auto-updating, and managing every Open Source Hello Studio app.",
+        "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, silently update (Android 12+ when permitted) or pre-cache 1-tap updates, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with SHA-256 integrity checks, 30-minute background checks, live Launcher dock/Control Center sync, and strict sequential installs.",
         "summaryBullets": [
-          "Low-energy background Auto-Update engine with Settings ON/OFF toggle & Battery Saver pause",
-          "Strict 1-by-1 sequential FIFO install queue for manual Update All and automatic updates",
-          "In-place package updates preserving all app data and user settings"
+          "Silent unattended updates on Android 12+ TVs with graceful fallback to pre-cached 1-tap Install popup on Android 8-11",
+          "30-minute low-energy background checks + instant SHA-256 APK cache reuse",
+          "Live sync with Hello TV Launcher's dock banner & Control Center status card"
         ],
         "changelog": [
-          "v2026.12.6.22.14: Instant Cache-First launch (eliminates 10-15s startup loading spinner on TV)",
-          "v2026.12.6.22.14: Moved package signature scanning off the Main UI thread + 6s fast catalog HTTP timeout"
+          "v2026.12.7.17.58: Added UPDATE_PACKAGES_WITHOUT_USER_ACTION for silent background updates on Android 12+ TVs with graceful fallback to pre-cached 1-tap install dialog",
+          "v2026.12.7.17.58: Added 30-minute background checks, cached-APK reuse, and live update-status sync with Hello TV Launcher"
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.7.17.58",
+          "versionCode": 612071758,
+          "releaseDate": "2026.12.07 18:04 IST",
+          "apkFileName": "HelloAppStore-6.12.0.apk",
+          "apkSize": "3.90 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-6.12.0/HelloAppStore-6.12.0.apk",
+          "changes": [
+            "v2026.12.7.17.58: Added UPDATE_PACKAGES_WITHOUT_USER_ACTION for silent Android 12+ background updates + 30-minute checks + APK cache reuse + live sync with Hello TV Launcher"
+          ]
+        },
         {
           "version": "2026.12.6.22.14",
           "versionCode": 612062214,
@@ -272,25 +283,25 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "2026.12.7.17.23",
-        "versionCode": 612071723,
+        "version": "2026.12.7.17.58",
+        "versionCode": 612071758,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.34 MB",
-        "apkSha256": "BBDCABFAFD84DC2BAE8306C53157FDA85079484F3DC12A0550B2131FDEC3B4CA",
+        "apkSha256": "92F3C6BAA4C8DC9F4847D19580E6131F6B1435003CFEF26B8B378F8888133669",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
-        "shortDesc": "Unified lightweight (~1.3 MB) ad-free Android TV home launcher with 7-zone symmetric Screensaver clock + live Weather & AQI, customizable 2x4 Control Center tiles + Power menu, and on-demand Smart Face AI.",
-        "about": "Hello TV Launcher replaces cluttered Android TV stock home screens with a fast ~1.34 MB wallpaper-and-dock experience built for 1 GB-4 GB TVs. Includes 7-zone symmetric Screensaver Clock & Date + live Temperature & AQI (synced directly from Clock Settings: city, C/F unit, ON/OFF), 5-zone Home Clock, customizable 2x4 Control Center Quick Tiles (long-press OK + arrows to move any tile including Power / Reboot / Sleep), clear TV Private DNS status & ADB guide, and optional on-device Smart Face Auto-Rotation AI downloadable inside Studio -> Photos.",
+        "shortDesc": "Unified lightweight (~1.3 MB) ad-free Android TV home launcher with floating Dock update/updated banners, Control Center notifications, 7-zone Screensaver + Weather/AQI, and on-demand Face AI.",
+        "about": "Hello TV Launcher replaces cluttered Android TV stock home screens with a fast ~1.34 MB wallpaper-and-dock experience built for 1 GB-4 GB TVs. Syncs with Hello App Store every 30 minutes: floats an Update Available pill above the App Dock (and inside Control Center) when manual install confirmation is needed, auto-clears once updated, and displays a one-time 'is updated' notice after silent/completed installs.",
         "summaryBullets": [
           "Unified lightweight (~1.34 MB) TV Launcher — optional Smart Face AI downloads & deletes cleanly inside Studio -> Photos with zero extra APK install",
-          "7-Zone Symmetric Screensaver Clock with live Temperature & AQI (synced automatically from Clock Settings city, °C/°F unit & toggle) and balanced 36dp side padding",
+          "30-minute App Update sync: floats Update Available pill right above the App Dock (+ Control Center card), auto-clears after update, and shows 'is updated' once",
+          "7-Zone Symmetric Screensaver Clock with live Temperature & AQI (synced directly from Clock Settings) and balanced 36dp side padding",
           "Customizable 2x4 Control Center Quick Tiles + Power tile (Power Off / Reboot / Sleep) — hold OK on any tile and move Up/Down/Left/Right",
-          "Clear Android TV Private DNS (Off / AdGuard / 1.1.1.1 / Google) live status, clean specifier reset on Off, and exact 1-time ADB unlock guide",
-          "5-zone Home Clock + Live Weather & AQI (Open-Meteo) + built-in LAN Web Remote Stream Hub"
+          "Clear Android TV Private DNS (Off / AdGuard / 1.1.1.1 / Google) live status, clean specifier reset on Off, and exact 1-time ADB unlock guide"
         ],
         "changelog": [
-          "v2026.12.7.17.23: Added live Temperature & AQI display inside both the in-app animated Screensaver and Android Dream / Idle Screensaver, synced automatically with Clock Settings (ON/OFF, City, °C/°F)",
-          "v2026.12.7.16.54: Added all 7 Screensaver Clock zones with symmetric 36dp padding, Power quick tile + 2x4 D-pad tile reordering, and Android TV Private DNS Off reset + guide"
+          "v2026.12.7.17.58: Added floating Update Available / 'is updated' notification pill above the App Dock + Control Center update card with 30-minute Store sync and auto-clear after install",
+          "v2026.12.7.17.23: Added live Temperature & AQI inside Screensaver synced directly from Clock Settings"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -308,6 +319,17 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.7.17.58",
+          "versionCode": 612071758,
+          "releaseDate": "2026.12.07 18:04 IST",
+          "apkFileName": "HelloTvLauncher-OpenSource.apk",
+          "apkSize": "1.34 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
+          "changes": [
+            "v2026.12.7.17.58: Added floating Update Available / 'is updated' notification pill above App Dock + Control Center update card with 30-min Store sync and automatic clear after install"
+          ]
+        },
         {
           "version": "2026.12.7.17.23",
           "versionCode": 612071723,
