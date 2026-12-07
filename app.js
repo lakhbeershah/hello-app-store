@@ -75,12 +75,12 @@
   }
 
   const APP_ICONS = {
-    'hello-app-store': 'assets/icons/hello-app-store.png',
-    'hello-tv-launcher': 'assets/icons/hello-tv-launcher.png',
-    'hello-tv-browser': 'assets/icons/hello-tv-browser.png',
-    'hello-tv-file-manager': 'assets/icons/hello-file-manager.png',
-    'hello-file-manager': 'assets/icons/hello-file-manager.png',
-    'hello-tv': 'assets/icons/hello-tv.png',
+    'hello-app-store': 'assets/icons/hello-app-store.png?v=61272',
+    'hello-tv-launcher': 'assets/icons/hello-tv-launcher.png?v=61272',
+    'hello-tv-browser': 'assets/icons/hello-tv-browser.png?v=61272',
+    'hello-tv-file-manager': 'assets/icons/hello-file-manager.png?v=61272',
+    'hello-file-manager': 'assets/icons/hello-file-manager.png?v=61272',
+    'hello-tv': 'assets/icons/hello-tv.png?v=61272',
     'hello-gamebox': 'assets/icons/hello-gamebox.png?v=6121',
   };
 
