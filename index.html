@@ -29,6 +29,11 @@
       </button>
 
       <div class="topbar-actions">
+        <div id="layoutSwitcher" class="layout-switch" role="group" aria-label="Store Layout Theme">
+          <button type="button" class="layout-opt active" data-layout="grid" title="App Grid View (Theme 1)">App Grid</button>
+          <button type="button" class="layout-opt" data-layout="dock" title="Icon Dock View (Theme 2)">Icon Dock</button>
+        </div>
+
         <button id="searchToggleBtn" class="icon-btn" type="button" title="Search apps" aria-label="Toggle search">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </button>
@@ -74,12 +79,12 @@
           </div>
           <h1>Get the Official Hello App Store App</h1>
           <p id="spotlightSub">
-            Download <strong>Hello App Store v2026.12.7.21.47</strong> for Android Phone &amp; Android TV — custom 3D Hello Suite artwork, seamless TV D-Pad navigation, Update changelogs &amp; Version History, and verified Open Source APKs.
+            Download <strong>Hello App Store v2026.12.7.22.02</strong> for Android Phone &amp; Android TV — App Grid &amp; Icon Dock themes, seamless TV D-Pad navigation, Update changelogs &amp; Version History, and verified Open Source APKs.
           </p>
         </div>
       </div>
       <div class="spotlight-actions">
-        <a id="spotlightDownloadBtn" class="btn-blue-hero" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.21.47.apk" download>
+        <a id="spotlightDownloadBtn" class="btn-blue-hero" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.22.02.apk" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
           <span>Download Store APK</span>
         </a>
@@ -134,6 +139,7 @@
       </div>
 
       <div class="modal-body" id="detailBody"></div>
+      <div class="modal-detail-footer" id="detailFooter"></div>
     </div>
   </div>
 

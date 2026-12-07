@@ -5,6 +5,7 @@
     catalog: null,
     sort: 'recommended',
     query: '',
+    layout: 'grid',
     etag: null,
     lastRaw: '',
   };
@@ -13,6 +14,7 @@
     grid: document.getElementById('appsGrid'),
     empty: document.getElementById('emptyState'),
     statusSummary: document.getElementById('statusSummary'),
+    layoutSwitcher: document.getElementById('layoutSwitcher'),
     brandInfoBtn: document.getElementById('brandInfoBtn'),
     searchToggleBtn: document.getElementById('searchToggleBtn'),
     searchDrawer: document.getElementById('searchDrawer'),
@@ -33,6 +35,7 @@
     detailTitle: document.getElementById('detailTitle'),
     detailPkg: document.getElementById('detailPkg'),
     detailBody: document.getElementById('detailBody'),
+    detailFooter: document.getElementById('detailFooter'),
     closeDetailBtn: document.getElementById('closeDetailBtn'),
     videoModal: document.getElementById('videoModal'),
     videoModalTitle: document.getElementById('videoModalTitle'),
@@ -142,96 +145,71 @@
     `;
   }
 
-  function renderAppCardHtml(app) {
+  function renderGridTileHtml(app, compact = false) {
     const ed = primaryEdition(app);
-    const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
-    const pkgText = ed?.packageId || '';
     const iconSrc = appIconUrl(app);
     return `
-      <article class="app-card" data-app-id="${esc(app.id)}">
-        <div class="card-head">
-          <div class="app-icon ${iconSrc ? 'has-img' : ''}" style="${iconSrc ? '' : `background:linear-gradient(135deg, ${esc(app.gradStart || '#10B981')}, ${esc(app.gradEnd || '#01875F')})`}">
-            ${iconSrc ? `<img class="app-icon-img" src="${esc(iconSrc)}" alt="${esc(app.name)}" loading="lazy" />` : iconSvg(app.iconType)}
-          </div>
-          <div class="card-meta">
-            <div class="card-title-row">
-              <h2 class="card-title">${esc(app.name)}</h2>
-              <span class="verified-dot" title="SHA-256 Verified">✓</span>
-            </div>
-            <div class="card-versions">
-              <span class="ver-latest">Latest: v${esc(ed?.version || '1.0')}</span>
-              <span>• ${esc(ed?.apkSize || '')}</span>
-            </div>
-            <div class="card-sub mono">${esc(pkgText)} · ${esc(app.category || '')}</div>
+      <button type="button" class="play-tile" data-action="detail" data-id="${esc(app.id)}">
+        <div class="play-tile-art" style="${iconSrc ? '' : `background:linear-gradient(135deg, ${esc(app.gradStart || '#10B981')}, ${esc(app.gradEnd || '#01875F')})`}">
+          ${iconSrc ? `<img src="${esc(iconSrc)}" alt="${esc(app.name)}" loading="lazy" />` : iconSvg(app.iconType)}
+          <span class="play-tile-pill">v${esc(ed?.version || '1.0')}</span>
+        </div>
+        <h2 class="play-tile-title">${esc(app.name)}</h2>
+        ${compact ? '' : `<div class="play-tile-sub">${esc(app.editionBadge ? `${app.editionBadge} · ` : '')}${esc(ed?.apkSize || '')}</div>`}
+      </button>
+    `;
+  }
+
+  function renderDockSpotlightHtml(app, listCount) {
+    const ed = primaryEdition(app);
+    const iconSrc = appIconUrl(app);
+    const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
+    return `
+      <section class="dock-spotlight" aria-label="Featured App Spotlight">
+        <div class="dock-spotlight-left">
+          ${iconSrc ? `<img class="dock-spotlight-art" src="${esc(iconSrc)}" alt="${esc(app.name)}" />` : ''}
+          <div>
+            <div class="spotlight-badge" style="margin-bottom:4px;">★ FEATURED · v${esc(ed?.version || '1.0')} (${esc(ed?.apkSize || '')})</div>
+            <h2 style="margin:0 0 4px;font-size:1.18rem;">${esc(app.name)}</h2>
+            <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">${esc(ed?.shortDesc || ed?.about || '')}</p>
           </div>
         </div>
-
-        <p class="card-desc">${esc(ed?.shortDesc || ed?.about || '')}</p>
-
-        <div class="card-tags">
-          ${app.editionBadge ? `<span class="tag-pill edition-pill">${esc(app.editionBadge)}</span>` : ''}
-          <span class="tag-pill">★ ${esc(app.rating || '4.9')}</span>
-          <span class="tag-pill">${esc(ed?.minSdk || 'Android 8.0+')}</span>
-          ${hasReel ? `<button type="button" class="tag-pill video" data-action="reel" data-id="${esc(app.id)}">▶ Watch Reel (${Math.round(app.promoVideo.durationSec || 25)}s)</button>` : ''}
-        </div>
-
-        <div class="card-actions">
+        <div class="spotlight-actions">
           ${renderDownloadButtons(app)}
-          <button type="button" class="btn-act-secondary" data-action="detail" data-id="${esc(app.id)}">
-            Details
-          </button>
-          ${ed?.apkSha256 ? `<button type="button" class="btn-act-icon" data-action="copy-sha" data-sha="${esc(ed.apkSha256)}" title="Copy APK SHA-256">#</button>` : ''}
-          ${app.githubRepo ? `<a class="btn-act-icon" href="${esc(app.githubRepo)}" target="_blank" rel="noopener" title="Source Repository">↗</a>` : ''}
+          <button type="button" class="btn-act-secondary" data-action="detail" data-id="${esc(app.id)}">Open Details</button>
+          ${hasReel ? `<button type="button" class="btn-amber-ghost" data-action="reel" data-id="${esc(app.id)}">▶ Reel</button>` : ''}
         </div>
-      </article>
+      </section>
+      <div class="dock-strip-head">
+        <span>App Icon Dock (${listCount})</span>
+        <span>Click any icon for Details &amp; APK</span>
+      </div>
+      <div class="dock-strip">
     `;
   }
 
   function render() {
     const list = filteredApps();
-    els.statusSummary.textContent = `Showing ${list.length} verified app${list.length === 1 ? '' : 's'} · Signed & SHA-256 Verified`;
+    const layoutName = state.layout === 'dock' ? 'Icon Dock' : 'App Grid';
+    els.statusSummary.textContent = `Showing ${list.length} verified app${list.length === 1 ? '' : 's'} · ${layoutName} · SHA-256 Verified`;
 
     if (!list.length) {
+      els.grid.className = 'apps-grid';
       els.grid.innerHTML = '';
       els.empty.hidden = false;
       return;
     }
     els.empty.hidden = true;
 
-    const groups = new Map();
-    list.forEach((a) => {
-      if (a.groupId) {
-        if (!groups.has(a.groupId)) groups.set(a.groupId, []);
-        groups.get(a.groupId).push(a);
-      }
-    });
-
-    const emittedGroups = new Set();
-    const blocks = [];
-    for (const app of list) {
-      if (app.groupId && (groups.get(app.groupId)?.length || 0) >= 2) {
-        if (emittedGroups.has(app.groupId)) continue;
-        emittedGroups.add(app.groupId);
-        const members = groups.get(app.groupId);
-        const title = members.find((m) => m.groupTitle)?.groupTitle || app.name;
-        blocks.push(`
-          <section class="app-group-card" data-group-id="${esc(app.groupId)}">
-            <div class="app-group-head">
-              <div class="app-group-title-wrap">
-                <h2 class="app-group-title">${esc(title)}</h2>
-                <span class="app-group-badge">${members.length} Editions · Install either or both</span>
-              </div>
-            </div>
-            <div class="app-group-grid">
-              ${members.map(renderAppCardHtml).join('')}
-            </div>
-          </section>
-        `);
-      } else {
-        blocks.push(renderAppCardHtml(app));
-      }
+    if (state.layout === 'dock') {
+      els.grid.className = 'apps-grid mode-dock';
+      const leadApp = list[0];
+      els.grid.innerHTML = `${renderDockSpotlightHtml(leadApp, list.length)}${list.map((a) => renderGridTileHtml(a, true)).join('')}</div>`;
+      return;
     }
-    els.grid.innerHTML = blocks.join('');
+
+    els.grid.className = 'apps-grid mode-grid';
+    els.grid.innerHTML = list.map((a) => renderGridTileHtml(a, false)).join('');
   }
 
   function openDetail(appId) {
@@ -340,12 +318,9 @@
       </div>
     ` : '';
 
-    els.detailBody.innerHTML = `
-      <div class="card-actions">
-        ${renderDownloadButtons(app)}
-        ${app.githubRepo ? `<a class="btn-act-secondary" href="${esc(app.githubRepo)}" target="_blank" rel="noopener">GitHub Repo ↗</a>` : ''}
-      </div>
+    els.detailModal.classList.toggle('is-sheet', state.layout === 'dock');
 
+    els.detailBody.innerHTML = `
       <div class="detail-section">
         <h3>About ${esc(app.name)}</h3>
         <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">${esc(ed?.about || ed?.shortDesc || '')}</p>
@@ -369,6 +344,16 @@
       ${permBlock}
       ${reviewBlock}
     `;
+
+    if (els.detailFooter) {
+      const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
+      els.detailFooter.innerHTML = `
+        ${renderDownloadButtons(app)}
+        ${hasReel ? `<button type="button" class="btn-amber-ghost" data-action="reel" data-id="${esc(app.id)}">▶ Watch Reel</button>` : ''}
+        ${app.githubRepo ? `<a class="btn-act-secondary" href="${esc(app.githubRepo)}" target="_blank" rel="noopener">GitHub Repo ↗</a>` : ''}
+        ${ed?.apkSha256 ? `<button type="button" class="btn-act-secondary" data-action="copy-sha" data-sha="${esc(ed.apkSha256)}">Copy SHA-256</button>` : ''}
+      `;
+    }
 
     els.detailBody.querySelectorAll('.shot-thumb').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -562,6 +547,34 @@
     });
   }
 
+  function applyLayoutTheme(layout) {
+    const mode = layout === 'dock' ? 'dock' : 'grid';
+    state.layout = mode;
+    if (els.layoutSwitcher) {
+      els.layoutSwitcher.querySelectorAll('.layout-opt').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.layout === mode);
+      });
+    }
+    try { localStorage.setItem('hello_store_layout', mode); } catch (_) {}
+    if (state.catalog) render();
+    return mode;
+  }
+
+  let initialLayout = 'grid';
+  try {
+    initialLayout = localStorage.getItem('hello_store_layout') === 'dock' ? 'dock' : 'grid';
+  } catch (_) {}
+  applyLayoutTheme(initialLayout);
+
+  if (els.layoutSwitcher) {
+    els.layoutSwitcher.addEventListener('click', (e) => {
+      const btn = e.target.closest('.layout-opt');
+      if (!btn) return;
+      const next = applyLayoutTheme(btn.dataset.layout);
+      showToast(next === 'dock' ? 'Layout: Icon Dock' : 'Layout: App Grid');
+    });
+  }
+
   els.spotlightReelBtn.addEventListener('click', () => openReel('hello-tv-launcher'));
 
   els.grid.addEventListener('click', (e) => {
@@ -572,6 +585,15 @@
     const shaBtn = e.target.closest('[data-action="copy-sha"]');
     if (shaBtn) return copyText(shaBtn.dataset.sha, 'APK SHA-256');
   });
+
+  if (els.detailFooter) {
+    els.detailFooter.addEventListener('click', (e) => {
+      const reelBtn = e.target.closest('[data-action="reel"]');
+      if (reelBtn) return openReel(reelBtn.dataset.id);
+      const shaBtn = e.target.closest('[data-action="copy-sha"]');
+      if (shaBtn) return copyText(shaBtn.dataset.sha, 'APK SHA-256');
+    });
+  }
 
   document.querySelectorAll('[data-legal]').forEach((btn) => {
     btn.addEventListener('click', () => openLegal(btn.dataset.legal));
