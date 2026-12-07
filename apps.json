@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-07T10:36:00+05:30",
+  "generatedAt": "2026-12-07T16:56:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -272,24 +272,26 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "2026.12.7.10.35",
-        "versionCode": 612071035,
+        "version": "2026.12.7.16.54",
+        "versionCode": 612071654,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "1.33 MB",
-        "apkSha256": "F10FDD0317A3CBC085DA927B4FF27F2749C5AC8C18A2288F3DF42E6BC4AA480C",
+        "apkSize": "1.34 MB",
+        "apkSha256": "5C2B29B5B32DD22ABFCD963E0B761354730C678AE43E11CF1F8CC665A7766A4E",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
-        "shortDesc": "Unified lightweight (~1.3 MB) ad-free Android TV home launcher with built-in on-demand Smart Face Auto-Rotation AI downloadable inside Control Center.",
-        "about": "Hello TV Launcher replaces cluttered Android TV stock home screens with a fast ~1.33 MB wallpaper-and-dock experience built for 1 GB-4 GB TVs. Includes 5-zone Home Clock & Date, live Weather & AQI (Open-Meteo), proportional Obsidian Emerald Control Center & 4-tab Hello Studio, Ambient Photo Screensaver, and an optional on-device Smart Face Auto-Rotation AI module that you can download (~6.5-7.4 MB, zero extra APK install) or delete anytime inside Control Center -> Studio -> Photos.",
+        "shortDesc": "Unified lightweight (~1.3 MB) ad-free Android TV home launcher with 7-zone symmetric Screensaver clock, customizable 2x4 Control Center tiles + Power menu, and on-demand Smart Face AI.",
+        "about": "Hello TV Launcher replaces cluttered Android TV stock home screens with a fast ~1.34 MB wallpaper-and-dock experience built for 1 GB-4 GB TVs. Includes 7-zone symmetric Screensaver Clock & Date alignment, 5-zone Home Clock, customizable 2x4 Control Center Quick Tiles (long-press OK + arrows to move any tile including the Power / Reboot / Sleep tile), honest TV Private DNS status & ADB guide, and optional on-device Smart Face Auto-Rotation AI downloadable inside Studio -> Photos.",
         "summaryBullets": [
-          "Unified lightweight (~1.33 MB) TV Launcher — optional Smart Face AI downloads & deletes cleanly inside Studio -> Photos with zero extra APK install",
-          "On-device neural Face Auto-Rotation automatically detects tilted/upside-down family photos, rotates them upright into Rotated/, and keeps upright photos untouched",
-          "Top-Right / Top-Left dynamic pull-down Obsidian Emerald Control Center with proportional 5-preset Text & UI scaling",
-          "5-zone TV Clock placement (Top Left/Center/Right, Bottom Left/Right) + Live Weather & AQI",
-          "Unified 4-tab Hello Studio with TV Lookahead ScrollView + built-in LAN Web Remote Stream Hub tools"
+          "Unified lightweight (~1.34 MB) TV Launcher — optional Smart Face AI downloads & deletes cleanly inside Studio -> Photos with zero extra APK install",
+          "7-Zone Symmetric Screensaver Clock (Top Left/Center/Right, Center, Bottom Left/Center/Right) with matching left/center/right alignment and balanced 36dp side padding",
+          "Customizable 2x4 Control Center Quick Tiles + Power tile (Power Off / Reboot / Sleep) — hold OK on any tile and move Up/Down/Left/Right",
+          "Clear Android TV Private DNS (Off / AdGuard / 1.1.1.1 / Google) live status, clean specifier reset on Off, and exact 1-time ADB unlock guide",
+          "5-zone Home Clock + Live Weather & AQI (Open-Meteo) + built-in LAN Web Remote Stream Hub"
         ],
         "changelog": [
-          "v2026.12.7.10.35: Unified Hello TV Launcher into one ~1.33 MB app — Smart Face Auto-Rotation AI can now be downloaded and deleted directly inside Control Center -> Studio -> Photos with zero separate APK installation required"
+          "v2026.12.7.16.54: Added all 7 Screensaver Clock zones (Top/Bottom Left, Center, Right + Center) with symmetric 36dp padding and matching Start/Center/End date & analog clock alignment",
+          "v2026.12.7.16.54: Added Power quick tile (Power Off / Reboot / Sleep menu) for a 2x4 grid and long-press OK + Arrow keys tile reordering inside Control Center",
+          "v2026.12.7.16.54: Fixed AdGuard / Private DNS Off toggle clearing stale hostname specifiers, added live status display, and replaced broken Phone Settings redirect with an exact TV ADB guide"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -307,6 +309,19 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.7.16.54",
+          "versionCode": 612071654,
+          "releaseDate": "2026.12.07 16:56 IST",
+          "apkFileName": "HelloTvLauncher-OpenSource.apk",
+          "apkSize": "1.34 MB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-tv-launcher-v3.1_2026-12-06/HelloTvLauncher-OpenSource.apk",
+          "changes": [
+            "v2026.12.7.16.54: Added all 7 Screensaver Clock zones with balanced 36dp side padding and matching left/center/right alignment",
+            "v2026.12.7.16.54: Added Power quick tile (Power Off / Reboot / Sleep) and hold-OK D-pad 2x4 tile reordering inside Control Center",
+            "v2026.12.7.16.54: Fixed AdGuard / Private DNS Off reset + live status line + TV ADB unlock guide"
+          ]
+        },
         {
           "version": "2026.12.7.10.35",
           "versionCode": 612071035,
