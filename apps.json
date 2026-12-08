@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-08T10:16:00+05:30",
+  "generatedAt": "2026-12-09T00:55:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -320,13 +320,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "2026.12.7.21.46",
-        "versionCode": 612072146,
+        "version": "2026.12.9.00.47",
+        "versionCode": 612090047,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.10 MB",
-        "apkSha256": "4D6EBA3327A9020B5B7D48600F685B04DCC30B4B8A021A0D9AED593EFAF01E4F",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvLauncher-2026.12.7.21.46.apk",
+        "apkSha256": "47B4E75ED2D7F130FE2EE76282E56B7E26C493380C6EA12713DA7A60AD35EF93",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.9/HelloTvLauncher-2026.12.9.00.47.apk",
         "shortDesc": "Unified lightweight (~1.1 MB) ad-free Android TV home launcher with floating Dock update/updated banners, Control Center live Wi-Fi & Remote status, 7-zone Screensaver + Weather/AQI, and on-demand Face AI.",
         "about": "Hello TV Launcher replaces cluttered Android TV stock home screens with a fast ~1.10 MB wallpaper-and-dock experience built for 1 GB-4 GB TVs. Syncs with Hello App Store every 30 minutes: floats an Update Available pill above the App Dock (and inside Control Center) when manual install confirmation is needed, auto-clears once updated, and displays a one-time 'is updated' notice after silent/completed installs.",
         "summaryBullets": [
@@ -337,6 +337,7 @@
           "Clear Android TV Private DNS (Off / AdGuard / 1.1.1.1 / Google) live status, clean specifier reset on Off, and exact 1-time ADB unlock guide"
         ],
         "changelog": [
+          "v2026.12.9.00.47: Optimized for 1 GB Android TVs (~28.7 MB RAM idle) — minute-aligned clock wakeups, WallpaperPlayer low-memory trim, Control Center 1-tap Boost RAM pill + AdGuard DoT latency warning, and low-RAM background trim before app launches",
           "v2026.12.7.21.46: Fixed Hello Studio Back stack & focus restoration, added green dot on Remote & live SSID + green icon on Wi-Fi, fixed real Wi-Fi QR + inline editor, removed Web Hub & Phone QR, renamed Saver/XL/APP BAR/Photo Sync Now, set 2-min idle screensaver guarded against active video playback, and made Screensaver Preview Back return directly to Screensaver settings",
           "v2026.12.7.18.58: Refreshed Jade Teal full-bleed home icon with Hello H peeking cheerfully from behind left roof eave, tight margins matching Gamebox & updated Store artwork",
           "v2026.12.7.17.58: Added floating Update Available / 'is updated' notification pill above the App Dock + Control Center update card with 30-minute Store sync and auto-clear after install"
@@ -357,6 +358,18 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.9.00.47",
+          "versionCode": 612090047,
+          "releaseDate": "2026-12-09 00:55 IST",
+          "apkFileName": "HelloTvLauncher-2026.12.9.00.47.apk",
+          "apkSize": "1.10 MB",
+          "apkSha256": "47B4E75ED2D7F130FE2EE76282E56B7E26C493380C6EA12713DA7A60AD35EF93",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.9/HelloTvLauncher-2026.12.9.00.47.apk",
+          "changes": [
+            "v2026.12.9.00.47: Optimized for 1 GB Android TVs (~28.7 MB RAM idle) — minute-aligned clock wakeups, WallpaperPlayer low-memory trim, Control Center 1-tap Boost RAM pill + AdGuard DoT latency warning, and low-RAM background trim before app launches"
+          ]
+        },
         {
           "version": "2026.12.7.21.46",
           "versionCode": 612072146,
@@ -651,13 +664,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvbrowser",
-        "version": "2026.12.7.19.52",
-        "versionCode": 612071952,
+        "version": "2026.12.9.00.46",
+        "versionCode": 612090046,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.29 MB",
-        "apkSha256": "67E7727E99A50186DB952C89C9601185C1C87715919FC0F402BFD6929CE4F982",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvBrowser-2026.12.7.19.52.apk",
+        "apkSha256": "EF0EB75B0A2A8B2283786612BA6DC712D14CE869067A03F8979231E84F1B857F",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.9/HelloTvBrowser-2026.12.9.00.46.apk",
         "shortDesc": "100% fullscreen TV & Phone browser with 4-tier Brave-grade AdBlock (OFF/LOW/MED/HIGH), synced Normal & Private Shield, Red Incognito Home & Hold-OK Quick Actions.",
         "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on Android Phones and TVs in under 600 KB. Features Hello App Store pinned right on the Home Speed Dial, a complete built-in Downloads manager (APKs, images, media) with crisp button contrast & inline Image Viewer, and column-aligned D-Pad web navigation.",
         "summaryBullets": [
@@ -667,6 +680,7 @@
           "100% fullscreen browsing, Red-bordered Incognito Private Home (5 pins & 4 tabs), 8 Home slots & Hold-OK Quick Actions"
         ],
         "changelog": [
+          "v2026.12.9.00.46: Smooth Choreographer D-pad pointer (~3-4px micro-step on tap + 165ms hold acceleration), 350ms debounced AdBlock MutationObserver & coalesced playback state for lag-free video, 4-strip edge-only Red Incognito border, hardened inner-scroll & popup/redirect blocking in Private Vault, and full WebView timer/memory release when leaving Browser",
           "v2026.12.7.19.52: Fixed Incognito / Private Mode scroll-to-top bug when clicking links or playing videos (CleanTvWebView focus/scroll lock + guarded hidden PrivateTopBar relayouts + #<top> / focus() trap prevention)",
           "v2026.12.7.19.52: Upgraded AdBlocker into Brave-Grade 4-Mode Shield (OFF / LOW / MEDIUM / HIGH) synced identically across Normal Mode and Private/Incognito Mode",
           "v2026.12.7.19.52: HIGH mode strips YouTube adPlacements/playerAds/adSlots, handles VAST/VMAP/IMA SDK skipping with audio-mute recovery, blocks 150+ popunder/banner/tracker/video-ad domains & third-party ad heuristics",
@@ -683,6 +697,18 @@
         "com.clean.browser"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.9.00.46",
+          "versionCode": 612090046,
+          "releaseDate": "2026-12-09 00:55 IST",
+          "apkFileName": "HelloTvBrowser-2026.12.9.00.46.apk",
+          "apkSize": "1.29 MB",
+          "apkSha256": "EF0EB75B0A2A8B2283786612BA6DC712D14CE869067A03F8979231E84F1B857F",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.9/HelloTvBrowser-2026.12.9.00.46.apk",
+          "changes": [
+            "v2026.12.9.00.46: Smooth Choreographer D-pad pointer (~3-4px micro-step on tap + 165ms hold acceleration), 350ms debounced AdBlock MutationObserver & coalesced playback state for lag-free video, 4-strip edge-only Red Incognito border, hardened inner-scroll & popup/redirect blocking in Private Vault, and full WebView timer/memory release when leaving Browser"
+          ]
+        },
         {
           "version": "2026.12.7.19.52",
           "versionCode": 612071952,
