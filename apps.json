@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-07T22:06:00+05:30",
+  "generatedAt": "2026-12-08T10:16:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -346,11 +346,11 @@
       "playstore": null,
       "githubRepo": "https://github.com/lakhbeershah/hello-tv-launcher",
       "promoVideo": {
-        "mp4Url": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-5.12.21/Promo-Video.mp4",
-        "posterUrl": "https://lakhbeershah.github.io/hello-app-store/screenshots/launcher-home.png",
-        "durationSec": 25.0,
+        "mp4Url": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/Promo-Video.mp4",
+        "posterUrl": "https://lakhbeershah.github.io/hello-app-store/assets/launcher-reel-poster.jpg?v=20261208",
+        "durationSec": 37.0,
         "aspect": "9:16",
-        "title": "Hello TV Launcher v5.12.21 — Official Launch Reel"
+        "title": "Hello TV Launcher — Official Launch Reel"
       },
       "legacyPackageIds": [
         "com.om.tvlauncher",
