@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-10T15:35:00+05:30",
+  "generatedAt": "2026-12-10T15:48:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -683,7 +683,7 @@
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.29 MB",
-        "apkSha256": "1F4ADE1C08B8B2283786612BA6DC712D14CE869067A03F8979231E84F1B857F",
+        "apkSha256": "1F4ADE1C08B8B25B9C8DB15E8B369B2CCFCB7E7B50C33727B55FAB995751D013",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.9/HelloTvBrowser-2026.12.9.01.06.apk",
         "shortDesc": "100% fullscreen TV & Phone browser with 4-tier Brave-grade AdBlock (OFF/LOW/MED/HIGH), synced Normal & Private Shield, Red Incognito Home & Hold-OK Quick Actions.",
         "about": "Hello TV Browser (Open-Source Edition) delivers desktop-grade browsing on Android Phones and TVs in under 600 KB. Features Hello App Store pinned right on the Home Speed Dial, a complete built-in Downloads manager (APKs, images, media) with crisp button contrast & inline Image Viewer, and column-aligned D-Pad web navigation.",
@@ -718,7 +718,7 @@
           "releaseDate": "2026-12-09 01:08 IST",
           "apkFileName": "HelloTvBrowser-2026.12.9.01.06.apk",
           "apkSize": "1.29 MB",
-          "apkSha256": "1F4ADE1C08B8B2283786612BA6DC712D14CE869067A03F8979231E84F1B857F",
+          "apkSha256": "1F4ADE1C08B8B25B9C8DB15E8B369B2CCFCB7E7B50C33727B55FAB995751D013",
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.9/HelloTvBrowser-2026.12.9.01.06.apk",
           "changes": [
             "v2026.12.9.01.06: Tuned D-Pad pointer single-tap step to 16 px/tap at default Speed 4 (7-34 px across Levels 1-10) so nearby UI buttons take 2-3 taps instead of 10+, plus live px readout in Pointer Settings"
