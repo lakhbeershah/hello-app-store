@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-09T01:08:00+05:30",
+  "generatedAt": "2026-12-10T15:35:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -11,12 +11,13 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "2026.12.7.22.02",
-    "versionCode": 612072202,
+    "versionName": "2026.12.10.15.35",
+    "versionCode": 612101535,
     "apkSize": "3.45 MB",
-    "apkSha256": "6839B755BD73D2D350EEADAF11EDC0C5F3D87131352A1E4815FBA0943C5AC3E2",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.22.02.apk",
+    "apkSha256": "BF128E80A06E6F4BC1EB4B9684D9F006FA16A421B5509A64A687E71892460B5E",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloAppStore-2026.12.10.15.35.apk",
     "changelog": [
+      "v2026.12.10.15.35: Added Hello Duplicate File Remover (com.hello.duplicateremover) to Store package visibility <queries>, legacy scanner, update bridge names, and catalog",
       "v2026.12.7.22.02: Added two Google Play TV-inspired Store Layout Themes switchable in Settings — App Grid (3-col Icon + Name tiles with full Details & sticky bottom CTA) and Icon Dock (Spotlight Hero + compact horizontal icon strip with Slide-up Detail sheet)",
       "v2026.12.7.21.47: Fixed Settings focus highlight zoom cutting off left/right toggle labels (Compact UI, Auto-update apps), renamed frequency label to Auto-Update Frequency Check, and removed Wi-Fi Only check gating",
       "v2026.12.7.18.58: Refreshed Emerald Green full-bleed shopping bag + front waving Hello H icon, tight Gamebox-matched margins & crisp 16:9 Android TV banner"
@@ -70,28 +71,41 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "2026.12.7.22.02",
-        "versionCode": 612072202,
+        "version": "2026.12.10.15.35",
+        "versionCode": 612101535,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
         "apkSize": "3.45 MB",
-        "apkSha256": "6839B755BD73D2D350EEADAF11EDC0C5F3D87131352A1E4815FBA0943C5AC3E2",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloAppStore-2026.12.7.22.02.apk",
+        "apkSha256": "BF128E80A06E6F4BC1EB4B9684D9F006FA16A421B5509A64A687E71892460B5E",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloAppStore-2026.12.10.15.35.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Official native Android & Android TV client featuring switchable App Grid & Icon Dock layouts, silent background updates, and SHA-256 verification.",
-        "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, silently update (Android 12+ when permitted) or pre-cache 1-tap updates, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, and Hello Gamebox with switchable App Grid & Icon Dock views, sticky bottom Install/Update action bars, and SHA-256 integrity verification.",
+        "about": "Hello App Store connects directly to lakhbeershah.github.io/hello-app-store to install, silently update (Android 12+ when permitted) or pre-cache 1-tap updates, open, or uninstall Hello TV Launcher, Hello TV Browser, Hello TV File Manager, Hello TV, Hello Gamebox, and Hello Duplicate File Remover with switchable App Grid & Icon Dock views, sticky bottom Install/Update action bars, and SHA-256 integrity verification.",
         "summaryBullets": [
           "Switch between App Grid (Icon + Name cards -> Full Detail page) and Icon Dock (Spotlight Hero + Icon Dock -> Slide-Up Detail sheet) in Settings",
           "Sticky bottom Install / Update / Open action dock inside both Detail views for instant 2-click TV updates",
           "Silent updates on Android 12+ TVs with 30-min checks, Ethernet + Wi-Fi auto-update support & live Launcher sync"
         ],
         "changelog": [
+          "v2026.12.10.15.35: Added Hello Duplicate File Remover (com.hello.duplicateremover) to Store package visibility <queries>, legacy scanner, update bridge names, and catalog",
           "v2026.12.7.22.02: Added two Google Play TV-inspired Store Layout Themes in Settings (App Grid & Icon Dock) + sticky bottom Install/Update CTA bar in App Details",
           "v2026.12.7.21.47: Fixed Settings focus highlight zoom cutting off left/right toggle labels, renamed frequency header to Auto-Update Frequency Check, and removed Wi-Fi Only check gating",
           "v2026.12.7.18.58: Refreshed Emerald Green full-bleed shopping bag + front waving Hello H icon, tight Gamebox-matched margins & crisp 16:9 Android TV banner"
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.10.15.35",
+          "versionCode": 612101535,
+          "releaseDate": "2026-12-10 15:35 IST",
+          "apkFileName": "HelloAppStore-2026.12.10.15.35.apk",
+          "apkSize": "3.45 MB",
+          "apkSha256": "BF128E80A06E6F4BC1EB4B9684D9F006FA16A421B5509A64A687E71892460B5E",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloAppStore-2026.12.10.15.35.apk",
+          "changes": [
+            "v2026.12.10.15.35: Added Hello Duplicate File Remover (com.hello.duplicateremover & legacy com.cleaner.duplicateremover) detection, update bridge display name, and web catalog support"
+          ]
+        },
         {
           "version": "2026.12.7.22.02",
           "versionCode": 612072202,
@@ -1271,6 +1285,122 @@
         "com.OmGamebox.remoteplay"
       ],
       "iconUrl": "assets/icons/hello-gamebox.png?v=61220"
+    },
+    {
+      "id": "hello-duplicate-remover",
+      "name": "Hello Duplicate File Remover",
+      "category": "Storage Cleaner · Android",
+      "rating": "5.0",
+      "gradStart": "#14CF99",
+      "gradEnd": "#047857",
+      "iconType": "files",
+      "iconUrl": "assets/icons/hello-duplicate-remover.png?v=612101535",
+      "githubRepo": "https://github.com/lakhbeershah/hello-duplicate-remover",
+      "promoVideo": null,
+      "screenshots": [
+        {
+          "src": "screenshots/dup-saver.png",
+          "caption": "1-Tap Space Saver with Safe Opt-In Buckets & Update Card"
+        },
+        {
+          "src": "screenshots/dup-studio.png",
+          "caption": "One-Handed Bottom Thumb Dock for Exact & Similar Duplicates"
+        },
+        {
+          "src": "screenshots/dup-whatsapp.png",
+          "caption": "WhatsApp Sweeper with Coil Video Keyframes & In-App Viewer"
+        },
+        {
+          "src": "screenshots/dup-tools.png",
+          "caption": "Hardware HEVC Video Shrinker, Cache Radar & Burst Finder"
+        }
+      ],
+      "permissions": [
+        "READ_MEDIA_IMAGES / READ_MEDIA_VIDEO / READ_MEDIA_AUDIO (Local duplicate scanning)",
+        "MANAGE_EXTERNAL_STORAGE (Optional Deep Scan for WhatsApp .Statuses, Sent & residual APKs)",
+        "PACKAGE_USAGE_STATS (Optional Cache Radar per-app cache size inspection)",
+        "INTERNET (Read-only update check against Hello App Store apps.json)"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "Exact SHA-256 & Perceptual dHash Duplicate Engine",
+          "desc": "Detects byte-identical files across photos, videos, audio, and documents alongside visually similar burst shots, keeping originals in curated trip/album folders over Camera/DCIM copies."
+        },
+        {
+          "title": "One-Handed Bottom Thumb Dock & In-App Viewer",
+          "desc": "Places filter chips, search, select-all, and primary delete/clean actions near the bottom edge with full-screen zoomable Photo, ExoPlayer Video, and Audio playback before deleting."
+        },
+        {
+          "title": "Hardware Media3 HEVC Video Shrinker",
+          "desc": "Compresses oversized 4K/1080p MP4/MOV clips using device MediaCodec HEVC encoders with calibrated bitrate targets and transparent pre-compression savings estimates."
+        },
+        {
+          "title": "WhatsApp Sweeper & Safe Bucket Inspector",
+          "desc": "Reviews WhatsApp Sent copies, Voice Notes, and residual APK/log buckets with opt-in checkboxes, protected-folder exclusions, and an itemized pre-clean confirmation sheet."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "Vikram Nair",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "One-handed bottom tabs make sorting WhatsApp dumps and 4K duplicates effortless on a large phone screen."
+        },
+        {
+          "author": "Neha Kapoor",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "Cleared 8 GB in seconds with the pre-clean confirmation sheet and HEVC video shrinker."
+        }
+      ],
+      "opensource": {
+        "packageId": "com.hello.duplicateremover",
+        "version": "2026.12.10.14.00",
+        "versionCode": 612101400,
+        "minSdk": "Android 8.0+",
+        "targetSdk": "Android 17 (API 37)",
+        "apkSize": "7.35 MB",
+        "apkSha256": "B7D422A2ED37468A7F29B58456A084BEFDC1FE98E1F39C899BB2CFEB261DF409",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloDuplicateRemover-2026.12.10.14.00.apk",
+        "aabSize": "11.68 MB",
+        "aabSha256": "124EDE34D2AA64DE3294A531DD1DA21D6554F6ABA4476FBC07126219874CAAD5",
+        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloDuplicateRemover-2026.12.10.14.00.aab",
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
+        "shortDesc": "One-handed offline Duplicate Photo, Video & WhatsApp Cleaner with hardware HEVC shrinker and in-app media viewer.",
+        "about": "Hello Duplicate File Remover scans your Android device completely offline to clean exact and visually similar duplicate photos, videos, audio, and WhatsApp clutter with one-handed thumb controls, Coil video keyframe previews, an in-app media viewer, hardware Media3 HEVC video shrinking, and a built-in Hello App Store update checker.",
+        "summaryBullets": [
+          "1-Tap Space Saver with opt-in safety defaults, Bucket Inspector sheet, and itemized Pre-Clean confirmation",
+          "One-handed bottom thumb-dock controls + zoomable Photo, ExoPlayer Video & Audio viewer",
+          "Fixed Media3 HEVC Video Shrinker accurately targets high-bitrate 4K & 1080p videos",
+          "100% offline processing with read-only Hello App Store update banner & zero trackers"
+        ],
+        "changelog": [
+          "v2026.12.10.14.00: Rebranded to Hello Duplicate File Remover with official Hello waving H mascot adaptive icon & Hello App Store update checker",
+          "Fixed Media3 HEVC Shrinker bitrate & scale planner so 4K/1080p high-bitrate videos compress reliably",
+          "One-handed bottom thumb-dock controls across Saver, Duplicates, WhatsApp Sweeper, and Space Lab",
+          "Added Coil video keyframe thumbnails and full-screen in-app Viewer (Zoomable Photo + ExoPlayer Video + Audio)",
+          "Hardened DeepStorageScanner exclusions, opt-in bucket defaults, Bucket Inspector bottom sheet, and Pre-Clean confirmation"
+        ]
+      },
+      "playstore": null,
+      "legacyPackageIds": [
+        "com.cleaner.duplicateremover"
+      ],
+      "dualEditionButtons": false,
+      "versionHistory": [
+        {
+          "version": "2026.12.10.14.00",
+          "versionCode": 612101400,
+          "releaseDate": "2026-12-10 14:00 IST",
+          "apkFileName": "HelloDuplicateRemover-2026.12.10.14.00.apk",
+          "apkSize": "7.35 MB",
+          "apkSha256": "B7D422A2ED37468A7F29B58456A084BEFDC1FE98E1F39C899BB2CFEB261DF409",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloDuplicateRemover-2026.12.10.14.00.apk",
+          "changes": [
+            "v2026.12.10.14.00: Initial Hello Suite release — one-handed duplicate & WhatsApp cleaner, hardware HEVC shrinker, in-app media viewer, and Hello App Store update checker"
+          ]
+        }
+      ]
     }
   ]
 }
