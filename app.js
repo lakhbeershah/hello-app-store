@@ -587,6 +587,141 @@
     if (shaBtn) return copyText(shaBtn.dataset.sha, 'APK SHA-256');
   });
 
+  // Unified Long-Press (Phone/Touch) + Hold-OK (TV Enter) + Right-Click Quick Menu on App Tiles
+  let quickMenuModalEl = null;
+  let longPressTileTimer = null;
+  let okHoldTimer = null;
+  let okHoldHandled = false;
+  let suppressNextTileClick = false;
+
+  function ensureQuickMenuModal() {
+    if (quickMenuModalEl) return quickMenuModalEl;
+    const backdrop = document.createElement('div');
+    backdrop.id = 'quickTileMenuModal';
+    backdrop.className = 'modal-backdrop';
+    backdrop.hidden = true;
+    backdrop.setAttribute('role', 'dialog');
+    backdrop.setAttribute('aria-modal', 'true');
+    backdrop.innerHTML = `
+      <div class="modal-card quick-menu-card">
+        <div class="quick-menu-head">
+          <div>
+            <div style="font-size:0.72rem;color:var(--emerald);font-weight:800;letter-spacing:0.06em" id="qmSub">QUICK ACTIONS</div>
+            <div style="font-size:1.05rem;font-weight:800;color:var(--text)" id="qmTitle">App Options</div>
+          </div>
+          <button type="button" class="icon-btn" id="qmCloseBtn" aria-label="Close">✕</button>
+        </div>
+        <button type="button" class="quick-menu-opt primary" id="qmOptDetail">📱 Open Details &amp; Screenshots</button>
+        <a class="quick-menu-opt" id="qmOptApk" href="#" download style="display:flex;align-items:center;text-decoration:none">⬇ Download APK</a>
+        <button type="button" class="quick-menu-opt" id="qmOptReel">▶ Watch Launch Video</button>
+        <button type="button" class="quick-menu-opt" id="qmOptSha">📋 Copy SHA-256 Checksum</button>
+        <button type="button" class="quick-menu-opt" id="qmOptCancel" style="color:var(--text-muted)">Cancel</button>
+      </div>
+    `;
+    document.body.appendChild(backdrop);
+    backdrop.addEventListener('click', (e) => { if (e.target === backdrop) closeQuickMenu(); });
+    backdrop.querySelector('#qmCloseBtn').addEventListener('click', closeQuickMenu);
+    backdrop.querySelector('#qmOptCancel').addEventListener('click', closeQuickMenu);
+    quickMenuModalEl = backdrop;
+    return backdrop;
+  }
+
+  function closeQuickMenu() {
+    if (quickMenuModalEl) quickMenuModalEl.hidden = true;
+    if (lastFocusBeforeModal && document.contains(lastFocusBeforeModal)) {
+      const target = lastFocusBeforeModal;
+      lastFocusBeforeModal = null;
+      setTimeout(() => setTvFocus(target), 25);
+    }
+  }
+
+  function openQuickTileMenu(appId, triggerEl) {
+    const app = (state.catalog?.apps || []).find((x) => x.id === appId);
+    if (!app) return;
+    if (triggerEl) lastFocusBeforeModal = triggerEl;
+    const modal = ensureQuickMenuModal();
+    const ed = primaryEdition(app);
+    modal.querySelector('#qmSub').textContent = `${app.category || 'APP'} · v${ed?.version || '1.0'}`;
+    modal.querySelector('#qmTitle').textContent = app.name;
+    const detailBtn = modal.querySelector('#qmOptDetail');
+    const apkLink = modal.querySelector('#qmOptApk');
+    const reelBtn = modal.querySelector('#qmOptReel');
+    const shaBtn = modal.querySelector('#qmOptSha');
+    detailBtn.onclick = () => {
+      closeQuickMenu();
+      openDetail(app.id);
+    };
+    if (ed?.apkUrl) {
+      apkLink.style.display = 'flex';
+      apkLink.href = ed.apkUrl;
+      apkLink.textContent = `⬇ Download APK (${ed.apkSize || ''})`;
+    } else {
+      apkLink.style.display = 'none';
+    }
+    const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
+    reelBtn.style.display = hasReel ? 'block' : 'none';
+    reelBtn.onclick = () => {
+      closeQuickMenu();
+      openReel(app.id);
+    };
+    shaBtn.style.display = ed?.apkSha256 ? 'block' : 'none';
+    shaBtn.onclick = () => {
+      copyText(ed.apkSha256, 'APK SHA-256');
+      closeQuickMenu();
+    };
+    modal.hidden = false;
+    setTimeout(() => setTvFocus(detailBtn), 25);
+  }
+
+  els.grid.addEventListener('pointerdown', (e) => {
+    const tile = e.target.closest('.play-tile[data-id]');
+    if (!tile) return;
+    clearTimeout(longPressTileTimer);
+    suppressNextTileClick = false;
+    longPressTileTimer = setTimeout(() => {
+      suppressNextTileClick = true;
+      openQuickTileMenu(tile.dataset.id, tile);
+    }, 500);
+  });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach((evName) => {
+    els.grid.addEventListener(evName, () => clearTimeout(longPressTileTimer));
+  });
+  els.grid.addEventListener('click', (e) => {
+    if (suppressNextTileClick) {
+      suppressNextTileClick = false;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }
+  }, true);
+  els.grid.addEventListener('contextmenu', (e) => {
+    const tile = e.target.closest('.play-tile[data-id]');
+    if (!tile) return;
+    e.preventDefault();
+    openQuickTileMenu(tile.dataset.id, tile);
+  });
+  els.grid.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter') return;
+    const tile = e.target.closest('.play-tile[data-id]');
+    if (!tile) return;
+    if (!e.repeat) {
+      okHoldHandled = false;
+      clearTimeout(okHoldTimer);
+      okHoldTimer = setTimeout(() => {
+        okHoldHandled = true;
+        openQuickTileMenu(tile.dataset.id, tile);
+      }, 460);
+    }
+  });
+  els.grid.addEventListener('keyup', (e) => {
+    if (e.key !== 'Enter') return;
+    clearTimeout(okHoldTimer);
+    if (okHoldHandled) {
+      okHoldHandled = false;
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  });
+
   if (els.detailFooter) {
     els.detailFooter.addEventListener('click', (e) => {
       const reelBtn = e.target.closest('[data-action="reel"]');
@@ -619,6 +754,7 @@
   }
 
   function closeOpenModals(fromPopState = false) {
+    if (quickMenuModalEl) quickMenuModalEl.hidden = true;
     els.detailModal.hidden = true;
     closeVideoModal();
     els.lightboxModal.hidden = true;
@@ -651,6 +787,7 @@
   };
 
   function activeModalRoot() {
+    if (quickMenuModalEl && !quickMenuModalEl.hidden) return quickMenuModalEl;
     const modals = [els.lightboxModal, els.videoModal, els.detailModal, els.legalModal];
     return modals.find((m) => m && !m.hidden) || null;
   }
@@ -748,6 +885,23 @@
       if (activeModalRoot()) {
         e.preventDefault();
         closeOpenModals(false);
+        return;
+      }
+      if (els.sortMenu && !els.sortMenu.hidden) {
+        e.preventDefault();
+        els.sortMenu.hidden = true;
+        return;
+      }
+      if (els.searchDrawer && !els.searchDrawer.hidden) {
+        e.preventDefault();
+        if (els.searchInput && els.searchInput.value) {
+          els.searchInput.value = '';
+          state.query = '';
+          render();
+        } else {
+          els.searchDrawer.hidden = true;
+        }
+        return;
       }
       return;
     }

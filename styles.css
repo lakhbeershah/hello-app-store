@@ -1576,3 +1576,136 @@ html[data-theme="light"] .layout-opt.active {
   align-items: center;
   gap: 10px;
 }
+
+/* Multi-Device Responsive Refinements (Phone Portrait, Phone Landscape, Tablet, Desktop, TV) */
+@media (max-width: 580px) {
+  .topbar-actions {
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 100%;
+    gap: 5px;
+  }
+  .dock-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .dock-spotlight {
+    padding: 14px;
+    gap: 12px;
+  }
+  .dock-spotlight-left {
+    flex: 1 1 100%;
+    gap: 12px;
+  }
+  .dock-spotlight-art {
+    width: 88px;
+  }
+  .icon-btn {
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .filter-pill,
+  .btn-download,
+  .btn-act-secondary,
+  .btn-amber-ghost {
+    min-height: 40px;
+  }
+  .modal-detail-footer {
+    padding: 10px 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .wrap {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .topbar-actions {
+    gap: 4px;
+  }
+  .layout-opt {
+    padding: 5px 7px;
+    font-size: 0.7rem;
+  }
+  .icon-btn {
+    min-width: 36px;
+    min-height: 36px;
+    padding: 0 8px;
+  }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .spotlight-banner {
+    padding: 14px 16px;
+  }
+  .dock-spotlight {
+    padding: 12px 14px;
+  }
+  .dock-spotlight-art {
+    width: 86px;
+  }
+  .modal-backdrop {
+    padding: 8px;
+  }
+  .modal-card {
+    max-height: 94dvh;
+    border-radius: 16px;
+  }
+  .modal-header {
+    padding: 10px 16px;
+  }
+  .modal-body {
+    padding: 12px 16px;
+    gap: 12px;
+  }
+  .play-tile {
+    padding: 10px;
+    gap: 6px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .wrap {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+}
+
+/* Quick Context Menu (Long-Press / Hold-OK on Tiles) */
+.quick-menu-card {
+  max-width: 390px;
+  padding: 16px;
+  gap: 8px;
+}
+.quick-menu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.quick-menu-opt {
+  width: 100%;
+  min-height: 44px;
+  text-align: left;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.quick-menu-opt:hover,
+.quick-menu-opt.tv-focused {
+  background: var(--card-hover);
+  border-color: #00E5FF;
+}
+.quick-menu-opt.primary {
+  background: linear-gradient(135deg, var(--emerald), var(--emerald-dark));
+  color: #031B12;
+  border-color: transparent;
+}
