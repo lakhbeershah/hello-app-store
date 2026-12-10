@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-10T15:48:00+05:30",
+  "generatedAt": "2026-12-10T16:41:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -834,9 +834,9 @@
     },
     {
       "id": "hello-tv-file-manager",
-      "name": "Hello TV File Manager",
-      "category": "Utilities · TV & Phone",
-      "rating": "4.8",
+      "name": "HelloTvFileManager",
+      "category": "Utilities · Phone & TV",
+      "rating": "4.9",
       "gradStart": "#F59E0B",
       "gradEnd": "#D97706",
       "iconType": "files",
@@ -857,20 +857,20 @@
       ],
       "detailedFunctions": [
         {
-          "title": "Ultra-Compact 99 KB Native Binary",
-          "desc": "Engineered without bloated cross-platform frameworks — installs instantaneously even on storage-starved 8 GB eMMC smart TVs."
+          "title": "All-Format Built-in Viewer & Editor",
+          "desc": "Opens PDF (including password-protected), DOCX, XLSX (multi-sheet), PPTX slides, CSV tables, TXT/MD/JSON/Code, Images/HEIC, Video/Audio, and ZIP archives right inside the app with edit, Save, Save Copy, and PDF export."
         },
         {
-          "title": "Wi-Fi Phone-to-TV QR Upload Server",
-          "desc": "Spins up an instant LAN web dropzone with a scannable QR code so you can send APKs, videos, and photos straight from a phone browser."
+          "title": "One-Hand Phone UI & 1-Tap Fullscreen Reading Mode",
+          "desc": "Designed with Search, Read, Edit, Share, and More anchored in bottom thumb reach, auto-hiding toolbars for full-screen focus, Light/Sepia/Dark themes, and zero-clipping Portrait, Landscape & Android TV layouts."
         },
         {
-          "title": "Dual-Pane Directory Explorer",
-          "desc": "Navigate side-by-side folders using only TV remote D-pad arrows with full multi-select copy, move, rename, and batch delete."
+          "title": "In-Page Search & On-Device OCR Text Extraction",
+          "desc": "Live search with next/previous jump and highlights across documents, spreadsheets & PDFs, plus offline ML Kit OCR to extract, copy, save .txt, or share text from any photo or scanned PDF page."
         },
         {
-          "title": "Storage Breakdown & APK Manager",
-          "desc": "Pinpoints large cache folders, duplicate files, and locally cached installers with one-click cleanup and APK installation."
+          "title": "Wi-Fi QR Transfer, Storage Analysis & APK Installer",
+          "desc": "Browser-based LAN QR upload server, duplicate/large-folder cleaner, direct APK installer, and D-Pad dual-pane explorer for Android TV."
         }
       ],
       "reviews": [
@@ -889,25 +889,26 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvfilebox",
-        "version": "2026.12.7.18.58",
-        "versionCode": 612071858,
+        "version": "2026.12.10.16.40",
+        "versionCode": 612101640,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "578 KB",
-        "apkSha256": "8CAF7CB1808EFB2053DE585BC461067D4AD6A4DD5204E7CD3D66536A56053152",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.7/HelloTvFileManager-2026.12.7.18.58.apk",
-        "shortDesc": "99 KB adaptive phone & TV dual-pane file explorer, storage analyzer, APK installer & Wi-Fi QR transfer tool.",
-        "about": "Built to occupy under 100 KB on low-storage Android TVs and phones, Hello TV File Manager delivers adaptive Phone portrait / TV landscape layouts, dual-pane browsing, multi-select batch file operations, duplicate & storage cleanup diagnostics, and an instant Wi-Fi QR upload server — 100% ad-free.",
+        "apkSize": "3.59 MB",
+        "apkSha256": "084B85643796C1E49DD7C2044B55A5EE901C37519174FE09DD586052C8B682A9",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloTvFileManager-2026.12.10.16.40.apk",
+        "shortDesc": "3.59 MB all-format Phone & Android TV file manager, PDF/DOCX/XLSX/PPTX/CSV/ZIP viewer & editor, on-device OCR, 1-tap Reading Mode, and Wi-Fi QR transfer.",
+        "about": "HelloTvFileManager brings desktop-grade document opening, editing, OCR, and file management into a fast 3.59 MB app tailored for Phone One-Hand Portrait, Phone Landscape, and Android TV D-Pad dual-pane screens. Open & edit PDF, DOCX, XLSX, PPTX, CSV, Markdown/Code, HEIC/Images, Video/Audio, and ZIP archives with in-page search, offline OCR text extraction, auto-hiding bars, 1-tap fullscreen Reading Mode (Light/Sepia/Dark), interactive pinch/2D scroll/rotate/annotate, and Wi-Fi QR transfer — 100% offline-first & ad-free.",
         "summaryBullets": [
-          "Adaptive Phone portrait + scrollable action bar alongside TV landscape dual-pane view",
-          "Tiny 99 KB signed APK with zero background daemons or telemetry",
-          "Built-in Wi-Fi Phone QR Transfer server for APKs & media",
-          "Storage analyzer, USB drive browser & direct APK installer"
+          "Opens & edits PDF, DOCX, XLSX, PPTX, CSV, TXT/Code, Images/HEIC, Video/Audio & ZIP inside app (3.59 MB APK)",
+          "One-hand Phone bottom bar (Search, Read, Edit, Share, More) + 1-tap Fullscreen Reading Mode with Light/Sepia/Dark themes",
+          "Built-in in-page Search, offline ML Kit OCR text extraction, touch pinch zoom, 2D pan, rotate, crop & pen/highlight/redact",
+          "Adaptive Phone Portrait, Phone Landscape, Android TV Dual-Pane D-Pad explorer, Storage Cleaner & Wi-Fi QR Upload Server"
         ],
         "changelog": [
-          "v2026.12.7.18.58: New Tangerine Orange full-bleed Smart Folder icon with Hello H peeking up over the top pocket, tight margins & 16:9 TV banner",
-          "v6.12.0: Clean '[H Mascot] TV File Manager' top bar with larger 50dp waving H mascot",
-          "Full-height textless Android TV banner artwork and tight-cropped launcher icon"
+          "v2026.12.10.16.40: Renamed app display title to HelloTvFileManager for Phone & TV; added built-in multi-format Viewer & Editor (PDF incl. password-protected, DOCX, multi-sheet XLSX, PPTX slides, CSV, TXT/MD/JSON/Code, Images/HEIC, Video/Audio, ZIP preview/extract/create)",
+          "Added One-Hand bottom navigation bar + More Bottom Sheet, auto-hiding viewer toolbars, 1-tap Fullscreen Reading Mode (Light/Sepia/Dark, font +/-, wrap/2D scroll), live in-page Search, and on-device ML Kit OCR extraction",
+          "Added responsive Phone Portrait / Landscape rotation handling, Android 15 edge-to-edge system bar insets, full touch pinch-zoom/rotate/annotate gestures, and TV D-Pad dual-pane continuity in 3.59 MB",
+          "v2026.12.7.18.58: New Tangerine Orange full-bleed Smart Folder icon with Hello H peeking up over the top pocket, tight margins & 16:9 TV banner"
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -918,6 +919,20 @@
         "com.example.tvfilebox"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.10.16.40",
+          "versionCode": 612101640,
+          "releaseDate": "2026-12-10 16:40 IST",
+          "apkFileName": "HelloTvFileManager-2026.12.10.16.40.apk",
+          "apkSize": "3.59 MB",
+          "apkSha256": "084B85643796C1E49DD7C2044B55A5EE901C37519174FE09DD586052C8B682A9",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloTvFileManager-2026.12.10.16.40.apk",
+          "changes": [
+            "Renamed to HelloTvFileManager with Phone Portrait, Phone Landscape & Android TV responsive layouts + Android 15 system bar insets",
+            "Built-in multi-format Viewer & Editor (PDF, DOCX, XLSX, PPTX, CSV, TXT/Code, Images/HEIC, Video/Audio, ZIP) with edit, save & PDF export",
+            "One-Hand bottom bar, auto-hiding bars, 1-tap Fullscreen Reading Mode, in-page Search, on-device OCR & full touch gestures"
+          ]
+        },
         {
           "version": "2026.12.7.18.58",
           "versionCode": 612071858,
