@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-10T17:27:00+05:30",
+  "generatedAt": "2026-12-10T18:17:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -889,22 +889,23 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvfilebox",
-        "version": "2026.12.10.17.25",
-        "versionCode": 612101725,
+        "version": "2026.12.10.18.15",
+        "versionCode": 612101815,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.61 MB",
-        "apkSha256": "429BB1CF31AB68EE1CA926C3B27CB870F098402BE93BEC802FEC94A1A51EDC52",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloTvFileManager-2026.12.10.17.25.apk",
-        "shortDesc": "3.61 MB Phone & Android TV file manager with live PDF/Office/image/APK thumbnails, global search, categories, PIN-locked vault, and built-in document viewer & editor.",
-        "about": "HelloTvFileManager combines a fast Samsung My Files-inspired browser (Recent, Images, Videos, Audio, Documents, Downloads, Installation APKs, Favorites, PIN-Locked Folder, clickable breadcrumbs, global recursive search, folder item counts + sizes, live PDF/Doc/Media/APK thumbnails, and compact contextual action menus) with a full built-in document viewer/editor for PDF, DOCX, XLSX, PPTX, CSV, TXT/Code, Images/HEIC, Video/Audio, and ZIP — built cleanly for Phone Portrait, Landscape & Android TV.",
+        "apkSha256": "676FA4CFB34E32BEAB4A1E9326C0AB47277D1AB7EB332058B82AB7ACD41E4F70",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloTvFileManager-2026.12.10.18.15.apk",
+        "shortDesc": "3.61 MB Phone & Android TV file manager with live PDF/Office/image/APK thumbnails, silent word-highlighted PDF search, tv_screensaver_2 integration, PIN-locked vault, and built-in document viewer & editor.",
+        "about": "HelloTvFileManager combines a fast Samsung My Files-inspired browser (Recent, Images, Videos, Audio, Documents, Downloads, Installation APKs, Favorites, PIN-Locked Folder, tv_screensaver_2 shortcut, clickable breadcrumbs, global recursive search, folder item counts + sizes, live PDF/Doc/Media/APK thumbnails, and compact contextual action menus) with a full built-in document viewer/editor for PDF (with word-level yellow/orange match highlighters and silent Next/Prev navigation), DOCX, XLSX, PPTX, CSV, TXT/Code, Images/HEIC, Video/Audio, and ZIP — built cleanly for Phone Portrait, Landscape & Android TV.",
         "summaryBullets": [
-          "Top Global Search + Categories (Recent, Images, Videos, Audio, Documents, Downloads, Installation files/APKs, Cleaner) + Favorites & PIN-Locked Folder Vault",
+          "Top Global Search + Categories (Recent, Images, Videos, Audio, Documents, Downloads, Installation files/APKs, Cleaner) + Favorites, PIN Vault & tv_screensaver_2 shortcut",
+          "Word-level PDF Search Highlighter (active amber + yellow match boxes across pages) with zero Toast popup interruptions when stepping Next/Prev",
           "Live file row thumbnails (PDF Page 1, DOCX/XLSX/PPTX/CSV/TXT snippet cards, Photos, Video keyframes, APK icons) + folder date, item count & recursive size",
-          "Hold any folder or file for All/Count/Cancel header, Move/Copy/Share/Delete & compact More menu (Clipboard, Details, Rename, ZIP Compress, Favorites, Open with, Open in new window, Home shortcut, Locked Vault)",
           "Full built-in multi-format Viewer & Editor (PDF, DOCX, XLSX, PPTX, CSV, Images/HEIC, Media, ZIP) with Reading Mode, Search & On-Device OCR in 3.61 MB"
         ],
         "changelog": [
+          "v2026.12.10.18.15: Added position-aware yellow/orange PDF Search match highlighting directly on rendered pages (split cleanly per text line), removed all annoying Toast popups during PDF search and Next/Prev stepping, debounced typing with live cursor indicator (1/N • P.X), and tagged Home Screensaver card directly to tv_screensaver_2",
           "v2026.12.10.17.25: Added top Global Search bar, Home Categories (Recent, Images, Videos, Audio, Documents, Downloads, Installation files/APKs), Favorites, PIN-Protected Locked Folder Vault, clickable Explorer breadcrumbs, item count & compact inline Sort popup",
           "Added async live row thumbnails (Photos/HEIC, Videos, PDF Page 1 preview, DOCX/XLSX/PPTX/TXT/CSV snippet cards, APK app icons), removed 'FOLDER' word from folder rows and added live folder item count + recursive folder size",
           "Replaced full-screen selection sheets with compact left/anchor-aligned tight-padded popup boxes and added Hold-to-Select Header (All / count / Cancel) + Folder & File More actions (Copy to clipboard, Details, Rename, Compress, Favorites, Open with, Open in new window, Add to Home screen, Move to Locked Folder)",
@@ -919,6 +920,20 @@
         "com.example.tvfilebox"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.10.18.15",
+          "versionCode": 612101815,
+          "releaseDate": "2026-12-10 18:15 IST",
+          "apkFileName": "HelloTvFileManager-2026.12.10.18.15.apk",
+          "apkSize": "3.61 MB",
+          "apkSha256": "676FA4CFB34E32BEAB4A1E9326C0AB47277D1AB7EB332058B82AB7ACD41E4F70",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloTvFileManager-2026.12.10.18.15.apk",
+          "changes": [
+            "Added word/phrase-level PDF Search match highlighter boxes (amber active + yellow matches per line) on rendered PDF pages",
+            "Removed all Toast popup notifications when searching PDF text or stepping Next/Prev across matches",
+            "Tagged and linked Home Screensaver card directly to Hello TV Launcher's tv_screensaver_2 folder"
+          ]
+        },
         {
           "version": "2026.12.10.17.25",
           "versionCode": 612101725,
