@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-19T21:31:12+05:30",
+  "generatedAt": "2026-12-19T21:55:30+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -997,13 +997,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvfilebox",
-        "version": "2026.12.19.18.32",
-        "versionCode": 612191832,
+        "version": "2026.12.19.21.46",
+        "versionCode": 612192146,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.62 MB",
-        "apkSha256": "9A8A26053FC9D86F743CD59187A8FD661240AF1AC1F6C7F05B6281BF451685FA",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTvFileManager-2026.12.19.18.32.apk",
+        "apkSha256": "8F0C4546A0B71E44D34E64729B8A43FA980E51E2FA989FCF267316F8CFE4A273",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTvFileManager-2026.12.19.21.46.apk",
         "shortDesc": "3.61 MB Phone & Android TV file manager with live PDF/Office/image/APK thumbnails, silent word-highlighted PDF search, tv_screensaver_2 integration, PIN-locked vault, and built-in document viewer & editor.",
         "about": "HelloTvFileManager combines a fast Samsung My Files-inspired browser (Recent, Images, Videos, Audio, Documents, Downloads, Installation APKs, Favorites, PIN-Locked Folder, tv_screensaver_2 shortcut, clickable breadcrumbs, global recursive search, folder item counts + sizes, live PDF/Doc/Media/APK thumbnails, and compact contextual action menus) with a full built-in document viewer/editor for PDF (with word-level yellow/orange match highlighters and silent Next/Prev navigation), DOCX, XLSX, PPTX, CSV, TXT/Code, Images/HEIC, Video/Audio, and ZIP — built cleanly for Phone Portrait, Landscape & Android TV.",
         "summaryBullets": [
@@ -1013,6 +1013,7 @@
           "Full built-in multi-format Viewer & Editor (PDF, DOCX, XLSX, PPTX, CSV, Images/HEIC, Media, ZIP) with Reading Mode, Search & On-Device OCR in 3.61 MB"
         ],
         "changelog": [
+          "v2026.12.19.21.46: Persistent disk report cache for instant app startup without redundant rescans, parallel duplicate MD5/signature hashing, full category & breakdown eviction + OS MediaStore cleanup after deletes to eliminate 0 KB ghost APKs.",
           "v2026.12.19.18.32: Multi-sheet XLSX & multi-slide PPTX atomic save, streaming SAX sharedStrings reader, EXIF preservation on image edits, PDF search cancellation + rotation-aware annotations, Vault lock + PIN cooldown, constant-time HTTP share auth, and FileProvider path hardening.",
           "v2026.12.10.18.15: Added position-aware yellow/orange PDF Search match highlighting directly on rendered pages (split cleanly per text line), removed all annoying Toast popups during PDF search and Next/Prev stepping, debounced typing with live cursor indicator (1/N • P.X), and tagged Home Screensaver card directly to tv_screensaver_2",
           "v2026.12.10.17.25: Added top Global Search bar, Home Categories (Recent, Images, Videos, Audio, Documents, Downloads, Installation files/APKs), Favorites, PIN-Protected Locked Folder Vault, clickable Explorer breadcrumbs, item count & compact inline Sort popup",
@@ -1028,6 +1029,18 @@
         "com.example.tvfilebox"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.19.21.46",
+          "versionCode": 612192146,
+          "releaseDate": "2026-12-19 21:55 IST",
+          "apkFileName": "HelloTvFileManager-2026.12.19.21.46.apk",
+          "apkSize": "3.62 MB",
+          "apkSha256": "8F0C4546A0B71E44D34E64729B8A43FA980E51E2FA989FCF267316F8CFE4A273",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTvFileManager-2026.12.19.21.46.apk",
+          "changes": [
+            "v2026.12.19.21.46: Persistent disk report cache for instant launch without redundant rescans, parallel duplicate hashing, and complete category/MediaStore purge on delete to eliminate 0 KB ghost APK entries."
+          ]
+        },
         {
           "version": "2026.12.19.18.32",
           "versionCode": 612191832,
@@ -1211,13 +1224,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tv",
-        "version": "2026.12.19.21.35",
-        "versionCode": 612192135,
+        "version": "2026.12.19.21.45",
+        "versionCode": 612192145,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.40 MB",
-        "apkSha256": "4829EEF102C5566C9BD6EF22A62E3D638FD7D0A2EF1A4B7D6A9415A7807DDD6C",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.21.35.apk",
+        "apkSha256": "0A3C9F6F3D2E988481887B0D01EB4B8F8B764C5664AD00B2D5A01E25168E18B4",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.21.45.apk",
         "shortDesc": "276-channel live IPTV TV & Phone player with GPU-animated swipe Guide Drawer, floating Touch Bar, Phone Long-Press / TV Hold-OK channel menus, & custom M3U support.",
         "about": "Hello IPTV (Open Source Edition, com.hello.tv) bundles the 276-channel live IPTV guide plus custom M3U playlist import, now enhanced with GPU translate3d swipe/slide Guide Drawer animation, interactive finger-drag drawer pull, proportional Phone HUD & Portrait stacked Preview panel, floating 6-button Touch Controls bar, Hold-OK / Long-Press Channel Action Modal, and clean Back hierarchy.",
         "summaryBullets": [
@@ -1227,6 +1240,7 @@
           "276 curated live IPTV channels ready immediately with clean Android TV D-Pad & Back navigation"
         ],
         "changelog": [
+          "v2026.12.19.21.45: Removed center channel-list search box for an uncluttered full channel list; moved live keyboard search directly into Left Sidebar's Search row (auto-opens TV keyboard on click/OK) with punctuation-insensitive token & relevance matching ('India' matches 'All India', 'All-India', 'India 1').",
           "v2026.12.19.21.35: Seamless TV guide remote (only OK opens Guide; Left no longer triggers menu while watching), single orange focus highlight + animated live playing wave icon, edge-to-edge couch-readable left category sidebar with Search above Favorites & All Channels removed, and cleaner divider-free channel list starting directly at Ch 001 News.",
           "v2026.12.19.18.33: Improved channel stream resilience, WebView EPG swipe drawer responsiveness, and full Phone & Android TV scaling polish.",
           "v2026.12.10.20.50: Added GPU translate3d Guide Drawer slide-in & left-edge finger-drag animation, phone-sized Clock/AQI & channel HUD, 2-row Portrait Guide Preview panel, 6-button floating Phone Touch Bar, Channel Context Menu on Phone Long-Press & TV Hold-OK, and strict Back hierarchy",
@@ -1243,6 +1257,18 @@
         "com.hinditv.live"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.19.21.45",
+          "versionCode": 612192145,
+          "releaseDate": "2026-12-19 21:55 IST",
+          "apkFileName": "HelloTV-2026.12.19.21.45.apk",
+          "apkSize": "3.40 MB",
+          "apkSha256": "0A3C9F6F3D2E988481887B0D01EB4B8F8B764C5664AD00B2D5A01E25168E18B4",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.21.45.apk",
+          "changes": [
+            "v2026.12.19.21.45: Left-sidebar live search input (removes center search clutter), instant TV soft-keyboard trigger, and punctuation-insensitive token search matching."
+          ]
+        },
         {
           "version": "2026.12.19.21.35",
           "versionCode": 612192135,
@@ -1618,16 +1644,16 @@
       ],
       "opensource": {
         "packageId": "com.hello.duplicateremover",
-        "version": "2026.12.19.18.36",
-        "versionCode": 612191836,
+        "version": "2026.12.19.21.47",
+        "versionCode": 612192147,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 17 (API 37)",
-        "apkSize": "7.37 MB",
-        "apkSha256": "ED06C23BA378A7CD4E369C4BA661D3461A5FDEDBE3F517B7D39340130828FC93",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloDuplicateRemover-2026.12.19.18.36.apk",
-        "aabSize": "11.70 MB",
-        "aabSha256": "A6D71418AD37D1BB87E171A7BDF8EF150CB89401278154B8BB1FA3F6E7E48231",
-        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloDuplicateRemover-2026.12.10.21.20.aab",
+        "apkSize": "7.38 MB",
+        "apkSha256": "879F49271807B322AEECA961CA24D601922016491BFA68CE7E515BB77B6E97E5",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloDuplicateRemover-2026.12.19.21.47.apk",
+        "aabSize": "11.76 MB",
+        "aabSha256": "68D854D01A0C3C7B4E170148194112470359161600146A06003D52637370BEF8",
+        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloDuplicateRemover-2026.12.19.21.47.aab",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "One-handed offline Duplicate Photo, Video & WhatsApp Cleaner for Phone & Android TV with hardware HEVC shrinker, D-Pad focus rings & compact Landscape dock.",
         "about": "Hello Duplicate File Remover scans your Android Phone or Android TV completely offline to clean exact and visually similar duplicate photos, videos, audio, and WhatsApp clutter with one-handed Portrait controls, a compact single-row Phone Landscape dock, Leanback TV banner + D-Pad focus rings, Coil video keyframe previews, an in-app media viewer, and hardware Media3 HEVC video shrinking.",
@@ -1638,6 +1664,7 @@
           "Fixed Media3 HEVC Video Shrinker accurately targets high-bitrate 4K & 1080p videos"
         ],
         "changelog": [
+          "v2026.12.19.21.47: Persistent JSON summary cache for instant startup, parallel app-cache/similar-photo/similar-video/HEVC analysis pipelines + 8x parallel Smart Clean batching, and disk + MediaStore ghost-row purge eliminating 0 KB deleted APK/media entries.",
           "v2026.12.19.18.36: Fixed /Android/media WhatsApp deep-scan, Room DB & history sync after Android 11+ system consent, safe Replace Original OFF default + OOM/IS_PENDING guards, LSH/Camera Original KeepScore precision, confirmation for large/permanent swipes, and unified TV focus rings.",
           "v2026.12.10.21.20: Added Android TV Leanback launcher intent + 320x180 TV banner, Cyan D-Pad focus rings across cards/buttons/navigation rails, combinedClickable Phone Long-Press / TV Hold-OK preview parity, and compact single-row Phone Landscape bottom dock",
           "v2026.12.10.14.00: Rebranded to Hello Duplicate File Remover with official Hello waving H mascot adaptive icon & Hello App Store update checker",
@@ -1651,6 +1678,18 @@
       ],
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.19.21.47",
+          "versionCode": 612192147,
+          "releaseDate": "2026-12-19 21:55 IST",
+          "apkFileName": "HelloDuplicateRemover-2026.12.19.21.47.apk",
+          "apkSize": "7.38 MB",
+          "apkSha256": "879F49271807B322AEECA961CA24D601922016491BFA68CE7E515BB77B6E97E5",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloDuplicateRemover-2026.12.19.21.47.apk",
+          "changes": [
+            "v2026.12.19.21.47: Persistent ScanSummary cache, parallel scan & Smart Clean execution pipelines, and MediaStore + disk pruning removing 0 KB ghost entries."
+          ]
+        },
         {
           "version": "2026.12.19.18.36",
           "versionCode": 612191836,
