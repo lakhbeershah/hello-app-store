@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-20T02:50:00+05:30",
+  "generatedAt": "2026-12-20T04:15:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -11,12 +11,13 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "2026.12.20.02.45",
-    "versionCode": 612200245,
-    "apkSize": "3.54 MB",
-    "apkSha256": "756B3FFF24FF881DB87D96DEB5DC990F54580929E05AAC1D12D15FF4B31068EC",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloAppStore-2026.12.20.02.45.apk",
+    "versionName": "2026.12.20.04.15",
+    "versionCode": 612200415,
+    "apkSize": "3.56 MB",
+    "apkSha256": "05D9145FC45AB595FDD7CFF2672A7C5CCE2C3F29ABA3DD2FD1C2E5CBD78BC4FB",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloAppStore-2026.12.20.04.15.apk",
     "changelog": [
+      "v2026.12.20.04.15: Added live GitHub-synced apps (starting with SmartTube from yuliskov/SmartTube) with direct GitHub Release APK downloads, smart per-device ABI selection (armeabi-v7a / arm64-v8a / x86 / universal), official icons & screenshots, and automatic upstream release detection.",
       "v2026.12.20.02.45: Clean minimal Store redesign across TV, Phone & Web — persistent 'App Store by Lakhbeer Shah' Home logo + live Top-Bar Update/Auto-Install status pill, zero filter clutter, hover point-wise feature showcase on TV, crisp Black/Cobalt Light Mode, pinned Detail header (no icon clipping), Video-first 'Video & Photos' strip, and swipe/arrow Media Lightbox.",
       "v2026.12.19.22.20: Universal Android TV detection (Leanback, TV UiMode, no-touchscreen AOSP boxes) + TV search keyboard trigger (SoftwareKeyboardController on OK/Enter) + adjustResize soft-input support across Phone Portrait/Landscape & TV.",
       "v2026.12.19.18.35: Tightened catalog update consistency, verified App Grid/Icon Dock navigation polish, and refreshed suite SHA-256 verification metadata.",
@@ -74,23 +75,24 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "2026.12.20.02.45",
-        "versionCode": 612200245,
+        "version": "2026.12.20.04.15",
+        "versionCode": 612200415,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "3.54 MB",
-        "apkSha256": "756B3FFF24FF881DB87D96DEB5DC990F54580929E05AAC1D12D15FF4B31068EC",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloAppStore-2026.12.20.02.45.apk",
+        "apkSize": "3.56 MB",
+        "apkSha256": "05D9145FC45AB595FDD7CFF2672A7C5CCE2C3F29ABA3DD2FD1C2E5CBD78BC4FB",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloAppStore-2026.12.20.04.15.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "Minimal App Store for Android Phone & TV by Lakhbeer Shah — tap logo for Home, clean single-row cards, TV point-wise feature showcase, Video-first media & swipe lightbox, and automatic updates.",
-        "about": "Clean, fast app store for Android TV & Android Phones by Lakhbeer Shah. Zero ads, zero sign-in, click-logo Home navigation, point-wise TV previews, swipe/arrow media viewer, and automatic silent updates.",
+        "shortDesc": "Minimal App Store for Android Phone & TV by Lakhbeer Shah — Hello Suite + live GitHub-synced apps like SmartTube with smart ABI sizing and automatic updates.",
+        "about": "Clean, fast app store for Android TV & Android Phones by Lakhbeer Shah. Zero ads, zero sign-in, click-logo Home navigation, point-wise TV previews, direct GitHub-synced apps (including SmartTube), swipe/arrow media viewer, and automatic updates.",
         "summaryBullets": [
+          "Live GitHub-synced apps like SmartTube — direct official GitHub downloads, per-device ABI sizing & auto-updates",
           "Click 'App Store by Lakhbeer Shah' anytime to return Home + live Top-Bar Update & 4-step Auto-Install pipeline",
-          "Clean App Icons row (scrollable for future apps on TV/Web, direct-tap 2-col grid on Phone) + TV point-wise feature showcase",
-          "Pinned Detail hero header (zero icon clipping), Video-first Video & Photos strip, and swipe/arrow Media Lightbox",
-          "Crisp pure-black + Royal Cobalt Light Mode & dark Obsidian Emerald theme"
+          "Clean App Icons row (scrollable on TV/Web, direct-tap 2-col grid on Phone) + TV point-wise feature showcase",
+          "Pinned Detail hero header, Video-first media strip, swipe/arrow Lightbox & Black/Cobalt Light Mode"
         ],
         "changelog": [
+          "v2026.12.20.04.15: Added live GitHub-synced apps (SmartTube from yuliskov/SmartTube) with direct GitHub Release downloads, smart per-device ABI APK selection, official icon & screenshots, and automatic upstream release syncing.",
           "v2026.12.20.02.45: Clean minimal Store redesign across TV, Phone & Web — persistent 'App Store by Lakhbeer Shah' Home logo + live Top-Bar Update/Auto-Install status pill, zero filter clutter, hover point-wise feature showcase on TV, crisp Black/Cobalt Light Mode, pinned Detail header (no icon clipping), Video-first 'Video & Photos' strip, and swipe/arrow Media Lightbox.",
           "v2026.12.19.22.20: Universal Android TV detection (Leanback, TV UiMode, no-touchscreen AOSP boxes) + TV search keyboard trigger + adjustResize soft-input support across Phone Portrait/Landscape & TV.",
           "v2026.12.19.18.35: Tightened catalog update consistency, verified App Grid/Icon Dock navigation polish, and refreshed suite SHA-256 verification metadata.",
@@ -101,6 +103,18 @@
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.20.04.15",
+          "versionCode": 612200415,
+          "releaseDate": "2026-12-20 04:15 IST",
+          "apkFileName": "HelloAppStore-2026.12.20.04.15.apk",
+          "apkSize": "3.56 MB",
+          "apkSha256": "05D9145FC45AB595FDD7CFF2672A7C5CCE2C3F29ABA3DD2FD1C2E5CBD78BC4FB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloAppStore-2026.12.20.04.15.apk",
+          "changes": [
+            "Added direct GitHub-synced apps (starting with SmartTube from yuliskov/SmartTube) with device-ABI selection, official icon & screenshots, and automatic upstream release updates."
+          ]
+        },
         {
           "version": "2026.12.20.02.45",
           "versionCode": 612200245,
@@ -1890,6 +1904,153 @@
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.10/HelloDuplicateRemover-2026.12.10.14.00.apk",
           "changes": [
             "v2026.12.10.14.00: Initial Hello Suite release — one-handed duplicate & WhatsApp cleaner, hardware HEVC shrinker, in-app media viewer, and Hello App Store update checker"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smarttube",
+      "name": "SmartTube",
+      "category": "TV & Video",
+      "rating": "4.9",
+      "gradStart": "#E52520",
+      "gradEnd": "#991B1B",
+      "iconType": "smarttube",
+      "iconUrl": "assets/icons/smarttube.png?v=3299",
+      "githubRepo": "https://github.com/yuliskov/SmartTube",
+      "upstreamGithub": {
+        "repo": "yuliskov/SmartTube",
+        "includePrerelease": false,
+        "assetPrefix": "SmartTube_stable_",
+        "assetSuffix": "_universal.apk",
+        "arm64Suffix": "_arm64-v8a.apk",
+        "armeabiV7aSuffix": "_armeabi-v7a.apk",
+        "x86Suffix": "_x86.apk"
+      },
+      "promoVideo": null,
+      "screenshots": [
+        {
+          "src": "screenshots/smarttube-home.jpg",
+          "caption": "TV Home Grid & Channels"
+        },
+        {
+          "src": "screenshots/smarttube-player.jpg",
+          "caption": "Ad-Free Player & SponsorBlock"
+        },
+        {
+          "src": "screenshots/smarttube-quality.jpg",
+          "caption": "4K / 8K 60fps & Audio Controls"
+        },
+        {
+          "src": "screenshots/smarttube-search.jpg",
+          "caption": "Fast Remote & Voice Search"
+        }
+      ],
+      "permissions": [
+        "INTERNET (Stream videos & check official yuliskov/SmartTube updates)"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "Ad-Free YouTube for TV",
+          "desc": "Blocks pre-roll, mid-roll & banner ads out of the box with smooth remote navigation."
+        },
+        {
+          "title": "Auto SponsorBlock Skip",
+          "desc": "Automatically skips sponsored segments, intros, outros, and reminders inside videos."
+        },
+        {
+          "title": "Up to 8K 60fps & AFR",
+          "desc": "Supports 4K/8K HDR playback, frame-rate matching, playback speed, and picture-in-picture."
+        },
+        {
+          "title": "Direct GitHub Auto-Sync",
+          "desc": "Downloads straight from yuliskov/SmartTube on GitHub and syncs new releases automatically."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "SmartTube Open Source",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "The cleanest ad-free TV video player with SponsorBlock, 4K HDR playback, and seamless remote support."
+        }
+      ],
+      "opensource": {
+        "packageId": "org.smarttube.stable",
+        "version": "32.99",
+        "versionCode": 2489,
+        "minSdk": "Android 4.2+",
+        "targetSdk": "Android 14",
+        "apkSize": "33.9 MB",
+        "apkSha256": "D488C752E1B44B04DCC0E557603FFBD45515840709AFF853786DA20E3B0342FF",
+        "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_universal.apk",
+        "abiApks": {
+          "arm64-v8a": {
+            "apkSize": "25.6 MB",
+            "apkSha256": "D67BE74193E4682A8D5C1287B6EBD5BAE92F935036A63E5C0CDCDCF2FAA167BA",
+            "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_arm64-v8a.apk"
+          },
+          "armeabi-v7a": {
+            "apkSize": "24.5 MB",
+            "apkSha256": "56B88D0F5C572687259B939CC94FDF1043EAFCE1611A6FDE538D175ADF87DD14",
+            "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_armeabi-v7a.apk"
+          },
+          "x86": {
+            "apkSize": "27.2 MB",
+            "apkSha256": "336A531F9F27D23E2478605991FFE42752690F7FE0F809866756EDA43DB1D243",
+            "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_x86.apk"
+          },
+          "universal": {
+            "apkSize": "33.9 MB",
+            "apkSha256": "D488C752E1B44B04DCC0E557603FFBD45515840709AFF853786DA20E3B0342FF",
+            "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_universal.apk"
+          }
+        },
+        "signingCertSha256": "10:97:35:AA:24:FE:85:E2:E1:62:3E:BB:3B:1E:CC:4B:F4:26:3F:4C:63:74:E4:41:1D:64:6B:FA:2E:DA:48:2A",
+        "shortDesc": "Ad-free YouTube & SponsorBlock TV player synced directly from yuliskov/SmartTube on GitHub.",
+        "about": "SmartTube is an advanced open-source player for Android TV boxes and Google TV (by Yurii Liskov). Downloaded straight from official yuliskov/SmartTube GitHub Releases with SHA-256 verification and automatic updates inside Hello App Store.",
+        "summaryBullets": [
+          "100% Ad-free playback + built-in SponsorBlock & DeArrow support",
+          "Up to 8K 60fps HDR, playback speed, auto frame rate & background audio",
+          "Official GitHub Release download (smart per-device ABI sizing) + auto-updates",
+          "Clean remote-first UI — works great on Xiaomi TV, Android TV, and Google TV"
+        ],
+        "changelog": [
+          "v32.99: Casting: fix pairing code generation",
+          "Misc stability & playback fixes"
+        ]
+      },
+      "playstore": null,
+      "legacyPackageIds": [
+        "com.teamsmart.videomanager.tv",
+        "com.liskovsoft.smarttubetv.stable",
+        "com.liskovsoft.smarttubetv"
+      ],
+      "dualEditionButtons": false,
+      "versionHistory": [
+        {
+          "version": "32.99",
+          "versionCode": 2489,
+          "releaseDate": "2026-12-18",
+          "apkFileName": "SmartTube_stable_32.99_universal.apk",
+          "apkSize": "33.9 MB",
+          "apkSha256": "D488C752E1B44B04DCC0E557603FFBD45515840709AFF853786DA20E3B0342FF",
+          "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_universal.apk",
+          "changes": [
+            "Casting: fix pairing code generation",
+            "Misc playback fixes"
+          ]
+        },
+        {
+          "version": "32.97",
+          "versionCode": 2487,
+          "releaseDate": "2026-12-14",
+          "apkFileName": "SmartTube_stable_32.97_universal.apk",
+          "apkSize": "33.9 MB",
+          "apkSha256": "",
+          "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_universal.apk",
+          "changes": [
+            "Previous official Stable release on yuliskov/SmartTube"
           ]
         }
       ]

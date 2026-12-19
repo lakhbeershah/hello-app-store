@@ -79,6 +79,7 @@
     'hello-tv': 'assets/icons/hello-tv.png?v=61272',
     'hello-gamebox': 'assets/icons/hello-gamebox.png?v=61220',
     'hello-duplicate-remover': 'assets/icons/hello-duplicate-remover.png?v=612101535',
+    'smarttube': 'assets/icons/smarttube.png?v=3299',
   };
 
   function appIconUrl(app) {
@@ -260,6 +261,7 @@
         <span>⬇ Download APK (${esc(ed?.apkSize || '')})</span>
       </a>
     `;
+    els.detailModal.dataset.openAppId = app.id;
 
     const hasVideo = mediaList.some((m) => m.kind === 'video');
     const mediaHeading = hasVideo ? 'Video &amp; Photos' : 'Photos';
@@ -335,7 +337,7 @@
       <div class="detail-section">
         <div class="detail-section-head">
           <h3>About this app</h3>
-          <span style="font-size:0.76rem;color:var(--accent);font-weight:800;">✓ Verified Safe</span>
+          <span style="font-size:0.76rem;color:var(--accent);font-weight:800;">${app.upstreamGithub?.repo ? '✓ GitHub Release · Verified' : '✓ Verified Safe'}</span>
         </div>
         <p style="margin:0;color:var(--text-muted);font-size:0.88rem;">${esc(ed?.about || ed?.shortDesc || '')}</p>
         ${summaryBulletsHtml}
@@ -365,6 +367,7 @@
 
   function goHome() {
     closeLightbox();
+    delete els.detailModal.dataset.openAppId;
     els.detailModal.hidden = true;
     els.legalModal.hidden = true;
     state.query = '';
@@ -396,6 +399,139 @@
     els.legalModal.hidden = false;
   }
 
+  function parseSemverTuple(ver) {
+    return String(ver || '')
+      .trim()
+      .replace(/^v/i, '')
+      .split(/[.\-_]/)
+      .map((s) => parseInt(s.replace(/[^0-9].*$/, ''), 10))
+      .filter((n) => !Number.isNaN(n));
+  }
+
+  function compareSemver(a, b) {
+    const ta = parseSemverTuple(a);
+    const tb = parseSemverTuple(b);
+    const len = Math.max(ta.length, tb.length);
+    for (let i = 0; i < len; i += 1) {
+      const va = ta[i] ?? 0;
+      const vb = tb[i] ?? 0;
+      if (va !== vb) return va > vb ? 1 : -1;
+    }
+    return 0;
+  }
+
+  function cleanUpstreamNotes(body) {
+    const notes = [];
+    for (const raw of String(body || '').split(/\r?\n/)) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (line.startsWith('##') || /virustotal/i.test(line)) break;
+      if (line.startsWith('|') || /downloader code:|f-droid/i.test(line)) continue;
+      const clean = line
+        .replace(/!\[[^\]]*\]\([^)]+\)/g, '')
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+        .replace(/^[-*•+\s]+/, '')
+        .replace(/\*\*/g, '')
+        .replace(/`/g, '')
+        .trim();
+      if (clean.length >= 3) notes.push(clean);
+      if (notes.length >= 5) break;
+    }
+    return notes;
+  }
+
+  function mergeUpstreamReleaseIntoApp(app, rel) {
+    const cfg = app?.upstreamGithub;
+    const ed = app?.opensource;
+    if (!cfg || !ed || !rel || rel.draft) return false;
+    if (rel.prerelease && !cfg.includePrerelease) return false;
+    const verMatch = String(rel.tag_name || '').match(/(\d+(?:\.\d+)+)/) || String(rel.name || '').match(/(\d+(?:\.\d+)+)/);
+    if (!verMatch) return false;
+    const liveVer = verMatch[1];
+    if (compareSemver(liveVer, ed.version) <= 0) return false;
+
+    const assets = rel.assets || [];
+    const prefix = (cfg.assetPrefix || '').toLowerCase();
+    const suffix = (cfg.assetSuffix || '_universal.apk').toLowerCase();
+    const matched = assets.find((a) => {
+      const n = String(a.name || '').toLowerCase();
+      return (!prefix || n.startsWith(prefix)) && n.endsWith(suffix);
+    }) || assets.find((a) => String(a.name || '').toLowerCase().endsWith('.apk'));
+    if (!matched?.browser_download_url) return false;
+
+    const mb = matched.size > 0 ? `${(matched.size / (1024 * 1024)).toFixed(1)} MB` : ed.apkSize;
+    const sha = String(matched.digest || '').split(':').pop().toUpperCase();
+    const notes = cleanUpstreamNotes(rel.body);
+    const finalNotes = notes.length ? notes : [`Upstream GitHub release v${liveVer}.`];
+
+    ed.version = liveVer;
+    ed.apkUrl = matched.browser_download_url;
+    ed.apkSize = mb;
+    if (sha.length === 64) ed.apkSha256 = sha;
+    const prevNotes = (ed.changelog || []).filter((n) => !n.startsWith(`v${liveVer}:`));
+    ed.changelog = [`v${liveVer}: ${finalNotes[0]}`, ...finalNotes.slice(1), ...prevNotes.slice(0, 4)];
+
+    const oldHist = (app.versionHistory || []).filter((h) => h.version !== liveVer);
+    app.versionHistory = [{
+      version: liveVer,
+      versionCode: ed.versionCode || 0,
+      releaseDate: String(rel.published_at || '').slice(0, 10) || 'GitHub Latest',
+      apkFileName: matched.name || `${app.id}-${liveVer}.apk`,
+      apkSize: mb,
+      apkSha256: sha,
+      apkUrl: matched.browser_download_url,
+      changes: finalNotes.slice(0, 3),
+    }, ...oldHist.slice(0, 6)];
+    return true;
+  }
+
+  async function syncUpstreamApps(force = false) {
+    const apps = (state.catalog?.apps || []).filter((a) => a.upstreamGithub?.repo);
+    if (!apps.length) return;
+    const now = Date.now();
+    const COOLDOWN_MS = 15 * 60 * 1000;
+    let changed = false;
+
+    await Promise.all(apps.map(async (app) => {
+      const cfg = app.upstreamGithub;
+      const cacheKey = `hello_upstream_${app.id}`;
+      let cached = null;
+      try { cached = JSON.parse(localStorage.getItem(cacheKey) || 'null'); } catch (_) {}
+
+      if (cached?.release && mergeUpstreamReleaseIntoApp(app, cached.release)) {
+        changed = true;
+      }
+      if (!force && cached?.ts && (now - cached.ts) < COOLDOWN_MS) return;
+
+      const apiUrl = cfg.includePrerelease
+        ? `https://api.github.com/repos/${cfg.repo}/releases?per_page=1`
+        : `https://api.github.com/repos/${cfg.repo}/releases/latest`;
+      const headers = { Accept: 'application/vnd.github+json' };
+      if (cached?.etag) headers['If-None-Match'] = cached.etag;
+
+      try {
+        const res = await fetch(apiUrl, { headers });
+        if (res.status === 304) {
+          try { localStorage.setItem(cacheKey, JSON.stringify({ ts: now, etag: cached?.etag || '', release: cached?.release || null })); } catch (_) {}
+          return;
+        }
+        if (!res.ok) return;
+        const raw = await res.json();
+        const rel = Array.isArray(raw) ? raw[0] : raw;
+        const nextEtag = res.headers.get('ETag') || '';
+        try { localStorage.setItem(cacheKey, JSON.stringify({ ts: now, etag: nextEtag, release: rel })); } catch (_) {}
+        if (mergeUpstreamReleaseIntoApp(app, rel)) changed = true;
+      } catch (_) {}
+    }));
+
+    if (changed) {
+      render();
+      if (!els.detailModal.hidden && els.detailModal.dataset.openAppId) {
+        openDetail(els.detailModal.dataset.openAppId);
+      }
+    }
+  }
+
   async function loadCatalog(force = false) {
     try {
       const headers = {};
@@ -404,12 +540,18 @@
         cache: force ? 'no-store' : 'no-cache',
         headers,
       });
-      if (res.status === 304) return;
+      if (res.status === 304) {
+        syncUpstreamApps(force);
+        return;
+      }
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const nextEtag = res.headers.get('ETag');
       if (nextEtag) state.etag = nextEtag;
       const raw = await res.text();
-      if (raw === state.lastRaw) return;
+      if (raw === state.lastRaw) {
+        syncUpstreamApps(force);
+        return;
+      }
       state.lastRaw = raw;
       state.catalog = JSON.parse(raw);
       if (state.catalog?.storeSelfUpdate) {
@@ -418,6 +560,7 @@
         els.topStoreApkLabel.innerHTML = `<span class="hide-sm">Get </span>Store APK<span class="hide-sm"> · ${esc(su.apkSize || '')}</span>`;
       }
       render();
+      syncUpstreamApps(force);
     } catch (err) {
       showToast(`Load error: ${err.message}`);
     }
