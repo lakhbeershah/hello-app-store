@@ -13,6 +13,8 @@
 
   const els = {
     grid: document.getElementById('appsGrid'),
+    rowArrowLeft: document.getElementById('rowArrowLeft'),
+    rowArrowRight: document.getElementById('rowArrowRight'),
     previewCard: document.getElementById('focusPreviewCard'),
     empty: document.getElementById('emptyState'),
     brandHomeBtn: document.getElementById('brandHomeBtn'),
@@ -128,7 +130,6 @@
             <div class="focus-oneliner">${esc(ed?.shortDesc || ed?.about || '')}</div>
           </div>
         </div>
-        <span class="preview-hint-pill">Click app for Video, Photos &amp; APK</span>
       </div>
       ${feats.length ? `
         <div class="preview-features-grid">
@@ -143,12 +144,25 @@
     `;
   }
 
+  function updateRowArrows(list) {
+    if (!els.rowArrowLeft || !els.rowArrowRight) return;
+    if (!list || list.length <= 1 || window.innerWidth <= 720) {
+      els.rowArrowLeft.hidden = true;
+      els.rowArrowRight.hidden = true;
+      return;
+    }
+    const idx = Math.max(0, list.findIndex((a) => a.id === state.focusedAppId));
+    els.rowArrowLeft.hidden = !(idx > 0 || els.grid.scrollLeft > 8);
+    els.rowArrowRight.hidden = !(idx < list.length - 1 || (els.grid.scrollLeft + els.grid.clientWidth) < (els.grid.scrollWidth - 8));
+  }
+
   function render() {
     const list = filteredApps();
     if (!list.length) {
       els.grid.innerHTML = '';
       els.previewCard.hidden = true;
       els.empty.hidden = false;
+      updateRowArrows([]);
       return;
     }
     els.empty.hidden = true;
@@ -175,6 +189,7 @@
 
     const focused = list.find((a) => a.id === state.focusedAppId) || list[0];
     renderPreviewBox(focused);
+    updateRowArrows(list);
   }
 
   function buildAppMediaList(app) {
@@ -612,9 +627,13 @@
     if (!tile || state.focusedAppId === tile.dataset.id) return;
     state.focusedAppId = tile.dataset.id;
     els.grid.querySelectorAll('.app-tile').forEach((n) => n.classList.toggle('is-focused', n === tile));
-    const app = filteredApps().find((a) => a.id === state.focusedAppId);
+    const list = filteredApps();
+    const app = list.find((a) => a.id === state.focusedAppId);
     renderPreviewBox(app);
+    updateRowArrows(list);
   });
+
+  els.grid.addEventListener('scroll', () => updateRowArrows(filteredApps()), { passive: true });
 
   els.grid.addEventListener('click', (e) => {
     const tile = e.target.closest('[data-id]');
