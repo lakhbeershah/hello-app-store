@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-19T19:46:32+05:30",
+  "generatedAt": "2026-12-19T21:31:12+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -1211,13 +1211,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tv",
-        "version": "2026.12.19.18.33",
-        "versionCode": 612191833,
+        "version": "2026.12.19.21.35",
+        "versionCode": 612192135,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.40 MB",
-        "apkSha256": "5F4806AC6435E3A13AA830237DBC8532D48DA09644D7AD6DA1F0984CC5EBF0D0",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.18.33.apk",
+        "apkSha256": "4829EEF102C5566C9BD6EF22A62E3D638FD7D0A2EF1A4B7D6A9415A7807DDD6C",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.21.35.apk",
         "shortDesc": "276-channel live IPTV TV & Phone player with GPU-animated swipe Guide Drawer, floating Touch Bar, Phone Long-Press / TV Hold-OK channel menus, & custom M3U support.",
         "about": "Hello IPTV (Open Source Edition, com.hello.tv) bundles the 276-channel live IPTV guide plus custom M3U playlist import, now enhanced with GPU translate3d swipe/slide Guide Drawer animation, interactive finger-drag drawer pull, proportional Phone HUD & Portrait stacked Preview panel, floating 6-button Touch Controls bar, Hold-OK / Long-Press Channel Action Modal, and clean Back hierarchy.",
         "summaryBullets": [
@@ -1227,6 +1227,7 @@
           "276 curated live IPTV channels ready immediately with clean Android TV D-Pad & Back navigation"
         ],
         "changelog": [
+          "v2026.12.19.21.35: Seamless TV guide remote (only OK opens Guide; Left no longer triggers menu while watching), single orange focus highlight + animated live playing wave icon, edge-to-edge couch-readable left category sidebar with Search above Favorites & All Channels removed, and cleaner divider-free channel list starting directly at Ch 001 News.",
           "v2026.12.19.18.33: Improved channel stream resilience, WebView EPG swipe drawer responsiveness, and full Phone & Android TV scaling polish.",
           "v2026.12.10.20.50: Added GPU translate3d Guide Drawer slide-in & left-edge finger-drag animation, phone-sized Clock/AQI & channel HUD, 2-row Portrait Guide Preview panel, 6-button floating Phone Touch Bar, Channel Context Menu on Phone Long-Press & TV Hold-OK, and strict Back hierarchy",
           "v2026.12.7.18.58: Brand-new Crimson Retro CRT Television artwork with rabbit-ear antennas, tactile channel dials, glowing M3U screen & Hello H sitting happily on top",
@@ -1242,6 +1243,18 @@
         "com.hinditv.live"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.19.21.35",
+          "versionCode": 612192135,
+          "releaseDate": "2026-12-19 21:31 IST",
+          "apkFileName": "HelloTV-2026.12.19.21.35.apk",
+          "apkSize": "3.40 MB",
+          "apkSha256": "4829EEF102C5566C9BD6EF22A62E3D638FD7D0A2EF1A4B7D6A9415A7807DDD6C",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.21.35.apk",
+          "changes": [
+            "v2026.12.19.21.35: Seamless TV guide remote (only OK opens Guide; Left no longer triggers menu while watching), single orange focus highlight + animated live playing wave icon, edge-to-edge couch-readable left category sidebar with Search above Favorites & All Channels removed, and cleaner divider-free channel list starting directly at Ch 001 News."
+          ]
+        },
         {
           "version": "2026.12.19.18.33",
           "versionCode": 612191833,
