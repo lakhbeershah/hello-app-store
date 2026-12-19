@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello App Store — Android &amp; Android TV Suite</title>
-  <meta name="description" content="Official Hello App Store by Lakhbeer Shah (lakhbeershah). Download verified Open Source APKs for Hello TV Launcher, Browser, File Manager, Hello TV, and Hello Gamebox." />
-  <meta name="theme-color" content="#0B0C10" />
+  <title>Hello App Store — by Lakhbeer Shah</title>
+  <meta name="description" content="Official Hello App Store by Lakhbeer Shah. Download verified Android Phone & Android TV apps including Hello TV Launcher, Hello TV, Hello TV Browser, HelloTvFileManager, Hello Gamebox, and Duplicate Cleaner." />
+  <meta name="theme-color" content="#0A0F18" />
   <link rel="icon" type="image/png" href="assets/icons/hello-app-store.png?v=61272" />
   <link rel="apple-touch-icon" href="assets/icons/hello-app-store.png?v=61272" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,7 +18,7 @@
 
   <header class="topbar">
     <div class="container topbar-inner">
-      <button id="brandInfoBtn" class="brand" type="button" style="background:transparent;border:0;padding:0;text-align:left;cursor:pointer;" aria-label="Hello App Store About and Verified Security Info">
+      <button id="brandHomeBtn" class="brand tv-focusable" type="button" aria-label="Hello App Store Home">
         <span class="brand-mark" aria-hidden="true">
           <img src="assets/hello-h-mascot.png" alt="Hello" />
         </span>
@@ -29,31 +29,16 @@
       </button>
 
       <div class="topbar-actions">
-        <div id="layoutSwitcher" class="layout-switch" role="group" aria-label="Store Layout Theme">
-          <button type="button" class="layout-opt active" data-layout="grid" title="App Grid View (Theme 1)">App Grid</button>
-          <button type="button" class="layout-opt" data-layout="dock" title="Icon Dock View (Theme 2)">Icon Dock</button>
-        </div>
+        <a id="topStoreApkPill" class="top-store-pill tv-focusable" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloAppStore-2026.12.20.02.45.apk" download>
+          <span class="pill-dot"></span>
+          <span id="topStoreApkLabel">Get App Store APK</span>
+        </a>
 
-        <button id="searchToggleBtn" class="icon-btn" type="button" title="Search apps" aria-label="Toggle search">
+        <button id="searchToggleBtn" class="icon-btn tv-focusable" type="button" title="Search apps" aria-label="Toggle search">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </button>
 
-        <div class="sort-wrap">
-          <button id="sortBtn" class="icon-btn" type="button" title="Sort apps" aria-label="Sort apps" aria-expanded="false">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M6 12h12M10 18h4"/></svg>
-          </button>
-          <div id="sortMenu" class="dropdown-menu" hidden>
-            <button type="button" class="sort-opt active" data-sort="recommended">Recommended</button>
-            <button type="button" class="sort-opt" data-sort="updated">Recently Updated</button>
-            <button type="button" class="sort-opt" data-sort="name">Name (A–Z)</button>
-          </div>
-        </div>
-
-        <button id="refreshBtn" class="icon-btn" type="button" title="Reload catalog" aria-label="Reload catalog">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
-        </button>
-
-        <button id="themeToggleBtn" class="icon-btn" type="button" title="Toggle Dark / Light Mode" aria-label="Toggle Dark or Light Mode">
+        <button id="themeToggleBtn" class="icon-btn tv-focusable" type="button" title="Toggle Dark / Light Mode" aria-label="Toggle Dark or Light Mode">
           <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
           <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
@@ -62,129 +47,84 @@
 
     <div id="searchDrawer" class="search-drawer" hidden>
       <div class="container search-drawer-inner">
-        <input id="searchInput" type="search" placeholder="Search Hello TV Launcher, Browser, File Manager, Duplicate Remover..." autocomplete="off" />
-        <button id="clearSearchBtn" type="button" class="chip-clear">Clear</button>
+        <input id="searchInput" type="search" placeholder="Search apps (Launcher, IPTV, Browser, Files, Games, Cleaner)..." autocomplete="off" />
+        <button id="clearSearchBtn" type="button" class="chip-clear tv-focusable">Clear</button>
       </div>
     </div>
   </header>
 
   <main id="top" class="container main-content">
-    <section class="spotlight-banner" aria-label="Native Store APK and Featured Launch Reel">
-      <div class="spotlight-copy spotlight-with-icon">
-        <img src="assets/icons/hello-app-store.png?v=61272" alt="Hello App Store" class="spotlight-app-icon" />
-        <div>
-          <div class="spotlight-badge">
-            <span class="pulse-dot"></span>
-            <span>NATIVE ANDROID &amp; TV STORE · SIGNED &amp; VERIFIED</span>
-          </div>
-          <h1>Get the Official Hello App Store App</h1>
-          <p id="spotlightSub">
-            Download <strong>Hello App Store v2026.12.19.22.20</strong> for Android Phone &amp; Android TV — uncropped icons &amp; screenshots, 5% TV overscan safe zone, App Grid &amp; Icon Dock themes, Phone Portrait &amp; Landscape support, and verified Open Source APKs.
-          </p>
-        </div>
-      </div>
-      <div class="spotlight-actions">
-        <a id="spotlightDownloadBtn" class="btn-blue-hero" href="https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloAppStore-2026.12.19.22.20.apk" download>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          <span>Download Store APK</span>
-        </a>
-        <button id="spotlightReelBtn" class="btn-amber-ghost" type="button">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          <span>Watch Hello TV Launcher Reel</span>
-        </button>
-      </div>
-    </section>
+    <section id="appsGrid" class="apps-row" aria-label="Hello Suite Applications"></section>
 
-    <section class="status-strip" aria-live="polite">
-      <div class="status-left">
-        <span class="status-icon">✓</span>
-        <span id="statusSummary">Showing 7 verified apps · Signed &amp; SHA-256 Verified</span>
-      </div>
-    </section>
+    <section id="focusPreviewCard" class="focus-preview-card" aria-live="polite" hidden></section>
 
-    <div id="categoryBar" class="category-bar" role="tablist" aria-label="App Categories">
-      <button type="button" class="cat-pill active" data-cat="all">All</button>
-      <button type="button" class="cat-pill" data-cat="tv">TV &amp; Video</button>
-      <button type="button" class="cat-pill" data-cat="tools">Tools</button>
-      <button type="button" class="cat-pill" data-cat="games">Games</button>
-    </div>
-
-    <section id="appsGrid" class="apps-grid" aria-label="Applications Catalog"></section>
     <div id="emptyState" class="empty-state" hidden>
-      <p>No matching apps found. Try clearing your search filter.</p>
+      <p>No matching apps found.</p>
     </div>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <strong>Hello App Store</strong> by <strong>Lakhbeer Shah</strong> · Signed releases hosted on GitHub Releases (<code>lakhbeershah/hello-app-store</code>).
+        <strong>Hello App Store</strong> by <strong>Lakhbeer Shah</strong> · Verified Android Phone &amp; Android TV Apps
       </div>
       <div class="footer-links">
-        <button type="button" class="link-btn" data-legal="about">About &amp; Security</button>
-        <button type="button" class="link-btn" data-legal="contact">Developer</button>
+        <button type="button" class="link-btn" data-legal="about">About Store</button>
         <button type="button" class="link-btn" data-legal="privacy">Privacy</button>
-        <button type="button" class="link-btn" data-legal="terms">Terms</button>
-        <a href="https://github.com/lakhbeershah" target="_blank" rel="noopener">GitHub</a>
+        <button type="button" class="link-btn" data-legal="terms">Safety</button>
       </div>
     </div>
   </footer>
 
-  <!-- App Detail Modal -->
+  <!-- Minimal App Detail Modal (Pinned Sticky Hero Header) -->
   <div id="detailModal" class="modal-backdrop" hidden>
     <div class="modal-card modal-xl" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
-      <div class="modal-header">
-        <div class="modal-app-head">
-          <div id="detailIcon" class="app-icon-lg"></div>
-          <div>
-            <div class="detail-badges" id="detailBadges"></div>
+      <div class="detail-sticky-header" id="detailStickyHeader">
+        <div class="detail-hero-left">
+          <div id="detailIcon" class="detail-hero-icon"></div>
+          <div class="detail-hero-meta">
             <h2 id="detailTitle">App Title</h2>
-            <p id="detailPkg" class="mono muted-sm"></p>
+            <div class="detail-hero-sub" id="detailSub"></div>
           </div>
         </div>
-        <button id="closeDetailBtn" class="icon-btn" type="button" aria-label="Close details">✕</button>
+        <div class="detail-hero-right">
+          <div id="detailPrimaryActions" style="display:flex;align-items:center;gap:8px;"></div>
+          <button id="closeDetailBtn" class="close-circle-btn tv-focusable" type="button" aria-label="Close details">✕</button>
+        </div>
       </div>
 
       <div class="modal-body" id="detailBody"></div>
-      <div class="modal-detail-footer" id="detailFooter"></div>
     </div>
   </div>
 
-  <!-- Quick Promo Video Modal -->
-  <div id="videoModal" class="modal-backdrop" hidden>
-    <div class="modal-card modal-video" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
-      <div class="modal-header">
-        <div>
-          <span class="pill-mini">OFFICIAL PROMO REEL</span>
-          <h3 id="videoModalTitle">Launch Reel</h3>
+  <!-- Unified Fullscreen Media Lightbox (Video + Photos with Swipe & D-Pad Arrows) -->
+  <div id="lightboxModal" class="lightbox-backdrop" hidden>
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <div class="lightbox-top-left">
+          <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+          <span id="lightboxCap" class="lightbox-caption">Preview</span>
         </div>
-        <button id="closeVideoBtn" class="icon-btn" type="button" aria-label="Close video">✕</button>
+        <button id="closeLightboxBtn" class="close-circle-btn lightbox-close tv-focusable" type="button" aria-label="Close viewer">✕</button>
       </div>
-      <div class="video-stage">
-        <video id="promoVideoEl" controls playsinline preload="metadata"></video>
+
+      <div id="lightboxStage" class="lightbox-stage">
+        <button id="lbPrevBtn" class="lb-nav-btn tv-focusable" type="button" aria-label="Previous media">◀</button>
+        <img id="lightboxImg" src="" alt="Preview" />
+        <video id="lightboxVideo" controls playsinline preload="metadata" hidden></video>
+        <button id="lbNextBtn" class="lb-nav-btn tv-focusable" type="button" aria-label="Next media">▶</button>
       </div>
-      <div class="video-footer">
-        <span id="videoMetaText" class="muted-sm"></span>
-        <a id="videoDownloadLink" class="btn-secondary-sm" href="#" download>Download MP4</a>
-      </div>
+
+      <div id="lightboxDots" class="lightbox-dots"></div>
     </div>
   </div>
 
-  <!-- Screenshot Lightbox -->
-  <div id="lightboxModal" class="modal-backdrop" hidden>
-    <div class="lightbox-wrap">
-      <button id="closeLightboxBtn" class="icon-btn lightbox-close" type="button" aria-label="Close screenshot">✕</button>
-      <img id="lightboxImg" src="" alt="Screenshot preview" />
-      <p id="lightboxCap" class="lightbox-caption"></p>
-    </div>
-  </div>
-
-  <!-- About / Security / Legal Modal -->
+  <!-- Clean About / Privacy / Safety Modal -->
   <div id="legalModal" class="modal-backdrop" hidden>
     <div class="modal-card modal-md" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
-      <div class="modal-header">
+      <div class="detail-sticky-header">
         <h2 id="legalTitle">About</h2>
-        <button id="closeLegalBtn" class="icon-btn" type="button" aria-label="Close info">✕</button>
+        <button id="closeLegalBtn" class="close-circle-btn tv-focusable" type="button" aria-label="Close">✕</button>
       </div>
       <div id="legalBody" class="modal-body legal-body"></div>
     </div>
