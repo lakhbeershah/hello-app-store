@@ -4,8 +4,10 @@
   const state = {
     catalog: null,
     sort: 'recommended',
+    category: 'all',
     query: '',
     layout: 'grid',
+    focusedAppId: null,
     etag: null,
     lastRaw: '',
   };
@@ -15,6 +17,7 @@
     empty: document.getElementById('emptyState'),
     statusSummary: document.getElementById('statusSummary'),
     layoutSwitcher: document.getElementById('layoutSwitcher'),
+    categoryBar: document.getElementById('categoryBar'),
     brandInfoBtn: document.getElementById('brandInfoBtn'),
     searchToggleBtn: document.getElementById('searchToggleBtn'),
     searchDrawer: document.getElementById('searchDrawer'),
@@ -118,11 +121,51 @@
     return app.opensource || app.playstore;
   }
 
+  function matchesCategory(app, cat) {
+    if (!cat || cat === 'all') return true;
+    const c = (app.category || '').toLowerCase();
+    if (cat === 'tv') {
+      return app.id === 'hello-tv-launcher' || app.id === 'hello-tv' || app.id === 'hello-tv-browser' ||
+        /tv|iptv|entertainment|video|personalization/.test(c);
+    }
+    if (cat === 'tools') {
+      return app.id === 'hello-tv-file-manager' || app.id === 'hello-file-manager' ||
+        app.id === 'hello-duplicate-remover' || app.id === 'hello-tv-browser' ||
+        /tool|utilit|cleaner|store/.test(c);
+    }
+    if (cat === 'games') {
+      return app.id === 'hello-gamebox' || /game/.test(c);
+    }
+    return true;
+  }
+
+  function parseVersionTuple(v) {
+    return String(v || '').replace(/^v/i, '').split(/[.\-_]/).map((s) => parseInt(s, 10)).filter((n) => !Number.isNaN(n));
+  }
+
+  function compareAppsUpdatedDesc(a, b) {
+    const edA = primaryEdition(a);
+    const edB = primaryEdition(b);
+    const tA = parseVersionTuple(edA?.version);
+    const tB = parseVersionTuple(edB?.version);
+    const n = Math.max(tA.length, tB.length);
+    for (let i = 0; i < n; i++) {
+      const va = tA[i] || 0;
+      const vb = tB[i] || 0;
+      if (va !== vb) return vb - va;
+    }
+    const dA = a.versionHistory?.[0]?.releaseDate || '';
+    const dB = b.versionHistory?.[0]?.releaseDate || '';
+    if (dA !== dB) return dB.localeCompare(dA);
+    return (edB?.versionCode || 0) - (edA?.versionCode || 0);
+  }
+
   function filteredApps() {
     const apps = (state.catalog?.apps || []).filter((a) => a.id !== 'hello-app-store');
     const q = state.query.trim().toLowerCase();
 
     let list = apps.filter((a) => {
+      if (!matchesCategory(a, state.category)) return false;
       if (!q) return true;
       const ed = primaryEdition(a);
       const hay = `${a.name} ${a.category} ${ed?.packageId || ''} ${ed?.shortDesc || ''}`.toLowerCase();
@@ -132,7 +175,7 @@
     if (state.sort === 'name') {
       list.sort((a, b) => a.name.localeCompare(b.name));
     } else if (state.sort === 'updated') {
-      list.sort((a, b) => ((primaryEdition(b)?.versionCode || 0) - (primaryEdition(a)?.versionCode || 0)));
+      list.sort(compareAppsUpdatedDesc);
     }
     return list;
   }
@@ -161,7 +204,7 @@
     `;
   }
 
-  function renderDockSpotlightHtml(app, listCount) {
+  function renderSpotlightCardInner(app) {
     const ed = primaryEdition(app);
     const iconSrc = appIconUrl(app);
     const hasReel = !!(app.promoVideo && app.promoVideo.mp4Url);
@@ -181,12 +224,28 @@
           ${hasReel ? `<button type="button" class="btn-amber-ghost" data-action="reel" data-id="${esc(app.id)}">▶ Reel</button>` : ''}
         </div>
       </section>
+    `;
+  }
+
+  function renderDockSpotlightHtml(app, listCount) {
+    return `
+      <div id="dockSpotlightSlot">${renderSpotlightCardInner(app)}</div>
       <div class="dock-strip-head">
         <span>App Icon Dock (${listCount})</span>
-        <span>Click any icon for Details &amp; APK</span>
+        <span>Select any icon for Details &amp; APK</span>
       </div>
       <div class="dock-strip">
     `;
+  }
+
+  function updateDockSpotlight(appId) {
+    if (state.layout !== 'dock' || !appId || state.focusedAppId === appId) return;
+    const slot = document.getElementById('dockSpotlightSlot');
+    if (!slot) return;
+    const app = (state.catalog?.apps || []).find((x) => x.id === appId);
+    if (!app) return;
+    state.focusedAppId = appId;
+    slot.innerHTML = renderSpotlightCardInner(app);
   }
 
   function render() {
@@ -204,7 +263,8 @@
 
     if (state.layout === 'dock') {
       els.grid.className = 'apps-grid mode-dock';
-      const leadApp = list[0];
+      const leadApp = list.find((a) => a.id === state.focusedAppId) || list[0];
+      state.focusedAppId = leadApp.id;
       els.grid.innerHTML = `${renderDockSpotlightHtml(leadApp, list.length)}${list.map((a) => renderGridTileHtml(a, true)).join('')}</div>`;
       return;
     }
@@ -224,7 +284,7 @@
     els.detailIcon.style.background = detailIconSrc ? 'transparent' : `linear-gradient(135deg, ${app.gradStart || '#10B981'}, ${app.gradEnd || '#01875F'})`;
     els.detailIcon.innerHTML = detailIconSrc ? `<img class="app-icon-img" src="${esc(detailIconSrc)}" alt="${esc(app.name)}" />` : iconSvg(app.iconType);
     els.detailTitle.textContent = app.name;
-    els.detailPkg.textContent = `${ed?.packageId || ''} · v${ed?.version || ''} (code ${ed?.versionCode || 1})`;
+    els.detailPkg.textContent = `${ed?.minSdk || 'Android 8.0+'} · ${app.category} · v${ed?.version || ''} (${ed?.apkSize || ''})`;
 
     els.detailBadges.innerHTML = `
       <span class="pill-mini">${esc(app.category)}</span>
@@ -321,29 +381,43 @@
 
     els.detailModal.classList.toggle('is-sheet', state.layout === 'dock');
 
+    const summaryBulletsHtml = (ed?.summaryBullets || []).length ? `
+      <ul class="summary-list">
+        ${ed.summaryBullets.map((b) => `<li>${esc(b)}</li>`).join('')}
+      </ul>
+    ` : '';
+
     els.detailBody.innerHTML = `
       <div class="detail-section">
         <h3>About ${esc(app.name)}</h3>
         <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">${esc(ed?.about || ed?.shortDesc || '')}</p>
-        ${ed?.apkSha256 ? `
-          <div style="margin-top:12px;">
-            <span class="muted-sm">Open Source APK SHA-256 Checksum</span>
-            <div class="checksum-box">${esc(ed.apkSha256)}</div>
-          </div>` : ''}
-        ${ed?.signingCertSha256 ? `
-          <div style="margin-top:10px;">
-            <span class="muted-sm">Signing Certificate SHA-256</span>
-            <div class="checksum-box">${esc(ed.signingCertSha256)}</div>
-          </div>` : ''}
+        ${summaryBulletsHtml}
       </div>
 
       ${videoBlock}
       ${shotsBlock}
       ${featBlock}
       ${changelogBlock}
-      ${historyBlock}
-      ${permBlock}
       ${reviewBlock}
+
+      <details class="detail-accordion">
+        <summary>Developer &amp; Security Details (SHA-256, Permissions &amp; Version History)</summary>
+        <div class="detail-accordion-body">
+          ${ed?.packageId ? `<div class="mono muted-sm">Package ID: ${esc(ed.packageId)} · Build ${esc(ed.versionCode || 1)}</div>` : ''}
+          ${ed?.apkSha256 ? `
+            <div>
+              <span class="muted-sm">Open Source APK SHA-256 Checksum</span>
+              <div class="checksum-box">${esc(ed.apkSha256)}</div>
+            </div>` : ''}
+          ${ed?.signingCertSha256 ? `
+            <div>
+              <span class="muted-sm">Signing Certificate SHA-256</span>
+              <div class="checksum-box">${esc(ed.signingCertSha256)}</div>
+            </div>` : ''}
+          ${historyBlock}
+          ${permBlock}
+        </div>
+      </details>
     `;
 
     if (els.detailFooter) {
@@ -597,6 +671,26 @@
     if (shaBtn) return copyText(shaBtn.dataset.sha, 'APK SHA-256');
   });
 
+  els.grid.addEventListener('focusin', (e) => {
+    const tile = e.target.closest('.play-tile[data-id]');
+    if (tile) updateDockSpotlight(tile.dataset.id);
+  });
+
+  els.grid.addEventListener('pointerover', (e) => {
+    const tile = e.target.closest('.play-tile[data-id]');
+    if (tile) updateDockSpotlight(tile.dataset.id);
+  });
+
+  if (els.categoryBar) {
+    els.categoryBar.addEventListener('click', (e) => {
+      const btn = e.target.closest('.cat-pill');
+      if (!btn) return;
+      state.category = btn.dataset.cat || 'all';
+      els.categoryBar.querySelectorAll('.cat-pill').forEach((b) => b.classList.toggle('active', b === btn));
+      render();
+    });
+  }
+
   // Unified Long-Press (Phone/Touch) + Hold-OK (TV Enter) + Right-Click Quick Menu on App Tiles
   let quickMenuModalEl = null;
   let longPressTileTimer = null;
@@ -764,19 +858,26 @@
   }
 
   function closeOpenModals(fromPopState = false) {
-    if (quickMenuModalEl) quickMenuModalEl.hidden = true;
-    els.detailModal.hidden = true;
-    closeVideoModal();
-    els.lightboxModal.hidden = true;
-    els.legalModal.hidden = true;
+    const top = activeModalRoot();
+    if (!top) return;
+    if (quickMenuModalEl && top === quickMenuModalEl) {
+      quickMenuModalEl.hidden = true;
+    } else if (top === els.lightboxModal) {
+      els.lightboxModal.hidden = true;
+    } else if (top === els.videoModal) {
+      closeVideoModal();
+    } else if (top === els.detailModal) {
+      els.detailModal.hidden = true;
+    } else if (top === els.legalModal) {
+      els.legalModal.hidden = true;
+    }
     if (!fromPopState && modalHistoryDepth > 0) {
-      const steps = modalHistoryDepth;
-      modalHistoryDepth = 0;
-      try { history.go(-steps); } catch (_) {}
+      modalHistoryDepth = Math.max(0, modalHistoryDepth - 1);
+      try { history.back(); } catch (_) {}
     } else if (fromPopState && modalHistoryDepth > 0) {
       modalHistoryDepth = Math.max(0, modalHistoryDepth - 1);
     }
-    if (lastFocusBeforeModal && document.contains(lastFocusBeforeModal)) {
+    if (!activeModalRoot() && lastFocusBeforeModal && document.contains(lastFocusBeforeModal)) {
       const target = lastFocusBeforeModal;
       lastFocusBeforeModal = null;
       setTimeout(() => setTvFocus(target), 30);

@@ -172,12 +172,11 @@ html[data-theme="light"] .toast {
   color: #FFFFFF;
 }
 
-html[data-theme="light"] a:focus,
-html[data-theme="light"] button:focus,
-html[data-theme="light"] input:focus,
-html[data-theme="light"] [tabindex]:focus,
 html[data-theme="light"] a:focus-visible,
 html[data-theme="light"] button:focus-visible,
+html[data-theme="light"] input:focus-visible,
+html[data-theme="light"] summary:focus-visible,
+html[data-theme="light"] [tabindex]:focus-visible,
 html[data-theme="light"] .tv-focused {
   outline: 3px solid #0284C7 !important;
   box-shadow: 0 0 0 6px rgba(2, 132, 199, 0.25), 0 8px 20px rgba(15, 23, 42, 0.18) !important;
@@ -1315,13 +1314,12 @@ html, body {
   z-index: 90;
 }
 
-/* Unmistakable TV D-Pad & Keyboard Focus Ring */
-a:focus,
-button:focus,
-input:focus,
-[tabindex]:focus,
+/* Unmistakable TV D-Pad & Keyboard Focus Ring (:focus-visible avoids pointer click stickiness) */
 a:focus-visible,
 button:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible,
 .tv-focused {
   outline: 3px solid #00E5FF !important;
   outline-offset: 2px !important;
@@ -1330,7 +1328,7 @@ button:focus-visible,
   z-index: 5;
 }
 
-.app-card:has(a:focus, button:focus, .tv-focused) {
+.app-card:has(a:focus-visible, button:focus-visible, .tv-focused) {
   border-color: rgba(0, 229, 255, 0.55) !important;
   background: var(--card-hover);
 }
@@ -1770,4 +1768,79 @@ html[data-theme="light"] .dock-spotlight-art {
   background: linear-gradient(135deg, var(--emerald), var(--emerald-dark));
   color: #031B12;
   border-color: transparent;
+}
+
+.category-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.cat-pill {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.16s, border-color 0.16s, color 0.16s;
+}
+
+.cat-pill.active {
+  background: rgba(16, 185, 129, 0.18);
+  border-color: var(--emerald);
+  color: var(--emerald);
+}
+
+.summary-list {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: var(--text);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.detail-accordion {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+
+.detail-accordion summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--text);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.detail-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.detail-accordion summary::after {
+  content: '▾';
+  color: var(--emerald);
+  font-size: 1rem;
+  transition: transform 0.18s;
+}
+
+.detail-accordion[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.detail-accordion-body {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
