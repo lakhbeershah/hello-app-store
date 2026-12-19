@@ -1043,6 +1043,7 @@ html, body {
   border-radius: 20px;
   overflow: hidden;
   max-height: 90vh;
+  max-height: 90dvh;
   display: flex;
   flex-direction: column;
 }
@@ -1069,6 +1070,18 @@ html, body {
   display: flex;
   align-items: center;
   gap: 14px;
+  min-width: 0;
+  flex: 1;
+}
+
+.modal-app-head > div:last-child {
+  min-width: 0;
+}
+
+.modal-app-head h2,
+.modal-app-head p {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .pill-mini {
@@ -1160,8 +1173,17 @@ html, body {
 .shot-thumb img {
   width: 100%;
   height: 128px;
-  object-fit: cover;
+  object-fit: contain;
+  background: #070B12;
   display: block;
+}
+
+.shot-thumb.is-portrait {
+  width: 144px;
+}
+
+.shot-thumb.is-portrait img {
+  height: 213px;
 }
 
 .shot-thumb span {
@@ -1219,11 +1241,13 @@ html, body {
   display: flex;
   justify-content: center;
   max-height: 68vh;
+  max-height: 68dvh;
 }
 
 .video-stage video {
   max-width: 100%;
   max-height: 68vh;
+  max-height: 68dvh;
 }
 
 .video-footer {
@@ -1250,14 +1274,18 @@ html, body {
   position: relative;
   max-width: 92vw;
   max-height: 92vh;
+  max-height: 92dvh;
   text-align: center;
 }
 
 .lightbox-wrap img {
   max-width: 100%;
   max-height: 82vh;
+  max-height: 82dvh;
   border-radius: 14px;
   border: 1px solid var(--border-strong);
+  object-fit: contain;
+  background: #070B12;
 }
 
 .lightbox-close {
@@ -1458,27 +1486,36 @@ html[data-theme="light"] .layout-opt.active {
 
 .play-tile-art {
   width: 100%;
-  aspect-ratio: 16 / 9.4;
+  aspect-ratio: 16 / 11;
   border-radius: 13px;
   overflow: hidden;
   position: relative;
-  background: #0F172A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px 8px 8px;
+  background: radial-gradient(circle at 50% 58%, rgba(16, 185, 129, 0.16), #0F172A 80%);
+}
+
+html[data-theme="light"] .play-tile-art {
+  background: radial-gradient(circle at 50% 58%, rgba(4, 120, 87, 0.12), #E2E8F0 82%);
 }
 
 .play-tile-art img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  border-radius: 10px;
   display: block;
 }
 
 .play-tile-pill {
   position: absolute;
-  top: 8px;
-  right: 8px;
-  font-size: 0.68rem;
+  top: 6px;
+  right: 6px;
+  font-size: 0.63rem;
   font-weight: 800;
-  padding: 3px 9px;
+  padding: 2px 8px;
   border-radius: 999px;
   background: rgba(16, 185, 129, 0.92);
   color: #031B12;
@@ -1526,15 +1563,27 @@ html[data-theme="light"] .layout-opt.active {
   align-items: center;
   gap: 16px;
   flex: 1 1 320px;
+  min-width: 0;
+}
+
+.dock-spotlight-left > div {
+  min-width: 0;
 }
 
 .dock-spotlight-art {
-  width: 132px;
-  aspect-ratio: 16 / 9.5;
-  border-radius: 14px;
-  object-fit: cover;
+  width: 112px;
+  height: 112px;
+  aspect-ratio: 1 / 1;
+  padding: 6px;
+  border-radius: 16px;
+  object-fit: contain;
   flex-shrink: 0;
   border: 1px solid var(--border-strong);
+  background: radial-gradient(circle at 50% 45%, rgba(16, 185, 129, 0.18), #0F172A 82%);
+}
+
+html[data-theme="light"] .dock-spotlight-art {
+  background: radial-gradient(circle at 50% 45%, rgba(4, 120, 87, 0.12), #E2E8F0 82%);
 }
 
 .dock-strip-head {
@@ -1550,7 +1599,7 @@ html[data-theme="light"] .layout-opt.active {
 
 .dock-strip {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(144px, 1fr));
   gap: 12px;
 }
 
@@ -1563,6 +1612,7 @@ html[data-theme="light"] .layout-opt.active {
 .modal-backdrop.is-sheet .modal-card {
   max-width: 960px;
   max-height: 88vh;
+  max-height: 88dvh;
   border-radius: 24px 24px 0 0;
   border-top: 2px solid #00E5FF;
 }
@@ -1598,7 +1648,8 @@ html[data-theme="light"] .layout-opt.active {
     gap: 12px;
   }
   .dock-spotlight-art {
-    width: 88px;
+    width: 84px;
+    height: 84px;
   }
   .icon-btn {
     min-width: 40px;
@@ -1616,7 +1667,7 @@ html[data-theme="light"] .layout-opt.active {
 }
 
 @media (max-width: 400px) {
-  .wrap {
+  .container {
     padding-left: 12px;
     padding-right: 12px;
   }
@@ -1628,9 +1679,11 @@ html[data-theme="light"] .layout-opt.active {
     font-size: 0.7rem;
   }
   .icon-btn {
-    min-width: 36px;
-    min-height: 36px;
-    padding: 0 8px;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    padding: 0;
   }
 }
 
@@ -1642,12 +1695,14 @@ html[data-theme="light"] .layout-opt.active {
     padding: 12px 14px;
   }
   .dock-spotlight-art {
-    width: 86px;
+    width: 82px;
+    height: 82px;
   }
   .modal-backdrop {
     padding: 8px;
   }
   .modal-card {
+    max-height: 94vh;
     max-height: 94dvh;
     border-radius: 16px;
   }
@@ -1665,9 +1720,16 @@ html[data-theme="light"] .layout-opt.active {
 }
 
 @media (min-width: 1200px) {
-  .wrap {
+  .container {
     padding-left: 28px;
     padding-right: 28px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    padding-left: 48px;
+    padding-right: 48px;
   }
 }
 

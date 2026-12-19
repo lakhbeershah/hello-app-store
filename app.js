@@ -246,7 +246,7 @@
         <h3>Screenshots (Click to zoom)</h3>
         <div class="shots-row">
           ${app.screenshots.map((s) => `
-            <button type="button" class="shot-thumb" data-src="${esc(s.src)}" data-cap="${esc(s.caption)}">
+            <button type="button" class="shot-thumb${/dup-/i.test(s.src || '') ? ' is-portrait' : ''}" data-src="${esc(s.src)}" data-cap="${esc(s.caption)}">
               <img src="${esc(s.src)}" alt="${esc(s.caption)}" loading="lazy" />
               <span>${esc(s.caption)}</span>
             </button>
@@ -357,6 +357,16 @@
     }
 
     els.detailBody.querySelectorAll('.shot-thumb').forEach((btn) => {
+      const img = btn.querySelector('img');
+      if (img) {
+        const syncOrient = () => {
+          if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+            btn.classList.toggle('is-portrait', img.naturalHeight > img.naturalWidth);
+          }
+        };
+        if (img.complete) syncOrient();
+        else img.addEventListener('load', syncOrient, { once: true });
+      }
       btn.addEventListener('click', () => {
         els.lightboxImg.src = btn.dataset.src;
         els.lightboxCap.textContent = btn.dataset.cap || '';
