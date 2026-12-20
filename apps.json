@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-20T17:20:00+05:30",
+  "generatedAt": "2026-12-21T00:25:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -2077,23 +2077,24 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.20.23.30",
-        "versionCode": 612202330,
+        "version": "2026.12.20.23.55",
+        "versionCode": 612202355,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "4.09 MB",
-        "apkSha256": "DC8EFBCEBC0D53DD83D2D632FEB182C9C51A3F48AA9328C5B3947ABDD66AF8DA",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.23.30/HelloTube-2026.12.20.23.30.apk",
+        "apkSha256": "2B5A51B0DAF34A7C9EF380AE84A9F3E61F8E4A5EDA1FA0ECDE85DF376BEC48F9",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.23.55/HelloTube-2026.12.20.23.55.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "4.09 MB ad-free YouTube for Android TV (zero-shift pixel-locked Left Rail with sequential reveal, front-style large 16:9 Player Up Next, Music & Library shelves, instant Continue Watching focus & 1 GB TV optimization), Phone & Web.",
-        "about": "HelloTube replaces bloated 34 MB YouTube clients with a responsive 4.09 MB universal player tuned even for 1 GB RAM Android TVs: launches directly onto Continue Watching #1, keeps Left Rail icons locked in full-screen vertical alignment across collapsed and expanded states with sequential label animations, shows front-screen-sized 16:9 Player Up Next, Music & Library shelves on Down scroll, auto-switching Left Rail categories, Music across 5 genres, Live News + Open-Source Explainers, and full Playlists with Play All.",
+        "shortDesc": "4.09 MB ad-free YouTube for Android TV (always-Original audio default with per-video override, buttery-smooth D-Pad glide & synchronized card zoom, pixel-locked Left Rail, front-style Player shelves & 1 GB TV optimization), Phone & Web.",
+        "about": "HelloTube replaces bloated 34 MB YouTube clients with a responsive 4.09 MB universal player tuned even for 1 GB RAM Android TVs: always starts playback in the video's Original audio track while scoping manual Audio Track switches strictly per video, glides smoothly across Home shelves & Player discovery rows in a single synchronized motion with D-Pad focus scale, keeps Left Rail icons pixel-locked, shows front-style 16:9 Player Up Next, Music & Library shelves, and plays Playlists with Play All.",
         "summaryBullets": [
-          "Pixel-locked Left Rail animation: icons keep exact (X, Y) alignment spanning full height in both collapsed and expanded modes while labels reveal sequentially",
-          "Front-style large 16:9 video cards inside the TV Player Down tray (Up Next -> Related Music & Mixes -> Watch Later & Library) with peeking next-section headings",
-          "Startup focus lands directly on Continue Watching #1; straight vertical DPAD_DOWN across uniform shelves + full News/Music/Tech/Gaming/Movies/Sports/Subs/Library below Trending",
-          "Low-RAM TV engineered: bounded Coil cache + concurrent parser semaphore eliminates heap ANRs and keeps memory lean"
+          "Original-Audio-First Engine: auto-selects Original voice over auto-dubbed tracks by default (both InnerTube & DASH MPD) and scopes manual Audio Drawer overrides to the current video only, with a clean deduplicated track menu",
+          "Fluid 10-foot D-Pad Motion: synchronized focus-scale and smooth vertical/horizontal shelf glide (smoothFocusVerticalShelf + 270ms deceleration) plus crisp Search & Player entrance animations",
+          "Pixel-locked Left Rail animation & front-style large 16:9 TV Player Down shelves (Up Next -> Related Music & Mixes -> Watch Later & Library) with peeking next-section headings",
+          "Startup focus lands directly on Continue Watching #1 on 1 GB TVs with bounded Coil cache and concurrent parser semaphore"
         ],
         "changelog": [
+          "v2026.12.20.23.55: Fixed auto-dubbed English audio hijacking Hindi/regional videos by tagging Original tracks across InnerTube/NewPipe/DASH MPD (`role=main`), forcing ExoPlayer track preferences per video so manual Audio Track switches reset cleanly back to Original on the next video, deduplicating bitrate/DRC clutter in the Audio Track menu to one clean row per language, and replacing abrupt vertical D-Pad snapping with synchronized 270ms deceleration glide across TV Home, Playlists & Player shelves plus smooth Search/Player transitions.",
           "v2026.12.20.23.30: Locked every TV Left Navigation Rail icon (and brand Play badge) at fixed full-height X/Y coordinates across collapsed and expanded states so icons never bunch upward when browsing right, and added smooth sequential horizontal label reveal when pressing Left.",
           "v2026.12.20.22.45: Redesigned the TV Player Down-scroll discovery tray to use full front-screen-style 16:9 thumbnail cards (with duration badge, channel avatar, 2-line title & views below instead of small mini rows), added bottom peeking of the next section heading, and organized vertical Down navigation across Up Next, context-aware Music/Related Videos & Mixes, Watch Later, and Library shelves.",
           "v2026.12.20.22.00: Tuned for 1 GB Xiaomi TV & Phone — lands startup focus on Continue Watching #1; fixed sideways card height drift so DPAD_DOWN steps vertically shelf-by-shelf; expanded scrollable Home with News, Music, Tech, Gaming, Movies, Sports, Subscriptions & Library; converted Left Rail to non-relayout overlay fitting Settings cleanly on 720p TV with auto-switch on Up/Down and deterministic DPAD_RIGHT entry to Card #1; expanded Music into 5 shelves (Trending Hindi, Punjabi/Pop, Evergreen 70s-90s Old Songs, Sufi/Coke Studio, Jukebox/Lo-Fi); added Open-Source Explainers (Sarthak Goswami, Dhruv Rathee, Mohak Mangal, Nitish Rajput, Think School, The Lallantop, BBC Hindi, Firstpost, World Affairs) alongside 24x7 Live News; added full Playlists tab (YouTube account + curated Music/News/Tech + Local playlists) with Play All queue autoplay; eliminated cold-start WebView/heap ANRs and fixed Android 9 TV Back-key & empty-state focus.",
@@ -2106,6 +2107,18 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.20.23.55",
+          "versionCode": 612202355,
+          "releaseDate": "2026-12-21 00:25 IST",
+          "apkFileName": "HelloTube-2026.12.20.23.55.apk",
+          "apkSize": "4.09 MB",
+          "apkSha256": "2B5A51B0DAF34A7C9EF380AE84A9F3E61F8E4A5EDA1FA0ECDE85DF376BEC48F9",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.23.55/HelloTube-2026.12.20.23.55.apk",
+          "changes": [
+            "v2026.12.20.23.55: Original audio forced by default (beats auto-dubbed English tracks with per-video manual override reset & clean deduplicated Audio Track drawer) plus synchronized 270ms smooth D-Pad vertical & horizontal scroll glide and crisp Search/Player transitions."
+          ]
+        },
         {
           "version": "2026.12.20.23.30",
           "versionCode": 612202330,
