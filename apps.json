@@ -2077,23 +2077,24 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.20.22.00",
-        "versionCode": 612202200,
+        "version": "2026.12.20.22.45",
+        "versionCode": 612202245,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "4.07 MB",
-        "apkSha256": "FDFB8534B2AF1389A4AFE747D17EEFB03AB1B017624E72C323B6570F9DD49E06",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.22/HelloTube-2026.12.20.22.00.apk",
+        "apkSha256": "8161F93970F02D6B15B81E69CEE99A9164101B5E4FA77E6B082F76FEA510148F",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.22.45/HelloTube-2026.12.20.22.45.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "4.07 MB ad-free YouTube for Android TV (instant Continue Watching focus, auto-switching Left Rail, Playlists hub with Play All, multi-genre Music & Open-Source News), Phone & Web.",
-        "about": "HelloTube replaces bloated 34 MB YouTube clients with a responsive 4.07 MB universal player tuned even for 1 GB RAM Android TVs: launches directly onto Continue Watching #1, moves vertically shelf-by-shelf without sideways drift, expands a zero-relayout Left Rail that auto-switches sections on Up/Down and jumps cleanly to Video #1 on Right, explores Music (5 genres including Evergreen Old Hindi), Live News + Open-Source Explainers (Sarthak Goswami, Dhruv Rathee, Mohak Mangal, Nitish Rajput, The Lallantop, Firstpost), and full YouTube/Local Playlists with Play All autoplay.",
+        "shortDesc": "4.07 MB ad-free YouTube for Android TV (front-style large 16:9 Player Up Next, Music & Library discovery shelves, instant Continue Watching focus, Left Rail Playlists hub & 1 GB TV optimization), Phone & Web.",
+        "about": "HelloTube replaces bloated 34 MB YouTube clients with a responsive 4.07 MB universal player tuned even for 1 GB RAM Android TVs: launches directly onto Continue Watching #1, features front-screen-sized 16:9 Player Up Next, Music & Library shelves with peeking next-section headings when scrolling Down during playback, auto-switching Left Rail, Music across 5 genres, Live News + Open-Source Explainers, and full Playlists with Play All.",
         "summaryBullets": [
+          "Front-style large 16:9 video cards inside the TV Player Down tray (Up Next -> Related Music & Mixes -> Watch Later & Library) with peeking next-section headings",
           "Startup focus lands directly on Continue Watching #1; straight vertical DPAD_DOWN across uniform shelves + full News/Music/Tech/Gaming/Movies/Sports/Subs/Library below Trending",
           "Zero-relayout overlay Left Rail with auto-switch on Up/Down, deterministic Right entry to Video #1, dedicated Playlists tab + Play All detail queue",
-          "Multi-shelf Music (New Hindi, Punjabi/Pop, Evergreen Old Songs, Sufi/Coke Studio, Jukebox) + Live News & Open-Source Explainers",
-          "Low-RAM TV engineered: bounded Coil cache + concurrent parser semaphore eliminates heap ANRs and drops frame jank nearly 4x"
+          "Low-RAM TV engineered: bounded Coil cache + concurrent parser semaphore eliminates heap ANRs and keeps memory lean"
         ],
         "changelog": [
+          "v2026.12.20.22.45: Redesigned the TV Player Down-scroll discovery tray to use full front-screen-style 16:9 thumbnail cards (with duration badge, channel avatar, 2-line title & views below instead of small mini rows), added bottom peeking of the next section heading, and organized vertical Down navigation across Up Next, context-aware Music/Related Videos & Mixes, Watch Later, and Library shelves.",
           "v2026.12.20.22.00: Tuned for 1 GB Xiaomi TV & Phone — lands startup focus on Continue Watching #1; fixed sideways card height drift so DPAD_DOWN steps vertically shelf-by-shelf; expanded scrollable Home with News, Music, Tech, Gaming, Movies, Sports, Subscriptions & Library; converted Left Rail to non-relayout overlay fitting Settings cleanly on 720p TV with auto-switch on Up/Down and deterministic DPAD_RIGHT entry to Card #1; expanded Music into 5 shelves (Trending Hindi, Punjabi/Pop, Evergreen 70s-90s Old Songs, Sufi/Coke Studio, Jukebox/Lo-Fi); added Open-Source Explainers (Sarthak Goswami, Dhruv Rathee, Mohak Mangal, Nitish Rajput, Think School, The Lallantop, BBC Hindi, Firstpost, World Affairs) alongside 24x7 Live News; added full Playlists tab (YouTube account + curated Music/News/Tech + Local playlists) with Play All queue autoplay; eliminated cold-start WebView/heap ANRs and fixed Android 9 TV Back-key & empty-state focus.",
           "v2026.12.20.21.00: Unified all TV categories (Home, Shorts, News & Live, Music, Tech, Gaming, Movies, Sports, Subscriptions, Library & Settings) into the Left Navigation Rail removing the top category bar; sealed background Z-layer focus leaks and trapped `DPAD_UP` on Seekbar so TV selection never disappears; anchored initial focus on `Play/Pause` instead of `Auto`; trimmed & sorted TV player controls by utility (`Play/Pause`, `Auto`, `CC`, `Audio`, `Speed`, `Subscribe`, `Watch Later`, `Autoplay`, `Loop`) without Like/Dislike/Stats/Up Next clutter; fixed left-edge focus border cropping across `2160p 4K` & `Pause`; and redesigned Phone player with flush 16dp bottom seekbar, tap-video Play/Pause, unobstructed paused frames, right-thumb controls dock, long-press help tooltips, and live Player Settings toggles.",
           "v2026.12.20.20.00: Section-locked TV D-Pad rows with shelf focus memory, 3-stage Bezel Player, Phone Fullscreen Back-to-Portrait fix, and 2026 `lockupViewModel` Up Next parser.",
@@ -2104,6 +2105,18 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.20.22.45",
+          "versionCode": 612202245,
+          "releaseDate": "2026-12-20 23:10 IST",
+          "apkFileName": "HelloTube-2026.12.20.22.45.apk",
+          "apkSize": "4.07 MB",
+          "apkSha256": "8161F93970F02D6B15B81E69CEE99A9164101B5E4FA77E6B082F76FEA510148F",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.22.45/HelloTube-2026.12.20.22.45.apk",
+          "changes": [
+            "v2026.12.20.22.45: Redesigned TV Player Down discovery tray with front-style big 16:9 thumbnail + text cards, bottom section heading peek, and vertical Down navigation across Up Next, Music/Related Mixes, Watch Later, and Library shelves."
+          ]
+        },
         {
           "version": "2026.12.20.22.00",
           "versionCode": 612202200,
