@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-20T14:55:00+05:30",
+  "generatedAt": "2026-12-20T15:08:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -476,13 +476,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "2026.12.20.14.32",
-        "versionCode": 612201432,
+        "version": "2026.12.20.15.08",
+        "versionCode": 612201508,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.13 MB",
-        "apkSha256": "D71E7FB85983CC0802C578A43287AD6664911E58868E67E081B07D846E27EC81",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20/HelloTvLauncher-2026.12.20.14.32.apk",
+        "apkSha256": "FF77BFB96D519CD157FE2E9E3FCFD9E26B36907445FEB2BEB138A8FCD773D8DC",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20/HelloTvLauncher-2026.12.20.15.08.apk",
         "shortDesc": "Unified ~1.13 MB ad-free Android TV & Phone home launcher with All Device Folders toggle (excludes WhatsApp/apps), full offline Google Photos sync counts, distinct Compact/Standard/Spacious tiles, and ultra-slim 2-3px dock borders.",
         "about": "Hello TV Launcher replaces cluttered stock home screens on both Android Phones (Portrait 3/4-col & Landscape) and Android TVs (720p–4K) with a sleek ~1.13 MB photo-backdrop & dock experience. Supports toggling Google Photos Link sync and All Device Folders (Download, Pictures, DCIM, Documents, Share — strictly excluding WhatsApp, Telegram & app folders), accurate total photo counts, distinct Compact/Standard/Spacious tile sizing, and minimal 2-3px selector borders.",
         "summaryBullets": [
@@ -492,6 +492,7 @@
           "Smart 2-minute idle Screensaver tracked from last interaction, paused during video playback, with adaptive TV + Phone Control Center"
         ],
         "changelog": [
+          "v2026.12.20.15.08: Fixed PhotoSlider photo stretching during Home <-> Screensaver height transitions — photos now scale proportionally around screen center at their exact natural aspect ratio with seamless neighbor alignment and preserved Home dock height.",
           "v2026.12.20.14.32: Added All Device Folders ON/OFF toggle in Studio -> Photos (scans Download, Pictures, DCIM, Documents & Share while excluding WhatsApp/Telegram/app folders), raised Google Photos RPC pagination limit (150 pages) with batched manifest saves & exact combined photo counts, fixed Compact/Standard/Spacious tile separation, and slimmed excess black boundary above/below dock to ~2-3px around selector.",
           "v2026.12.19.22.19: Universal Android TV detection across all TV boxes/versions, reliable forced TV/IME keyboard trigger across Control Center & First-Run Setup dialogs, and adjustResize soft-input support.",
           "v2026.12.19.18.30: Added Bluetooth permission & SecurityException guards, stabilized Random photo order across reshuffles, and cleared region/location hardcoding defaults.",
@@ -516,6 +517,18 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.20.15.08",
+          "versionCode": 612201508,
+          "releaseDate": "2026-12-20 15:08 IST",
+          "apkFileName": "HelloTvLauncher-2026.12.20.15.08.apk",
+          "apkSize": "1.13 MB",
+          "apkSha256": "FF77BFB96D519CD157FE2E9E3FCFD9E26B36907445FEB2BEB138A8FCD773D8DC",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20/HelloTvLauncher-2026.12.20.15.08.apk",
+          "changes": [
+            "v2026.12.20.15.08: Fixed PhotoSlider photo stretching during Home <-> Screensaver transitions — images scale proportionally at their natural aspect ratio without gaps, overlaps, or black edge flash."
+          ]
+        },
         {
           "version": "2026.12.20.14.32",
           "versionCode": 612201432,
