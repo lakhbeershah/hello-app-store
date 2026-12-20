@@ -2051,20 +2051,20 @@
       ],
       "detailedFunctions": [
         {
-          "title": "Ultra-Compact 4.01 MB Size & Zero Ads",
-          "desc": "Replace heavy 34 MB clients with a blazing-fast 4.01 MB universal APK blocking pre-roll, mid-roll & feed ads with zero bloat."
+          "title": "Section-Locked YouTube TV D-Pad & 3-Stage Bezel Player",
+          "desc": "Rows never escape or reset to top when scrolling past the last item, Left Rail remembers your exact shelf, and pressing Back during playback leaves D-Pad Play/Pause & ±10s Seek active while hiding overlays. Press Down for a clean 28% bottom Up Next + Library tray keeping 70%+ playing video visible."
+        },
+        {
+          "title": "Ultra-Compact 4.03 MB Size & Zero Ads",
+          "desc": "Replace heavy 34 MB clients with a blazing-fast 4.03 MB universal APK blocking pre-roll, mid-roll & feed ads with zero bloat."
         },
         {
           "title": "100% YouTube + YTMorph UI for TV, Phone & Web",
-          "desc": "Seamless status-bar-safe Mobile portrait UI with bottom-sheet player settings, split Like/Dislike capsule, Swipe Brightness/Volume/Speed/Seek & Portrait Swipe-Up Fullscreen / Swipe-Down PiP gestures, plus TV D-pad + Mouse support."
+          "desc": "Seamless status-bar-safe Mobile portrait UI with bottom-sheet player settings, reliable Back from Fullscreen Landscape to Portrait, swipe gestures (Brightness, Volume, Speed, Seek, Swipe-Up Fullscreen & Swipe-Down PiP), plus silky D-Pad + Mouse TV support."
         },
         {
-          "title": "1-Tap Remove Shorts From Everywhere + No Sign-In Required",
-          "desc": "Toggle one switch to strip Shorts tabs, shelves, search & Up Next results everywhere. Watch History, Channel Avatars & Personalized Recommendations run locally on-device with optional TV Sign-In."
-        },
-        {
-          "title": "Instant HLS-First Startup + SponsorBlock + Auto Recovery",
-          "desc": "IPv4-first OkHttp + HLS-first adaptive streaming with 3-stage error recovery eliminates 10-20s load stalls and logged-in format errors, paired with SponsorBlock markers, Return YouTube Dislike & Background Play."
+          "title": "1-Tap Remove Shorts + Up Next lockupViewModel + Fast Startup",
+          "desc": "Parses modern YouTube lockupViewModel Up Next recommendations, loads streams via IPv4-first HLS/DASH with 3-tier recovery (~1.5s start), and includes SponsorBlock markers, Return YouTube Dislike, Background Play & optional TV Sign-In."
         }
       ],
       "reviews": [
@@ -2072,35 +2072,48 @@
           "author": "Hello TV Community",
           "stars": 5,
           "date": "Dec 2026",
-          "text": "Feels 100% like official YouTube / YTMorph on phone and Mi TV — loads in ~1.5s, swipe gestures for brightness/volume/speed/seek & PiP work smoothly, and Removes Shorts everywhere in 1 tap."
+          "text": "Feels like a true YouTube TV client: D-pad never jumps out of shelves, video overlays stay tucked in bezels without blocking center, Down brings up Up Next cleanly, and Mobile Back returns smoothly from Landscape to Portrait."
         }
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.20.18.30",
-        "versionCode": 612201830,
+        "version": "2026.12.20.20.00",
+        "versionCode": 612202000,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "4.01 MB",
-        "apkSha256": "0076078FA0C5E8AA687E33A9C99AFA55EECC4DC067545A34036FDF256BEA6F7F",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.18/HelloTube-2026.12.20.18.30.apk",
+        "apkSize": "4.03 MB",
+        "apkSha256": "623F07276A1D45A02CBE9E26ED6F4EA72495DB59E032F1086D9A59A002545B9F",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.20/HelloTube-2026.12.20.20.00.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "4.01 MB ad-free YouTube + YTMorph UI client for Android TV, Phone & Web with fast HLS playback, Swipe Gestures, PiP, Remove Shorts toggle, SponsorBlock & local recommendations.",
-        "about": "HelloTube replaces bloated 34 MB YouTube clients with a responsive 4.01 MB open-source player featuring 100% YouTube + YTMorph UI for TV (D-Pad + Mouse), Phone (Edge-to-Edge safe Portrait/Landscape Touch + Auto/Swipe PiP), and Web. Features instant HLS-first adaptive streaming with MPEG-DASH & progressive auto-recovery, full swipe gestures (left Brightness, right Volume, top Speed, bottom Seek, portrait Swipe-Up Fullscreen & Swipe-Down PiP), single-button 'Remove Shorts from everywhere', real channel avatars, SponsorBlock, Return YouTube Dislike, on-device personalized Home, and optional youtube.com/activate TV login.",
+        "shortDesc": "4.03 MB ad-free YouTube + YTMorph UI for Android TV (section-locked D-Pad, bezel player & bottom Up Next tray), Phone (Portrait/Landscape Back & PiP) & Web.",
+        "about": "HelloTube replaces bloated 34 MB YouTube clients with a responsive 4.03 MB universal player featuring genuine YouTube TV D-Pad engineering (strictly section-locked rows, shelf focus memory, silky cubic-bezier scrolling, and a 3-stage Bezel Player where Back keeps Play/Pause & Seek alive and Down opens an unobstructed bottom Up Next + Library tray), 100% YTMorph Phone Portrait/Landscape & PiP gestures, modern lockupViewModel related videos parser, single-button 'Remove Shorts from everywhere', SponsorBlock, Return YouTube Dislike, and local personalization.",
         "summaryBullets": [
-          "100% YouTube + YTMorph UI in a 4.01 MB APK with edge-to-edge safe Phone & TV layouts and crisp channel avatars",
-          "Fast ~1.5s startup (HLS-first + DASH + auto-recovery) eliminating logged-in 'No compatible media format' errors",
-          "Full player swipe gestures (Brightness, Volume, Top Speed, Bottom Seek, Swipe-Up Fullscreen, Swipe-Down/Home PiP)",
-          "Single-toggle 'Remove Shorts from everywhere', YTMorph Bottom Sheet player settings, SponsorBlock & RYD"
+          "True TV D-Pad architecture: row-locked Left/Right clamping, shelf focus restoration & single-step Settings switches",
+          "3-Stage TV Bezel Player: zero center overlay icons, Play/Pause & ±10s Seek active after Back, Down reveals ~28% bottom Up Next & Library tray",
+          "Seamless Phone Touch: safe Fullscreen Landscape detection, Back returns straight to Portrait Watch, seekbar drag & swipe PiP",
+          "Updated 2026 InnerTube lockupViewModel parser populating crisp Up Next recommendations & channel avatars"
         ],
         "changelog": [
-          "v2026.12.20.18.30: Fixed logged-in playback ('No compatible media format' eliminated via fast direct VisionOS/AndroidVR + HLS-first streaming with 3-tier recovery), cut load/buffering time to ~1.5s, fixed Phone status bar overlap & channel icon rendering, added continuous Picture-in-Picture (Home auto-PiP + Swipe Down), full YTMorph grouped Settings + ModalBottomSheet player menu + split Like/Dislike capsule, single-toggle 'Remove Shorts from everywhere', and fullscreen Left=Brightness / Right=Volume / Top=Speed / Bottom=Seek + portrait Swipe-Up Fullscreen gestures.",
-          "v2026.12.20.17.15: Initial HelloTube release — full TV + Phone + Web YouTube UI, NewPipe + BotGuard PoToken + TV OAuth cascade, SponsorBlock auto-skip, RYD dislikes, local personalization, Background Audio & Mi TV fast-start tuning."
+          "v2026.12.20.20.00: Complete YouTube TV & Mobile UX overhaul — strictly section-locked horizontal shelves & Settings rows (`TvLockedRow` clamping at ends with Left Rail focus memory), 3-Stage unobstructed TV Bezel Player (Stage 0 clean playback with active D-Pad Play/Pause & ±10s Seek after Back, Stage 1 slim top/bottom bezels with zero center clutter, Stage 2 bottom ~28% Up Next & Library tray hiding top bar), reliable Phone Fullscreen Landscape `Back` return to Portrait & seekbar scrub lock, TV orientation lock guard, plus live YouTube `lockupViewModel` Up Next parser.",
+          "v2026.12.20.18.30: Fixed logged-in playback via VisionOS/AndroidVR + HLS-first streaming, cut startup time to ~1.5s, fixed Phone status bar overlap & channel icons, continuous PiP, YTMorph Settings & swipe gestures.",
+          "v2026.12.20.17.15: Initial HelloTube release replacing SmartTube for Android TV, Mobile & Web."
         ]
       },
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.20.20.00",
+          "versionCode": 612202000,
+          "releaseDate": "2026-12-20 20:05 IST",
+          "apkFileName": "HelloTube-2026.12.20.20.00.apk",
+          "apkSize": "4.03 MB",
+          "apkSha256": "623F07276A1D45A02CBE9E26ED6F4EA72495DB59E032F1086D9A59A002545B9F",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.20/HelloTube-2026.12.20.20.00.apk",
+          "changes": [
+            "v2026.12.20.20.00: Section-locked TV D-Pad rows with shelf focus memory, 3-Stage Bezel Player (active keys after Back, 0 center clutter, Down reveals Up Next & Library tray with 70%+ open video), Phone Fullscreen Landscape Back-to-Portrait fix, single-focus Settings switches, and 2026 lockupViewModel Up Next recommendations parser."
+          ]
+        },
         {
           "version": "2026.12.20.18.30",
           "versionCode": 612201830,
