@@ -271,10 +271,14 @@
       <span>${esc(ed?.apkSize || '')}</span>
       <span>TV &amp; Phone</span>
     `;
+    const webAction = app.webAppUrl
+      ? `<a class="btn-secondary-dl tv-focusable" style="margin-left:10px;background:rgba(255,255,255,0.12);color:inherit;padding:11px 18px;border-radius:12px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;" href="${esc(app.webAppUrl)}" target="_blank" rel="noopener">🌐 Open Web App</a>`
+      : '';
     els.detailPrimaryActions.innerHTML = `
       <a class="btn-primary-dl tv-focusable" href="${esc(ed?.apkUrl || '#')}" download>
         <span>⬇ Download APK (${esc(ed?.apkSize || '')})</span>
       </a>
+      ${webAction}
     `;
     els.detailModal.dataset.openAppId = app.id;
 

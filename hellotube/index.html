@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HelloTube — Ad-Free YouTube for TV, Phone & Web</title>
+  <link rel="icon" type="image/png" href="../assets/icons/hello-tube.png" />
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --surface: #181818;
+      --elevated: #272727;
+      --text: #f1f1f1;
+      --muted: #aaaaaa;
+      --red: #ff0033;
+      --border: #2b2b2b;
+      --chip-active-bg: #f1f1f1;
+      --chip-active-fg: #0f0f0f;
+    }
+    body.light {
+      --bg: #ffffff;
+      --surface: #f6f6f6;
+      --elevated: #eeeeee;
+      --text: #0f0f0f;
+      --muted: #555555;
+      --border: #e2e2e2;
+      --chip-active-bg: #0f0f0f;
+      --chip-active-fg: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    button, input { font-family: inherit; }
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 12px;
+      padding: 10px 16px;
+    }
+    .logo { display: flex; align-items: center; gap: 8px; cursor: pointer; text-decoration: none; color: var(--text); flex-shrink: 0; }
+    .logo-badge {
+      width: 34px; height: 24px; border-radius: 7px; background: var(--red);
+      display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 13px;
+    }
+    .logo-text { font-weight: 800; font-size: 20px; letter-spacing: -0.5px; }
+    .logo-region { font-size: 10px; color: var(--muted); font-weight: 700; align-self: flex-start; }
+    .search-wrap { flex: 1; max-width: 620px; margin: 0 auto; position: relative; display: flex; gap: 6px; }
+    .search-input {
+      width: 100%; background: var(--surface); color: var(--text);
+      border: 1px solid var(--border); border-radius: 22px;
+      padding: 9px 16px; font-size: 14px; outline: none;
+    }
+    .search-input:focus { border-color: #3ea6ff; }
+    .btn {
+      background: var(--elevated); color: var(--text); border: 1px solid transparent;
+      border-radius: 20px; padding: 8px 14px; font-size: 13px; font-weight: 600;
+      cursor: pointer; white-space: nowrap; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn:focus-visible, .card:focus-visible, .nav-btn:focus-visible {
+      outline: 2.5px solid #ffffff; outline-offset: 2px;
+    }
+    .btn-red { background: var(--red); color: #fff; }
+    .suggest-box {
+      position: absolute; top: 44px; left: 0; right: 0; background: var(--surface);
+      border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: none; z-index: 40;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    }
+    .suggest-item {
+      padding: 10px 16px; cursor: pointer; font-size: 14px; display: flex; justify-content: space-between;
+    }
+    .suggest-item:hover { background: var(--elevated); }
+    .shell { display: flex; flex: 1; min-height: 0; }
+    aside {
+      width: 210px; border-right: 1px solid var(--border); padding: 12px 10px;
+      display: flex; flex-direction: column; gap: 4px; flex-shrink: 0;
+    }
+    .nav-btn {
+      background: transparent; color: var(--text); border: none; border-radius: 10px;
+      padding: 10px 12px; text-align: left; font-size: 14px; font-weight: 500;
+      cursor: pointer; display: flex; align-items: center; gap: 12px;
+    }
+    .nav-btn.active, .nav-btn:hover { background: var(--elevated); font-weight: 700; }
+    main { flex: 1; min-width: 0; padding: 12px 18px 80px; }
+    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 14px; scrollbar-width: none; }
+    .chip {
+      background: var(--elevated); color: var(--text); border: none; border-radius: 8px;
+      padding: 7px 14px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap;
+    }
+    .chip.active { background: var(--chip-active-bg); color: var(--chip-active-fg); }
+    .section-title { font-size: 18px; font-weight: 700; margin: 10px 0 12px; display: flex; align-items: center; gap: 8px; }
+    .section-sub { font-size: 12.5px; color: var(--muted); font-weight: 400; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 18px 16px;
+    }
+    .card { cursor: pointer; border-radius: 12px; transition: transform 0.14s ease; }
+    .card:hover { transform: translateY(-2px); }
+    .thumb-wrap {
+      position: relative; aspect-ratio: 16/9; border-radius: 12px; overflow: hidden; background: var(--elevated);
+    }
+    .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge {
+      position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.82); color: #fff;
+      font-size: 11px; font-weight: 700; padding: 2px 6px; border-radius: 5px;
+    }
+    .badge.live { background: #d50000; }
+    .progress-bar { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--red); }
+    .meta-row { display: flex; gap: 10px; margin-top: 10px; }
+    .avatar {
+      width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+      display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 14px;
+    }
+    .v-title { font-size: 14.5px; font-weight: 600; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .v-sub { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+    .player-stage {
+      display: none; flex-direction: column; gap: 14px; margin-bottom: 24px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px;
+    }
+    .player-stage.open { display: flex; }
+    .player-box { position: relative; width: 100%; aspect-ratio: 16/9; max-height: 70vh; background: #000; border-radius: 12px; overflow: hidden; }
+    .player-box iframe { width: 100%; height: 100%; border: 0; }
+    .player-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .sb-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .sb-tag { background: rgba(0,230,118,0.14); border: 1px solid #00e676; color: #00e676; font-size: 11.5px; font-weight: 600; border-radius: 16px; padding: 3px 10px; }
+    .bottom-nav { display: none; }
+    @media (max-width: 780px) {
+      aside { display: none; }
+      header { padding: 8px 10px; gap: 8px; }
+      .logo-text { font-size: 17px; }
+      main { padding: 10px 10px 76px; }
+      .grid { grid-template-columns: 1fr; gap: 16px; }
+      .bottom-nav {
+        position: fixed; bottom: 0; left: 0; right: 0; z-index: 35;
+        background: var(--bg); border-top: 1px solid var(--border);
+        display: flex; justify-content: space-around; padding: 8px 4px;
+      }
+      .bottom-nav button {
+        background: none; border: none; color: var(--muted); font-size: 11.5px; font-weight: 600;
+        display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer;
+      }
+      .bottom-nav button.active { color: var(--text); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#" onclick="showTab('home'); return false;">
+      <div class="logo-badge">▶</div>
+      <span class="logo-text">HelloTube</span>
+      <span class="logo-region">WEB</span>
+    </a>
+    <div class="search-wrap">
+      <input id="searchInput" class="search-input" type="search" placeholder="Search YouTube or paste URL..." autocomplete="off" />
+      <button class="btn btn-red" onclick="runSearch()">Search</button>
+      <div id="suggestBox" class="suggest-box"></div>
+    </div>
+    <button class="btn" id="themeBtn" onclick="toggleTheme()">Light</button>
+    <a class="btn" href="../index.html#hello-tube">Get APK</a>
+  </header>
+
+  <div class="shell">
+    <aside>
+      <button class="nav-btn active" data-tab="home" onclick="showTab('home')">🏠 Home</button>
+      <button class="nav-btn" data-tab="news" onclick="showTab('news')">📺 Live News</button>
+      <button class="nav-btn" data-tab="history" onclick="showTab('history')">🕒 Local History</button>
+      <button class="nav-btn" data-tab="saved" onclick="showTab('saved')">🔖 Watch Later</button>
+      <a class="nav-btn" style="text-decoration:none; margin-top:auto" href="../index.html#hello-tube">📲 Android TV & Phone APK</a>
+    </aside>
+
+    <main>
+      <div id="playerStage" class="player-stage">
+        <div class="player-box"><iframe id="ytFrame" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="player-meta">
+          <div>
+            <h2 id="pTitle" style="font-size:18px;font-weight:700;"></h2>
+            <div id="pChannel" style="font-size:13px;color:var(--muted);margin-top:3px;"></div>
+            <div id="pSponsor" class="sb-pills"></div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn" id="pSaveBtn" onclick="toggleCurrentSave()">Save</button>
+            <button class="btn" onclick="closePlayer()">Close</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chips" id="chipsBar"></div>
+      <div id="feedRoot"></div>
+    </main>
+  </div>
+
+  <nav class="bottom-nav">
+    <button class="active" data-tab="home" onclick="showTab('home')">🏠<span>Home</span></button>
+    <button data-tab="news" onclick="showTab('news')">📺<span>News</span></button>
+    <button data-tab="history" onclick="showTab('history')">🕒<span>History</span></button>
+    <button data-tab="saved" onclick="showTab('saved')">🔖<span>Saved</span></button>
+  </nav>
+
+  <script>
+    const CATS = ["All", "News & Live", "Music", "Tech", "Gaming", "Movies", "Education"];
+    const CURATED = [
+      { videoId: "Nq2wYlWFucg", title: "Aaj Tak LIVE TV: Breaking India & World Headlines", channelName: "Aaj Tak", isLive: true, category: "News & Live" },
+      { videoId: "nyd-xznCpJc", title: "ABP News LIVE: 24x7 Hindi News Coverage", channelName: "ABP News", isLive: true, category: "News & Live" },
+      { videoId: "WB-y7_ymPJ4", title: "NDTV India Live TV: Top National Bulletins", channelName: "NDTV India", isLive: true, category: "News & Live" },
+      { videoId: "5qap5aO4i9A", title: "lofi hip hop radio - beats to relax/study to", channelName: "Lofi Girl", isLive: true, category: "Music" },
+      { videoId: "86YLFOog4GM", title: "NASA Live: Official Stream of NASA TV & ISS", channelName: "NASA", isLive: true, category: "Education" },
+      { videoId: "aqz-KE-bpKQ", title: "Big Buck Bunny 60fps 4K Blender Open Movie", channelName: "Blender Foundation", isLive: false, duration: "10:34", category: "Movies" },
+      { videoId: "LXb3EKWsInQ", title: "COSTA RICA IN 4K 60fps HDR (Ultra HD)", channelName: "Jacob + Katie Schwarz", isLive: false, duration: "5:13", category: "Tech" },
+      { videoId: "linlz7-Pnvw", title: "Switzerland in 8K Ultra HD HDR", channelName: "8K World", isLive: false, duration: "4:16", category: "Tech" },
+      { videoId: "jNQXAC9IVRw", title: "Me at the zoo (YouTube Classic)", channelName: "jawed", isLive: false, duration: "0:19", category: "Education" }
+    ];
+
+    const storeKey = "hellotube_web_v1";
+    let state = JSON.parse(localStorage.getItem(storeKey) || '{"history":[],"saved":[],"searches":[],"theme":"dark"}');
+    if (state.theme === "light") document.body.classList.add("light");
+    let activeTab = "home";
+    let activeCat = "All";
+    let currentVideo = null;
+
+    function persist() { localStorage.setItem(storeKey, JSON.stringify(state)); }
+    function toggleTheme() {
+      document.body.classList.toggle("light");
+      state.theme = document.body.classList.contains("light") ? "light" : "dark";
+      document.getElementById("themeBtn").textContent = state.theme === "light" ? "Dark" : "Light";
+      persist();
+    }
+
+    function renderChips() {
+      const bar = document.getElementById("chipsBar");
+      bar.style.display = activeTab === "home" ? "flex" : "none";
+      bar.innerHTML = CATS.map(c => `<button class="chip ${c===activeCat?'active':''}" onclick="selectCat('${c}')">${c}</button>`).join("");
+    }
+    function selectCat(cat) { activeCat = cat; render(); }
+    function showTab(tab) {
+      activeTab = tab;
+      document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      render();
+    }
+
+    function extractVid(input) {
+      const m = input.match(/(?:v=|\/shorts\/|youtu\.be\/|\/live\/)([a-zA-Z0-9_-]{11})/);
+      if (m) return m[1];
+      if (/^[a-zA-Z0-9_-]{11}$/.test(input.trim())) return input.trim();
+      return null;
+    }
+
+    async function loadSponsorBlock(videoId) {
+      const box = document.getElementById("pSponsor");
+      box.innerHTML = "";
+      try {
+        const cats = encodeURIComponent(JSON.stringify(["sponsor","intro","outro","selfpromo"]));
+        const r = await fetch(`https://sponsor.ajay.app/api/skipSegments?videoID=${videoId}&categories=${cats}`);
+        if (!r.ok) return;
+        const segs = await r.json();
+        box.innerHTML = segs.slice(0, 5).map(s => `<span class="sb-tag">${s.category}: ${Math.round(s.segment[0])}s–${Math.round(s.segment[1])}s</span>`).join("");
+      } catch {}
+    }
+
+    function playVideo(v) {
+      currentVideo = v;
+      document.getElementById("playerStage").classList.add("open");
+      document.getElementById("ytFrame").src = `https://www.youtube-nocookie.com/embed/${v.videoId}?autoplay=1&rel=0`;
+      document.getElementById("pTitle").textContent = v.title;
+      document.getElementById("pChannel").textContent = v.channelName + " • Zero Google Sign-In Required";
+      document.getElementById("pSaveBtn").textContent = state.saved.some(x => x.videoId === v.videoId) ? "Saved" : "Save";
+      state.history = [v, ...state.history.filter(x => x.videoId !== v.videoId)].slice(0, 50);
+      persist();
+      loadSponsorBlock(v.videoId);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (activeTab === "history") render();
+    }
+
+    function runSearch(qOverride) {
+      const q = (qOverride || document.getElementById("searchInput").value).trim();
+      if (!q) return;
+      document.getElementById("suggestBox").style.display = "none";
+      const vid = extractVid(q);
+      if (vid) {
+        playVideo({ videoId: vid, title: "YouTube Video (" + vid + ")", channelName: "Direct Link", isLive: false });
+        return;
+      }
+      state.searches = [q, ...state.searches.filter(x => x.toLowerCase() !== q.toLowerCase())].slice(0, 15);
+      persist();
+      document.getElementById("playerStage").classList.add("open");
+      document.getElementById("ytFrame").src = `https://www.youtube-nocookie.com/embed?listType=search&list=${encodeURIComponent(q)}&autoplay=1`;
+      document.getElementById("pTitle").textContent = `Search Results Playlist: "${q}"`;
+      document.getElementById("pChannel").textContent = "HelloTube Instant Web Player • Zero Sign-In Needed";
+      document.getElementById("pSponsor").innerHTML = "";
+    }
+
+    function closePlayer() {
+      document.getElementById("ytFrame").src = "";
+      document.getElementById("playerStage").classList.remove("open");
+    }
+
+    function toggleCurrentSave() {
+      if (!currentVideo) return;
+      const idx = state.saved.findIndex(x => x.videoId === currentVideo.videoId);
+      if (idx >= 0) state.saved.splice(idx, 1);
+      else state.saved.unshift(currentVideo);
+      persist();
+      document.getElementById("pSaveBtn").textContent = idx >= 0 ? "Save" : "Saved";
+      if (activeTab === "saved") render();
+    }
+
+    function renderGrid(items, emptyMsg) {
+      if (!items.length) return `<p style="color:var(--muted);padding:24px 0;">${emptyMsg}</p>`;
+      return `<div class="grid">` + items.map((v, i) => `
+        <div class="card" tabindex="0" onclick='playById("${v.videoId}", "${encodeURIComponent(v.title)}", "${encodeURIComponent(v.channelName)}", ${!!v.isLive})' onkeydown="if(event.key==='Enter')this.click()">
+          <div class="thumb-wrap">
+            <img src="https://i.ytimg.com/vi/${v.videoId}/hqdefault.jpg" alt="" loading="lazy" />
+            <span class="badge ${v.isLive?'live':''}">${v.isLive?'● LIVE':(v.duration||'HD')}</span>
+          </div>
+          <div class="meta-row">
+            <div class="avatar" style="background:hsl(${(v.channelName||'H').charCodeAt(0)*27 % 360},65%,45%)">${(v.channelName||'H')[0]}</div>
+            <div>
+              <div class="v-title">${v.title}</div>
+              <div class="v-sub">${v.channelName}</div>
+            </div>
+          </div>
+        </div>
+      `).join("") + `</div>`;
+    }
+
+    function playById(id, tEnc, cEnc, isLive) {
+      playVideo({ videoId: id, title: decodeURIComponent(tEnc), channelName: decodeURIComponent(cEnc), isLive });
+    }
+
+    function render() {
+      renderChips();
+      const root = document.getElementById("feedRoot");
+      if (activeTab === "history") {
+        root.innerHTML = `<div class="section-title">Local Watch History <button class="btn" style="margin-left:auto" onclick="state.history=[];persist();render()">Clear</button></div>`
+          + renderGrid(state.history, "Nothing watched yet — your history is saved privately on this device.");
+      } else if (activeTab === "saved") {
+        root.innerHTML = `<div class="section-title">Watch Later</div>`
+          + renderGrid(state.saved, "Tap Save while watching any video to bookmark it locally.");
+      } else if (activeTab === "news") {
+        root.innerHTML = `<div class="section-title">Live TV News <span class="section-sub">24x7 Hindi & Global Streams</span></div>`
+          + renderGrid(CURATED.filter(v => v.category === "News & Live"), "");
+      } else {
+        let html = "";
+        if (activeCat === "All" && state.history.length) {
+          html += `<div class="section-title">Continue Watching <span class="section-sub">Local device history</span></div>`
+            + renderGrid(state.history.slice(0, 4), "");
+        }
+        const filtered = activeCat === "All" ? CURATED : CURATED.filter(v => v.category === activeCat);
+        html += `<div class="section-title">${activeCat === "All" ? "Live News & Featured 4K" : activeCat}</div>` + renderGrid(filtered, "No videos in this category.");
+        root.innerHTML = html;
+      }
+    }
+
+    // Live YouTube Suggest JSONP (zero CORS issues)
+    let sgTimer = null;
+    window.helloTubeSuggestCb = (data) => {
+      const list = (data && data[1]) ? data[1].map(x => x[0]).slice(0, 7) : [];
+      const box = document.getElementById("suggestBox");
+      if (!list.length) { box.style.display = "none"; return; }
+      box.innerHTML = list.map(q => `<div class="suggest-item" onclick='runSearch("${q.replace(/"/g,"")}")'><span>🔍 ${q}</span><span style="color:var(--muted)">Search</span></div>`).join("");
+      box.style.display = "block";
+    };
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      clearTimeout(sgTimer);
+      const val = e.target.value.trim();
+      if (val.length < 2) { document.getElementById("suggestBox").style.display = "none"; return; }
+      sgTimer = setTimeout(() => {
+        const s = document.createElement("script");
+        s.src = `https://suggestqueries.google.com/complete/search?client=youtube&ds=yt&q=${encodeURIComponent(val)}&callback=helloTubeSuggestCb`;
+        document.body.appendChild(s);
+        setTimeout(() => s.remove(), 2000);
+      }, 180);
+    });
+    document.getElementById("searchInput").addEventListener("keydown", (e) => { if (e.key === "Enter") runSearch(); });
+    document.addEventListener("click", (e) => { if (!e.target.closest(".search-wrap")) document.getElementById("suggestBox").style.display = "none"; });
+
+    render();
+  </script>
+</body>
+</html>
