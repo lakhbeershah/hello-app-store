@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-20T05:30:00+05:30",
+  "generatedAt": "2026-12-20T14:35:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -407,16 +407,16 @@
       ],
       "detailedFunctions": [
         {
-          "title": "Tiny Size & Zero Bloat (1.12 MB)",
+          "title": "Tiny Size & Zero Bloat (1.13 MB)",
           "desc": "Minimal, ad-free home screen tuned to run super smoothly even on 1 GB RAM TVs and phones."
         },
         {
-          "title": "Preloaded Wallpapers & Dimming",
-          "desc": "Ready built-in backgrounds plus customizable wallpaper dim and clean icon spacing."
+          "title": "All Device Folders & Google Photos Sync",
+          "desc": "Enable All Device Folders (Download, Pictures, DCIM, Documents, Share) excluding WhatsApp & app folders, alongside full multi-page Google Photos album sync & exact combined counts."
         },
         {
-          "title": "Photo Slideshow Screensaver",
-          "desc": "Turns your TV into a digital photo frame with Google Photos albums or local folders."
+          "title": "Distinct App Bar Sizes & Tight Border",
+          "desc": "True size separation across Compact, Standard & Spacious app bar tiles with a sleek 2-3px selector border instead of thick dark margins."
         },
         {
           "title": "Smart 2-Min Idle + Video Guard",
@@ -431,8 +431,8 @@
           "desc": "Control Center shows live Wi-Fi name, green remote dot, RAM Boost & Wi-Fi QR share."
         },
         {
-          "title": "Hello Studio 3-Tab Customizer",
-          "desc": "Customize App Bar size, XL mode, clock format, Screensaver preview & AdGuard DNS."
+          "title": "Hello Studio 4-Tab Customizer",
+          "desc": "Customize App Bar size, XL mode, clock format, Screensaver, Photos & AdGuard DNS."
         },
         {
           "title": "TV & Phone Ready + Hide Bloat",
@@ -455,22 +455,23 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "2026.12.19.22.19",
-        "versionCode": 612192219,
+        "version": "2026.12.20.14.32",
+        "versionCode": 612201432,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "1.12 MB",
-        "apkSha256": "5D4003D91F3D4A1AFA901DA0BD861F41971D740316A8A8866A2F9923C8B113A8",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTvLauncher-2026.12.19.22.19.apk",
-        "shortDesc": "Unified lightweight (~1.1 MB) ad-free Android TV & Phone home launcher with Portrait/Landscape responsive dock, Control Center live Wi-Fi & Remote status, 7-zone Screensaver, and on-demand Face AI.",
-        "about": "Hello TV Launcher replaces cluttered stock home screens on both Android Phones (Portrait 3/4-col & Landscape) and Android TVs (1080p) with a fast ~1.10 MB wallpaper-and-dock experience. Syncs with Hello App Store every 30 minutes, restores Control Center focus cleanly on Back, and offers Hold-OK / Long-Press tile actions.",
+        "apkSize": "1.13 MB",
+        "apkSha256": "D71E7FB85983CC0802C578A43287AD6664911E58868E67E081B07D846E27EC81",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20/HelloTvLauncher-2026.12.20.14.32.apk",
+        "shortDesc": "Unified ~1.13 MB ad-free Android TV & Phone home launcher with All Device Folders toggle (excludes WhatsApp/apps), full offline Google Photos sync counts, distinct Compact/Standard/Spacious tiles, and ultra-slim 2-3px dock borders.",
+        "about": "Hello TV Launcher replaces cluttered stock home screens on both Android Phones (Portrait 3/4-col & Landscape) and Android TVs (720p–4K) with a sleek ~1.13 MB photo-backdrop & dock experience. Supports toggling Google Photos Link sync and All Device Folders (Download, Pictures, DCIM, Documents, Share — strictly excluding WhatsApp, Telegram & app folders), accurate total photo counts, distinct Compact/Standard/Spacious tile sizing, and minimal 2-3px selector borders.",
         "summaryBullets": [
-          "Adaptive Phone Portrait (3/4-column App Dock, stacked Setup wizard, safe insets) + Phone Landscape + 1080p Android TV support",
-          "Live Control Center Quick Tiles showing actual connected Wi-Fi SSID (green icon) and Bluetooth Remote green connected dot, plus real editable Wi-Fi QR sharing",
-          "Reliable 1-level Back navigation in Hello Studio returning cleanly onto Hello Studio focus + Hold-OK / Long-Press App Tile context menus",
-          "Smart 2-minute idle Screensaver tracked from the last interaction across Home & Control Center and automatically paused during active media/video playback"
+          "All Device Folders ON/OFF toggle in Studio Photos — includes Download, Pictures, DCIM & Share folders while strictly excluding WhatsApp, Telegram & app folders",
+          "Exact offline Google Photos sync & combined count parity (up to 150-page RPC pagination, automatic retry, zero double-counting of Rotated/)",
+          "Distinct Compact (0.76x), Standard (1.00x) & Spacious (1.26x) App Bar sizing plus tight 2-3px dock black boundary around selector",
+          "Smart 2-minute idle Screensaver tracked from last interaction, paused during video playback, with adaptive TV + Phone Control Center"
         ],
         "changelog": [
+          "v2026.12.20.14.32: Added All Device Folders ON/OFF toggle in Studio -> Photos (scans Download, Pictures, DCIM, Documents & Share while excluding WhatsApp/Telegram/app folders), raised Google Photos RPC pagination limit (150 pages) with batched manifest saves & exact combined photo counts, fixed Compact/Standard/Spacious tile separation, and slimmed excess black boundary above/below dock to ~2-3px around selector.",
           "v2026.12.19.22.19: Universal Android TV detection across all TV boxes/versions, reliable forced TV/IME keyboard trigger across Control Center & First-Run Setup dialogs, and adjustResize soft-input support.",
           "v2026.12.19.18.30: Added Bluetooth permission & SecurityException guards, stabilized Random photo order across reshuffles, and cleared region/location hardcoding defaults.",
           "v2026.12.10.21.00: Unlocked Phone Portrait & Landscape across Home, First-Run Setup (stacked Portrait + scrollable Landscape cards) & Settings, added explicit Hold-OK / Long-Press parity on dock tiles, restored exact Control Center focus on Back from Hello Studio, and added safe cutout insets",
@@ -494,6 +495,18 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.20.14.32",
+          "versionCode": 612201432,
+          "releaseDate": "2026-12-20 14:35 IST",
+          "apkFileName": "HelloTvLauncher-2026.12.20.14.32.apk",
+          "apkSize": "1.13 MB",
+          "apkSha256": "D71E7FB85983CC0802C578A43287AD6664911E58868E67E081B07D846E27EC81",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20/HelloTvLauncher-2026.12.20.14.32.apk",
+          "changes": [
+            "v2026.12.20.14.32: All Device Folders ON/OFF toggle (Download/Pictures/DCIM/Share, excludes WhatsApp & app folders), 150-page Google Photos sync & combined photo counts, distinct Compact/Standard/Spacious tiles, and minimal 2-3px dock black border clearance."
+          ]
+        },
         {
           "version": "2026.12.19.22.19",
           "versionCode": 612192219,
