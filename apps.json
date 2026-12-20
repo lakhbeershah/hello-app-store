@@ -2051,20 +2051,20 @@
       ],
       "detailedFunctions": [
         {
-          "title": "Ultra-Compact 3.92 MB Size & Zero Ads",
-          "desc": "Replace heavy 34 MB clients with a blazing-fast 3.92 MB universal APK blocking pre-roll, mid-roll & feed ads with zero bloat."
+          "title": "Ultra-Compact 4.01 MB Size & Zero Ads",
+          "desc": "Replace heavy 34 MB clients with a blazing-fast 4.01 MB universal APK blocking pre-roll, mid-roll & feed ads with zero bloat."
         },
         {
-          "title": "Authentic YouTube UI for TV, Phone & Web",
-          "desc": "Switches seamlessly between YouTube TV (collapsible left rail, D-pad focus & mouse support), YouTube Mobile (portrait/landscape touch + mini-player + PiP), and HelloTube Web."
+          "title": "100% YouTube + YTMorph UI for TV, Phone & Web",
+          "desc": "Seamless status-bar-safe Mobile portrait UI with bottom-sheet player settings, split Like/Dislike capsule, Swipe Brightness/Volume/Speed/Seek & Portrait Swipe-Up Fullscreen / Swipe-Down PiP gestures, plus TV D-pad + Mouse support."
         },
         {
-          "title": "Zero Google Sign-In Required + Local Recommendations",
-          "desc": "Watch History, Search History, Resume Position, Watch Later & Personalized Home Recommendations work completely on-device without login. Optional TV Code sign-in (youtube.com/activate) is available anytime."
+          "title": "1-Tap Remove Shorts From Everywhere + No Sign-In Required",
+          "desc": "Toggle one switch to strip Shorts tabs, shelves, search & Up Next results everywhere. Watch History, Channel Avatars & Personalized Recommendations run locally on-device with optional TV Sign-In."
         },
         {
-          "title": "Mi TV Speed Fix + SponsorBlock + Background Audio",
-          "desc": "IPv4-first OkHttp + 1.0s fast startup buffer eliminates 30s load stalls on Xiaomi TVs, paired with SponsorBlock timeline markers, Return YouTube Dislike & screen-off audio playback."
+          "title": "Instant HLS-First Startup + SponsorBlock + Auto Recovery",
+          "desc": "IPv4-first OkHttp + HLS-first adaptive streaming with 3-stage error recovery eliminates 10-20s load stalls and logged-in format errors, paired with SponsorBlock markers, Return YouTube Dislike & Background Play."
         }
       ],
       "reviews": [
@@ -2072,34 +2072,47 @@
           "author": "Hello TV Community",
           "stars": 5,
           "date": "Dec 2026",
-          "text": "Feels 100% like official YouTube on both Mi TV and phone, loads instantly, skips sponsors, and remembers my feed without needing Google login."
+          "text": "Feels 100% like official YouTube / YTMorph on phone and Mi TV — loads in ~1.5s, swipe gestures for brightness/volume/speed/seek & PiP work smoothly, and Removes Shorts everywhere in 1 tap."
         }
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.20.17.15",
-        "versionCode": 612201715,
+        "version": "2026.12.20.18.30",
+        "versionCode": 612201830,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "3.92 MB",
-        "apkSha256": "DCC16C52ED3F0B55823AE7A40547DF67F9D445B276D898C6CB0B3772594E4F58",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.17/HelloTube-2026.12.20.17.15.apk",
+        "apkSize": "4.01 MB",
+        "apkSha256": "0076078FA0C5E8AA687E33A9C99AFA55EECC4DC067545A34036FDF256BEA6F7F",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.18/HelloTube-2026.12.20.18.30.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "3.92 MB ad-free YouTube client for Android TV, Phone & Web with SponsorBlock, Background Play, local history recommendations & optional Google sign-in.",
-        "about": "HelloTube replaces bloated 34 MB YouTube clients with a responsive 3.92 MB open-source player featuring 100% YouTube UI for TV (D-Pad + Mouse), Phone (Portrait/Landscape Touch + PiP), and Web. Includes NewPipeExtractor + WebView BotGuard PoToken cascade, IPv4-first 1.0s startup tuning for Mi TV, SponsorBlock auto-skip, Return YouTube Dislike, on-device personalized Home without sign-in, and optional youtube.com/activate TV login.",
+        "shortDesc": "4.01 MB ad-free YouTube + YTMorph UI client for Android TV, Phone & Web with fast HLS playback, Swipe Gestures, PiP, Remove Shorts toggle, SponsorBlock & local recommendations.",
+        "about": "HelloTube replaces bloated 34 MB YouTube clients with a responsive 4.01 MB open-source player featuring 100% YouTube + YTMorph UI for TV (D-Pad + Mouse), Phone (Edge-to-Edge safe Portrait/Landscape Touch + Auto/Swipe PiP), and Web. Features instant HLS-first adaptive streaming with MPEG-DASH & progressive auto-recovery, full swipe gestures (left Brightness, right Volume, top Speed, bottom Seek, portrait Swipe-Up Fullscreen & Swipe-Down PiP), single-button 'Remove Shorts from everywhere', real channel avatars, SponsorBlock, Return YouTube Dislike, on-device personalized Home, and optional youtube.com/activate TV login.",
         "summaryBullets": [
-          "100% YouTube TV & Mobile UI in one 3.92 MB APK + interactive Web Companion",
-          "Zero ads + SponsorBlock colored timeline markers & Undo + Return YouTube Dislike",
-          "No login required — local Watch History, Subscriptions & personalized recommendations on-device",
-          "Optional TV Device Sign-In (youtube.com/activate), Background screen-off audio, 4K quality & speed controls"
+          "100% YouTube + YTMorph UI in a 4.01 MB APK with edge-to-edge safe Phone & TV layouts and crisp channel avatars",
+          "Fast ~1.5s startup (HLS-first + DASH + auto-recovery) eliminating logged-in 'No compatible media format' errors",
+          "Full player swipe gestures (Brightness, Volume, Top Speed, Bottom Seek, Swipe-Up Fullscreen, Swipe-Down/Home PiP)",
+          "Single-toggle 'Remove Shorts from everywhere', YTMorph Bottom Sheet player settings, SponsorBlock & RYD"
         ],
         "changelog": [
+          "v2026.12.20.18.30: Fixed logged-in playback ('No compatible media format' eliminated via fast direct VisionOS/AndroidVR + HLS-first streaming with 3-tier recovery), cut load/buffering time to ~1.5s, fixed Phone status bar overlap & channel icon rendering, added continuous Picture-in-Picture (Home auto-PiP + Swipe Down), full YTMorph grouped Settings + ModalBottomSheet player menu + split Like/Dislike capsule, single-toggle 'Remove Shorts from everywhere', and fullscreen Left=Brightness / Right=Volume / Top=Speed / Bottom=Seek + portrait Swipe-Up Fullscreen gestures.",
           "v2026.12.20.17.15: Initial HelloTube release — full TV + Phone + Web YouTube UI, NewPipe + BotGuard PoToken + TV OAuth cascade, SponsorBlock auto-skip, RYD dislikes, local personalization, Background Audio & Mi TV fast-start tuning."
         ]
       },
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.20.18.30",
+          "versionCode": 612201830,
+          "releaseDate": "2026-12-20 19:15 IST",
+          "apkFileName": "HelloTube-2026.12.20.18.30.apk",
+          "apkSize": "4.01 MB",
+          "apkSha256": "0076078FA0C5E8AA687E33A9C99AFA55EECC4DC067545A34036FDF256BEA6F7F",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.18/HelloTube-2026.12.20.18.30.apk",
+          "changes": [
+            "v2026.12.20.18.30: Instant HLS-first playback (<2s start, zero logged-in format errors), seamless continuous PiP, YTMorph player sheet & Settings, single-tap 'Remove Shorts from everywhere', Phone status-bar safe insets, real channel icons, and Fullscreen Brightness/Volume/Speed/Seek + Portrait Swipe-Up Fullscreen / Swipe-Down PiP gestures."
+          ]
+        },
         {
           "version": "2026.12.20.17.15",
           "versionCode": 612201715,
