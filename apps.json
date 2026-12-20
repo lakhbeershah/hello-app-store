@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-20T14:35:00+05:30",
+  "generatedAt": "2026-12-20T14:55:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -41,7 +41,24 @@
       "iconType": "store",
       "githubRepo": "https://github.com/lakhbeershah/hello-app-store",
       "promoVideo": null,
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "screenshots/store-home.png",
+          "caption": "Minimal Play-Style TV Home with 1.20x Focused Card & Live Feature Showcase"
+        },
+        {
+          "src": "screenshots/store-dock.png",
+          "caption": "Smooth Horizontal App Dock with Dynamic Left/Right Scroll Chevrons"
+        },
+        {
+          "src": "screenshots/store-smarttube.png",
+          "caption": "Direct GitHub-Synced Releases (SmartTube) with SHA-256 Verification"
+        },
+        {
+          "src": "screenshots/store-settings.png",
+          "caption": "Automatic App Updates, 30-Min Background Sync & Theme Settings"
+        }
+      ],
       "permissions": [
         "INTERNET (Fetch live apps.json & GitHub Release APKs)",
         "REQUEST_INSTALL_PACKAGES (Install & update signed APKs via PackageInstaller)",
@@ -380,23 +397,27 @@
       "screenshots": [
         {
           "src": "screenshots/launcher-home.png",
-          "caption": "Clean Ad-Free TV Home & App Dock"
+          "caption": "Clean Ad-Free Home & Ultra-Slim 2-3px App Dock Border"
         },
         {
           "src": "screenshots/launcher-control.png",
-          "caption": "Translucent Control Center, Live RAM & Sleep Timer"
+          "caption": "Translucent Control Center, Live Ethernet/Remote Status & Sleep Timer"
         },
         {
           "src": "screenshots/launcher-studio-layout.png",
-          "caption": "Studio Tab 1: Tile Size, Corner Radius & Wallpaper Dim"
+          "caption": "Studio Tab 1 (Home): Distinct Compact/Standard/Spacious Bar & Rounding"
         },
         {
           "src": "screenshots/launcher-studio-clock.png",
-          "caption": "Studio Tab 2: Synced Clock, Sound Profile & AdGuard DNS"
+          "caption": "Studio Tab 2 (Screensaver): Idle Timeout, Dimming & Clock Style"
+        },
+        {
+          "src": "screenshots/launcher-studio-photos.png",
+          "caption": "Studio Tab 3 (Photos): Google Photos Link & All Device Folders (No WhatsApp)"
         },
         {
           "src": "screenshots/launcher-studio-perms.png",
-          "caption": "Studio Tab 3: Accessibility, Bluetooth & Default Home"
+          "caption": "Studio Tab 4 (System): Sound Profile, AdGuard DNS & Permissions"
         }
       ],
       "permissions": [
@@ -1330,7 +1351,11 @@
       "screenshots": [
         {
           "src": "screenshots/cabletv-live.png",
-          "caption": "Live Channel Guide, Quality Badge & Clock/Weather HUD"
+          "caption": "Live Channel Stream, Quality Badge & Translucent Clock/Weather HUD"
+        },
+        {
+          "src": "screenshots/cabletv-guide.png",
+          "caption": "Animated 3-Column Guide Drawer, Category Filter & Live Playing Indicator"
         }
       ],
       "permissions": [
