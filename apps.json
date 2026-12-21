@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-21T01:30:00+05:30",
+  "generatedAt": "2026-12-21T10:05:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -11,12 +11,13 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "2026.12.20.17.20",
-    "versionCode": 612201720,
-    "apkSize": "3.83 MB",
-    "apkSha256": "9EB2BA10AB63A17195A75ACC794FD0DDD9591803A50AA6B2E6D2902A6DCF8BC2",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.17/HelloAppStore-2026.12.20.17.20.apk",
+    "versionName": "2026.12.21.10.03",
+    "versionCode": 612211003,
+    "apkSize": "3.91 MB",
+    "apkSha256": "A258BE017A025FB59767EEF0C1FD230FE9786673799BBD1D9FA19C6B39DB42C7",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloAppStore-2026.12.21.10.03.apk",
     "changelog": [
+      "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
       "v2026.12.20.17.20: Added full native support, icon, package visibility & OTA update bridge for HelloTube (com.hello.tube), our lightweight ~3.92 MB ad-free YouTube app for TV, Mobile, and Web.",
       "v2026.12.20.05.30: TV focus polish — 1.20x zoom-in on selected app card, dynamic left/right scroll indicator chevrons (right-only at start, both when scrolled), passive non-selectable showcase card & brand header on TV, and 5-10% lower balanced vertical spacing.",
       "v2026.12.20.05.00: Android TV D-Pad & multi-resolution overhaul — compact corner-tucked header, jitter-free Left/Right horizontal rectangular app tiles without needing OK, balanced 1-screen feature showcase fitting 540p/720p/1080p/4K with zero bottom cropping, D-Pad Down reachability everywhere, and hidden arrow buttons on TV Photos & Lightbox.",
@@ -95,13 +96,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "2026.12.20.17.20",
-        "versionCode": 612201720,
+        "version": "2026.12.21.10.03",
+        "versionCode": 612211003,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "3.83 MB",
-        "apkSha256": "9EB2BA10AB63A17195A75ACC794FD0DDD9591803A50AA6B2E6D2902A6DCF8BC2",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.17/HelloAppStore-2026.12.20.17.20.apk",
+        "apkSize": "3.91 MB",
+        "apkSha256": "A258BE017A025FB59767EEF0C1FD230FE9786673799BBD1D9FA19C6B39DB42C7",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloAppStore-2026.12.21.10.03.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Minimal App Store for Android Phone & TV by Lakhbeer Shah — 1.20x zoomed TV tiles with scroll chevrons, passive lowered showcase, HelloTube support, and auto-updates.",
         "about": "Clean, fast app store for Android TV & Android Phones by Lakhbeer Shah. Zero ads, zero sign-in, buttery TV D-pad navigation with 1.20x zoomed wide rectangular app cards, dynamic scroll chevrons, 1-screen fit across 540p–4K TVs, instant HelloTube installation & OTA updates, swipe/D-pad photo lightbox, and automatic updates.",
@@ -112,6 +113,7 @@
           "Crisp Black/Cobalt Light Mode & Dark theme with automatic silent updates"
         ],
         "changelog": [
+          "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
           "v2026.12.20.17.20: Added full native support, icon & package visibility for HelloTube (com.hello.tube) across Android TV, Phone, and Web.",
           "v2026.12.20.05.30: Added 1.20x zoom-in on the focused TV app card, dynamic left/right scroll chevrons (right-only on first card, both when scrolled), non-focusable showcase card & brand header on TV, and balanced 5-10% lower vertical spacing utilizing screen height.",
           "v2026.12.20.05.00: Fixed Android TV D-pad responsiveness & eliminated jittery scale/snap scrolling, redesigned TV tiles into wide horizontal rectangular cards for 1-screen 540p/720p/1080p/4K fit with zero bottom clipping, tucked header cleanly into top corners, made TV Detail sections D-pad Down reachable, and removed redundant arrow buttons on TV Photos & Lightbox.",
@@ -126,6 +128,21 @@
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.21.10.03",
+          "versionCode": 612211003,
+          "releaseDate": "2026-12-21 10:05 IST",
+          "apkFileName": "HelloAppStore-2026.12.21.10.03.apk",
+          "apkSize": "3.91 MB",
+          "apkSha256": "A258BE017A025FB59767EEF0C1FD230FE9786673799BBD1D9FA19C6B39DB42C7",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloAppStore-2026.12.21.10.03.apk",
+          "changes": [
+            "Edge-to-edge Phone cutout strip showing live HH:mm + Battery % with transient status bar swipe reveal",
+            "Added 5% Android TV overscan safe insets (48dp H / 27dp V) and 540p verticalScroll safety",
+            "Made App Dock Left/Right scroll chevrons directly clickable and adaptive 2/3/4-col Phone/Tablet grid",
+            "Capped TopBar update pill width with single-line ellipsis and synced new Hello GameBox mascot icon (?v=612210954)"
+          ]
+        },
         {
           "version": "2026.12.20.17.20",
           "versionCode": 612201720,
@@ -490,13 +507,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvlauncher",
-        "version": "2026.12.20.17.25",
-        "versionCode": 612201725,
+        "version": "2026.12.21.02.48",
+        "versionCode": 612210248,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "1.13 MB",
-        "apkSha256": "7E59A6AFD0127CE3D76638DED44D1EA41083E72FDA7111EB806F6FD0AD13E30D",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.17/HelloTvLauncher-2026.12.20.17.25.apk",
+        "apkSize": "1.17 MB",
+        "apkSha256": "450D6E666AC48848AAF2D60490B117A909E8656B9C299C196226CE8FC42561FA",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTvLauncher-2026.12.21.02.48.apk",
         "shortDesc": "Unified ~1.13 MB ad-free Android TV & Phone home launcher with All Device Folders toggle (excludes WhatsApp/apps), full offline Google Photos sync counts, distinct Compact/Standard/Spacious tiles, and ultra-slim 2-3px dock borders.",
         "about": "Hello TV Launcher replaces cluttered stock home screens on both Android Phones (Portrait 3/4-col & Landscape) and Android TVs (720p–4K) with a sleek ~1.13 MB photo-backdrop & dock experience. Supports toggling Google Photos Link sync and All Device Folders (Download, Pictures, DCIM, Documents, Share — strictly excluding WhatsApp, Telegram & app folders), accurate total photo counts, distinct Compact/Standard/Spacious tile sizing, and minimal 2-3px selector borders.",
         "summaryBullets": [
@@ -506,6 +523,7 @@
           "Smart 2-minute idle Screensaver tracked from last interaction, paused during video playback, with adaptive TV + Phone Control Center"
         ],
         "changelog": [
+          "v2026.12.21.02.48: Fixed Hold-OK pill white-on-white focus contrast, restored exact Control Center Back-navigation focus target (e.g. HelloStudio), switched Phone Portrait Apps to multi-row GridLayoutManager, and added compact Phone cutout Time + Battery % HUD.",
           "v2026.12.20.17.25: Mapped TV dock & remote YouTube button directly to HelloTube (com.hello.tube) with package query visibility.",
           "v2026.12.20.15.08: Fixed PhotoSlider photo stretching during Home <-> Screensaver height transitions — photos now scale proportionally around screen center at their exact natural aspect ratio with seamless neighbor alignment and preserved Home dock height.",
           "v2026.12.20.14.32: Added All Device Folders ON/OFF toggle in Studio -> Photos (scans Download, Pictures, DCIM, Documents & Share while excluding WhatsApp/Telegram/app folders), raised Google Photos RPC pagination limit (150 pages) with batched manifest saves & exact combined photo counts, fixed Compact/Standard/Spacious tile separation, and slimmed excess black boundary above/below dock to ~2-3px around selector.",
@@ -532,6 +550,21 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.21.02.48",
+          "versionCode": 612210248,
+          "releaseDate": "2026-12-21 10:05 IST",
+          "apkFileName": "HelloTvLauncher-2026.12.21.02.48.apk",
+          "apkSize": "1.17 MB",
+          "apkSha256": "450D6E666AC48848AAF2D60490B117A909E8656B9C299C196226CE8FC42561FA",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTvLauncher-2026.12.21.02.48.apk",
+          "changes": [
+            "Fixed Hold-OK action pill white-on-white focus text contrast (pill_text.xml)",
+            "Preserved exact originating item focus when pressing Back inside Control Center & Screensaver panels",
+            "Upgraded Phone Portrait app browser to responsive vertical multi-row GridLayoutManager",
+            "Added Phone cutout edge-to-edge mode displaying compact Time + Battery % HUD"
+          ]
+        },
         {
           "version": "2026.12.20.17.25",
           "versionCode": 612201725,
@@ -926,13 +959,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvbrowser",
-        "version": "2026.12.19.22.16",
-        "versionCode": 612192216,
+        "version": "2026.12.21.02.55",
+        "versionCode": 612210255,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.30 MB",
-        "apkSha256": "57E48BF461A3EB6252A3EFD30F73DE4F15775FDC760533EBF120100548223BDD",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTvBrowser-2026.12.19.22.16.apk",
+        "apkSha256": "F124B3DB480F2D66194E1986CC1EDDEE12EBF182B1DC230B6A998D5A8C52C246",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTvBrowser-2026.12.21.02.55.apk",
         "shortDesc": "100% fullscreen TV & Phone browser with draggable Quick-Actions pill, Phone Long-Press / TV Hold-OK menus, 4-tier Brave-grade AdBlock, synced Private Vault & smooth D-Pad cursor.",
         "about": "Hello TV Browser (Open-Source Edition) delivers fast fullscreen browsing on Android Phones (Portrait & Landscape with safe cutout insets and a draggable floating Quick Actions pill) and Android TVs. Features Hello App Store on Speed Dial, built-in Downloads manager + Image Viewer, scrollable Quick Menu & PIN Vault dialogs, and 4-mode Brave-grade AdBlock.",
         "summaryBullets": [
@@ -942,6 +975,7 @@
           "100% fullscreen browsing, Red-bordered Incognito Private Home (5 pins & 4 tabs), 8 Home slots & Hold-OK / Long-Press parity"
         ],
         "changelog": [
+          "v2026.12.21.02.55: Obsidian Borderless UI with crisp focus rim across Speed Dial & Private bookmarks, updated header 'HELLO BROWSER', normal visible Phone status bar with 56dp bottom Chrome toolbar, monogram squircle favicons, and cleaner Phone menus hiding TV virtual mouse & Movie mode.",
           "v2026.12.19.22.16: Universal Android TV detection & forced IME keyboard trigger (WindowInsetsCompat.ime + SHOW_FORCED) across URL bar, Private Vault, Find-in-Page & web inputs + adjustResize/supports-screens.",
           "v2026.12.19.18.31: Encrypted Private Vault storage with AndroidKeyStore AES-GCM, isolated private_vault_downloads, final-hop Content-Disposition download naming, off-thread image decode, in-page modal Back priority, and Phone Touch Private Vault button.",
           "v2026.12.10.20.55: Full Phone Portrait & Landscape polish — dynamic Home Speed Dial & Search bar sizing, ScrollView-wrapped radial/settings/AdBlock/PIN dialogs, draggable floating ⚡ Quick Menu pill, WebView Long-Press link/media menu, explicit Hold-OK parity & clean short-Back closing order",
@@ -958,6 +992,21 @@
         "com.clean.browser"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.21.02.55",
+          "versionCode": 612210255,
+          "releaseDate": "2026-12-21 10:05 IST",
+          "apkFileName": "HelloTvBrowser-2026.12.21.02.55.apk",
+          "apkSize": "1.30 MB",
+          "apkSha256": "F124B3DB480F2D66194E1986CC1EDDEE12EBF182B1DC230B6A998D5A8C52C246",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTvBrowser-2026.12.21.02.55.apk",
+          "changes": [
+            "Adopted Obsidian Borderless cards with sharp rim-on-focus across Speed Dial and Private tiles",
+            "Kept normal readable Phone status bar and added 56dp bottom Chrome touch toolbar (phoneChromeBar)",
+            "Added monogram squircle tiles for Speed Dial & Private bookmarks + updated header branding",
+            "Hid TV-only virtual mouse and Movie mode clutter on Phone touchscreens"
+          ]
+        },
         {
           "version": "2026.12.19.22.16",
           "versionCode": 612192216,
@@ -1191,13 +1240,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvfilebox",
-        "version": "2026.12.19.22.17",
-        "versionCode": 612192217,
+        "version": "2026.12.21.02.58",
+        "versionCode": 612210258,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "3.62 MB",
-        "apkSha256": "5D2AB08825932346C9D930925CAE08C52F02D3F181856652F3C2F1A4FF39EBA0",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTvFileManager-2026.12.19.22.17.apk",
+        "apkSize": "3.63 MB",
+        "apkSha256": "54C4AB11E75E87CF44CC9FA76392396C380B581F0782DEEB71C091E845B6A510",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTvFileManager-2026.12.21.02.58.apk",
         "shortDesc": "3.61 MB Phone & Android TV file manager with live PDF/Office/image/APK thumbnails, silent word-highlighted PDF search, tv_screensaver_2 integration, PIN-locked vault, and built-in document viewer & editor.",
         "about": "HelloTvFileManager combines a fast Samsung My Files-inspired browser (Recent, Images, Videos, Audio, Documents, Downloads, Installation APKs, Favorites, PIN-Locked Folder, tv_screensaver_2 shortcut, clickable breadcrumbs, global recursive search, folder item counts + sizes, live PDF/Doc/Media/APK thumbnails, and compact contextual action menus) with a full built-in document viewer/editor for PDF (with word-level yellow/orange match highlighters and silent Next/Prev navigation), DOCX, XLSX, PPTX, CSV, TXT/Code, Images/HEIC, Video/Audio, and ZIP — built cleanly for Phone Portrait, Landscape & Android TV.",
         "summaryBullets": [
@@ -1207,6 +1256,7 @@
           "Full built-in multi-format Viewer & Editor (PDF, DOCX, XLSX, PPTX, CSV, Images/HEIC, Media, ZIP) with Reading Mode, Search & On-Device OCR in 3.61 MB"
         ],
         "changelog": [
+          "v2026.12.21.02.58: Eliminated legacy Holo theme in favor of crisp DeviceDefault Obsidian borderless cards, Phone cutout HUD (Time + Battery %), Explorer Grid <-> List toggle, 30-Day Recycle Bin safe restore/purge, custom Screensaver Folder picker, and 2-Way Wi-Fi Beam GET /download.",
           "v2026.12.19.22.17: Unified Android TV detection across MainActivity, Viewer & Transfer screens plus forced TV/Phone IME keyboard triggers across Global Search, Viewer Search & file dialogs.",
           "v2026.12.19.21.46: Persistent disk report cache for instant app startup without redundant rescans, parallel duplicate MD5/signature hashing, full category & breakdown eviction + OS MediaStore cleanup after deletes to eliminate 0 KB ghost APKs.",
           "v2026.12.19.18.32: Multi-sheet XLSX & multi-slide PPTX atomic save, streaming SAX sharedStrings reader, EXIF preservation on image edits, PDF search cancellation + rotation-aware annotations, Vault lock + PIN cooldown, constant-time HTTP share auth, and FileProvider path hardening.",
@@ -1224,6 +1274,21 @@
         "com.example.tvfilebox"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.21.02.58",
+          "versionCode": 612210258,
+          "releaseDate": "2026-12-21 10:05 IST",
+          "apkFileName": "HelloTvFileManager-2026.12.21.02.58.apk",
+          "apkSize": "3.63 MB",
+          "apkSha256": "54C4AB11E75E87CF44CC9FA76392396C380B581F0782DEEB71C091E845B6A510",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTvFileManager-2026.12.21.02.58.apk",
+          "changes": [
+            "Replaced legacy Theme.Holo with DeviceDefault dark Obsidian surface and subtle focus rim selectors",
+            "Added Explorer Grid <-> List view mode toggle and compact Phone cutout Time + Battery % header",
+            "Added 30-Day Recycle Bin safe delete, restore & auto-purge manager with unit test coverage",
+            "Added custom Screensaver Folder selector and 2-Way Wi-Fi Beam browser GET /download transfers"
+          ]
+        },
         {
           "version": "2026.12.19.22.17",
           "versionCode": 612192217,
@@ -1451,13 +1516,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tv",
-        "version": "2026.12.19.22.15",
-        "versionCode": 612192215,
+        "version": "2026.12.21.03.00",
+        "versionCode": 612210300,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.41 MB",
-        "apkSha256": "6B9C5F3314E5A96F18E5175870BBB5CBFE38ABF5B8C437DA724AA6F85398B46A",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.22.15.apk",
+        "apkSha256": "73F9745DD1415B4B3CBD5ACB84CF9525BDAA191F28B5B625BD6034597764B322",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTV-2026.12.21.03.00.apk",
         "shortDesc": "276-channel live IPTV TV & Phone player with GPU-animated swipe Guide Drawer, floating Touch Bar, Phone Long-Press / TV Hold-OK channel menus, & custom M3U support.",
         "about": "Hello IPTV (Open Source Edition, com.hello.tv) bundles the 276-channel live IPTV guide plus custom M3U playlist import, now enhanced with GPU translate3d swipe/slide Guide Drawer animation, interactive finger-drag drawer pull, proportional Phone HUD & Portrait stacked Preview panel, floating 6-button Touch Controls bar, Hold-OK / Long-Press Channel Action Modal, and clean Back hierarchy.",
         "summaryBullets": [
@@ -1467,6 +1532,7 @@
           "276 curated live IPTV channels ready immediately with clean Android TV D-Pad & Back navigation"
         ],
         "changelog": [
+          "v2026.12.21.03.00: Fixed Portrait Phone half-screen blank voids with a docked 16:9 player beneath 'Hello IPTV · LIVE' cutout HUD + Time/Battery%, inline playback touch controls, always-visible searchable channel guide deck beneath video, and preserved Landscape/TV fullscreen.",
           "v2026.12.19.22.15: Generic Android TV Native Live Search/M3U IME overlay + forced WindowInsetsCompat/SHOW_FORCED keyboard trigger + synthetic touch WebView fallback (works reliably across all Android TV versions/OEMs & Phone Portrait/Landscape resolutions).",
           "v2026.12.19.21.45: Removed center channel-list search box for an uncluttered full channel list; moved live keyboard search directly into Left Sidebar's Search row (auto-opens TV keyboard on click/OK) with punctuation-insensitive token & relevance matching ('India' matches 'All India', 'All-India', 'India 1').",
           "v2026.12.19.21.35: Seamless TV guide remote (only OK opens Guide; Left no longer triggers menu while watching), single orange focus highlight + animated live playing wave icon, edge-to-edge couch-readable left category sidebar with Search above Favorites & All Channels removed, and cleaner divider-free channel list starting directly at Ch 001 News.",
@@ -1485,6 +1551,21 @@
         "com.hinditv.live"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.21.03.00",
+          "versionCode": 612210300,
+          "releaseDate": "2026-12-21 10:05 IST",
+          "apkFileName": "HelloTV-2026.12.21.03.00.apk",
+          "apkSize": "3.41 MB",
+          "apkSha256": "73F9745DD1415B4B3CBD5ACB84CF9525BDAA191F28B5B625BD6034597764B322",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTV-2026.12.21.03.00.apk",
+          "changes": [
+            "Fixed Portrait Phone 45% black voids using docked 16:9 video above an always-visible searchable Guide deck",
+            "Added Phone cutout bar ('Hello IPTV · LIVE' + Time · Battery %) with transient system-bar reveal",
+            "Added docked inline Phone playback controls with 1-tap Fullscreen toggle while keeping TV & Landscape fullscreen",
+            "Added native getBatteryPercent() bridge and synced www/index.html cleanly across opensource and main flavor assets"
+          ]
+        },
         {
           "version": "2026.12.19.22.15",
           "versionCode": 612192215,
@@ -1685,13 +1766,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.gamebox",
-        "version": "2026.12.19.22.18",
-        "versionCode": 612192218,
+        "version": "2026.12.21.09.54",
+        "versionCode": 612210954,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "17.30 MB",
-        "apkSha256": "98B0AFD7D35E3F22156557779EB7DA31D3C3DFBA0FB6178A5787F805A1129618",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloGamebox-2026.12.19.22.18.apk",
+        "apkSize": "17.17 MB",
+        "apkSha256": "A66BE5E781AFB7D70FA777526E2C9F469E1E28B81AD75B8F13AFBAB781CEA4DF",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloGamebox-2026.12.21.09.54.apk",
         "shortDesc": "Open-source retro NES console APK for Android TV & Phone featuring standalone on-device Phone Touch Gamepad play, TV Wi-Fi controller, & Portrait/Landscape console library.",
         "about": "Hello Gamebox (Open-Source Edition, com.hello.gamebox) bundles classic NES titles and connects to the open-source ROM catalog right out of the box. Play directly on any Android Phone (Portrait & Landscape with a multi-touch ergonomic NES D-Pad + A/B/Select/Start deck) OR on Android TV with remote, USB/Bluetooth gamepads, and Wi-Fi Phone controller.",
         "summaryBullets": [
@@ -1701,6 +1782,7 @@
           "Dual P1/P2 USB/Bluetooth gamepad & Wi-Fi Phone Remote mode with clean Back disconnect"
         ],
         "changelog": [
+          "v2026.12.21.09.54: Brand-new Hello Mascot 'H' + retro gamepad icon & TV banner, Phone-first Portrait Game Library with cutout Time/Battery % HUD & [Play Local | TV Remote | Gamepad] switcher, clean readable ROM titles across TV & Phone, plus Pause Menu 'Send START (1P)', 'Send SELECT (1P)' and 3 Save Slots.",
           "v2026.12.19.22.18: Universal Android TV detection & forced IME keyboard helper across TV Console Search, Phone Gamepad Search, and TV Wi-Fi Remote keyboard bar.",
           "v2026.12.19.18.34: Synchronized JNI frame buffer mutex, atomic CRC32-verified Save States + SRAM persistence, 1P slot swap guard & local P1 merge fix, D-Pad Focus rings & Search Suggestions navigation, exact ROM byte verification, and Audio/Haptics toggles.",
           "v2026.12.10.21.15: Added Standalone 'Play on This Phone' mode with multi-touch Portrait/Landscape TouchNesPadView, Phone Portrait/Landscape responsive Console UI, Phone Long-Press / TV Hold-OK Game Context Menu (Play / Favorite / Details), safe cutout insets, and Phone Remote Back exit",
@@ -1716,6 +1798,21 @@
         "com.OmGamebox.remoteplay"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.21.09.54",
+          "versionCode": 612210954,
+          "releaseDate": "2026-12-21 10:05 IST",
+          "apkFileName": "HelloGamebox-2026.12.21.09.54.apk",
+          "apkSize": "17.17 MB",
+          "apkSha256": "A66BE5E781AFB7D70FA777526E2C9F469E1E28B81AD75B8F13AFBAB781CEA4DF",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloGamebox-2026.12.21.09.54.apk",
+          "changes": [
+            "Launched signature Hello 'H' Mascot + Gamepad app icon and matching Android TV Leanback banner",
+            "Opens Portrait Phone straight into Game Library with Phone cutout Time/Battery % HUD and mode switcher",
+            "Cleaned noisy filename ROM tags into crisp display titles across TV library, remote, and HUD",
+            "Added 'Send START (1P)', 'Send SELECT (1P)', and 3 independent Save Slots inside in-game Pause Menu"
+          ]
+        },
         {
           "version": "2026.12.19.22.18",
           "versionCode": 612192218,
@@ -1830,7 +1927,7 @@
       "legacyPlaystorePackageIds": [
         "com.OmGamebox.remoteplay"
       ],
-      "iconUrl": "assets/icons/hello-gamebox.png?v=61220"
+      "iconUrl": "assets/icons/hello-gamebox.png?v=612210954"
     },
     {
       "id": "hello-duplicate-remover",
@@ -1905,16 +2002,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.duplicateremover",
-        "version": "2026.12.19.22.21",
-        "versionCode": 612192221,
+        "version": "2026.12.21.09.58",
+        "versionCode": 612210958,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 17 (API 37)",
         "apkSize": "7.38 MB",
-        "apkSha256": "7C1F033EA2776FD723BBD8D1E17EF2D5B2D6463AF6690E33A59C2F3DCDDC27F8",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloDuplicateRemover-2026.12.19.22.21.apk",
-        "aabSize": "11.76 MB",
-        "aabSha256": "536F901EE4B3AE7E925EDB10C5BE4EBC0422338A87CC6BEE81BED31A9D09CC58",
-        "aabUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloDuplicateRemover-2026.12.19.22.21.aab",
+        "apkSha256": "4901BE552586A04CA08D1FCEE0C97B66626A78AA3520A9D4C80F0A911521A8B6",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloDuplicateRemover-2026.12.21.09.58.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "One-handed offline Duplicate Photo, Video & WhatsApp Cleaner for Phone & Android TV with hardware HEVC shrinker, D-Pad focus rings & compact Landscape dock.",
         "about": "Hello Duplicate File Remover scans your Android Phone or Android TV completely offline to clean exact and visually similar duplicate photos, videos, audio, and WhatsApp clutter with one-handed Portrait controls, a compact single-row Phone Landscape dock, Leanback TV banner + D-Pad focus rings, Coil video keyframe previews, an in-app media viewer, and hardware Media3 HEVC video shrinking.",
@@ -1925,6 +2019,7 @@
           "Fixed Media3 HEVC Video Shrinker accurately targets high-bitrate 4K & 1080p videos"
         ],
         "changelog": [
+          "v2026.12.21.09.58: Added Skip-Trash permanent delete warning confirmation, verifiable Cleanup History Trust Ledger, instant scan skeleton card eliminating startup blank void, Swipe Triage Undo button, Phone cutout Time + Battery % strip, and full D-Pad focus rings across Tools & WhatsApp screens.",
           "v2026.12.19.22.21: Universal Android TV detection across Leanback, TV UiMode, and non-touch AOSP TV boxes for automatic 5% overscan & Cyan D-Pad focus rings.",
           "v2026.12.19.21.47: Persistent JSON summary cache for instant startup, parallel app-cache/similar-photo/similar-video/HEVC analysis pipelines + 8x parallel Smart Clean batching, and disk + MediaStore ghost-row purge eliminating 0 KB deleted APK/media entries.",
           "v2026.12.19.18.36: Fixed /Android/media WhatsApp deep-scan, Room DB & history sync after Android 11+ system consent, safe Replace Original OFF default + OOM/IS_PENDING guards, LSH/Camera Original KeepScore precision, confirmation for large/permanent swipes, and unified TV focus rings.",
@@ -1940,6 +2035,21 @@
       ],
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.21.09.58",
+          "versionCode": 612210958,
+          "releaseDate": "2026-12-21 10:05 IST",
+          "apkFileName": "HelloDuplicateRemover-2026.12.21.09.58.apk",
+          "apkSize": "7.38 MB",
+          "apkSha256": "4901BE552586A04CA08D1FCEE0C97B66626A78AA3520A9D4C80F0A911521A8B6",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloDuplicateRemover-2026.12.21.09.58.apk",
+          "changes": [
+            "Added explicit Permanent Delete confirmation dialog when bypassing Trash + Cleanup History Trust Ledger",
+            "Added instant ScanSkeletonHeroCard so dashboard never displays a blank empty void on launch",
+            "Added 1-tap Undo support in Swipe Triage and D-Pad focus rings across Tools, WhatsApp & Media Viewer",
+            "Added Phone edge-to-edge shortEdges cutout header showing compact Time + Battery % pill"
+          ]
+        },
         {
           "version": "2026.12.19.22.21",
           "versionCode": 612192221,
@@ -2078,13 +2188,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.21.01.00",
-        "versionCode": 612210100,
+        "version": "2026.12.21.02.37",
+        "versionCode": 612210237,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "4.14 MB",
-        "apkSha256": "44BEDD22219E5D700EC35BF4D090C896302101D41F8D87F7B9D65DD57498AA18",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.01.00/HelloTube-2026.12.21.01.00.apk",
+        "apkSha256": "1B4769DDDC21054E7C003A4C510794AFBF10282B47713D7AAE907EE41594D96A",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTube-2026.12.21.02.37.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "4.14 MB ad-free YouTube for Android TV & Phone — 8x faster buttery TV scroll & GPU Left Rail, seamless in-call video playback, tearing-free speed/audio switch, Phone Swipe-Down Mini-Player, 1-tap Chrome Sign-In, DJ / Party Mode, Play Queue & direct OTA updates.",
         "about": "HelloTube replaces bloated YouTube clients with a 4.14 MB ad-free player engineered for 1 GB Android TVs and Phones: silky D-Pad vertical scrolling & GPU Left Rail, permissionless voice/video-call coexistence, split avc1/av01 DASH & seamless audio switching, Phone Swipe-Down Mini-Player + 1-tap Chrome Sign-In, full DJ / Party Mode with Lounge + Play Queue + LoudnessEnhancer, and in-app APK updates.",
@@ -2095,6 +2205,7 @@
           "Phone Portrait Swipe-Down Mini-Player (including over Search), Mini-Player Fullscreen Restore, 1-Tap Chrome Sign-In & Direct In-App APK OTA Installer"
         ],
         "changelog": [
+          "v2026.12.21.02.37: Edge-to-edge Phone cutout strip positioning 'HelloTube [IN]' top-left & compact Time · Battery % top-right beside swipeable category chips with pinned right Search + Settings, seamless fullscreen player status-bar hiding, and full verified unit suite.",
           "v2026.12.21.01.00: Major smoothness, call-coexistence & DJ Party Mode release — eliminated Android TV vertical D-Pad scroll stalls (P95: 200ms -> 23ms, P99: 300ms -> 32ms) and Left Rail lag (P90: 200ms -> 13ms) via idle shelf warming, lazy focus animators, clip-layer removal & isolated 4Hz seekbar/stats leaves; enabled uninterrupted video playback during active voice & video calls (0 extra permissions) with 720p call-safe cap; fixed speed/audio-switch video tearing by separating avc1/av01 DASH AdaptationSets, fixing MergingMediaSource + in-place DASH audio selection & throttling speed writes; added Phone Portrait Swipe-Down Mini-Player (also over Search) + Fullscreen Mini-Player restore + 1-tap Copy & Open in Chrome TV Sign-In; added DJ / Party Mode (Hindi Hooklines, Punjabi Bass, Haryanvi & Desi, Retro Remix, EDM & Club) with Start Party Mix, Play Queue drawer, Play Next / Add to Queue menus, Party Ambient Lounge & LoudnessEnhancer; and added direct in-app FileProvider OTA APK updates.",
           "v2026.12.20.23.55: Fixed auto-dubbed English audio hijacking Hindi/regional videos by tagging Original tracks across InnerTube/NewPipe/DASH MPD (`role=main`), forcing ExoPlayer track preferences per video so manual Audio Track switches reset cleanly back to Original on the next video, deduplicating bitrate/DRC clutter in the Audio Track menu to one clean row per language, and replacing abrupt vertical D-Pad snapping with synchronized 270ms deceleration glide across TV Home, Playlists & Player shelves plus smooth Search/Player transitions.",
           "v2026.12.20.23.30: Locked every TV Left Navigation Rail icon (and brand Play badge) at fixed full-height X/Y coordinates across collapsed and expanded states so icons never bunch upward when browsing right, and added smooth sequential horizontal label reveal when pressing Left.",
@@ -2109,6 +2220,21 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.21.02.37",
+          "versionCode": 612210237,
+          "releaseDate": "2026-12-21 10:05 IST",
+          "apkFileName": "HelloTube-2026.12.21.02.37.apk",
+          "apkSize": "4.14 MB",
+          "apkSha256": "1B4769DDDC21054E7C003A4C510794AFBF10282B47713D7AAE907EE41594D96A",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.10.05/HelloTube-2026.12.21.02.37.apk",
+          "changes": [
+            "Edge-to-edge Phone home cutout strip with HelloTube [IN] top-left and compact Time · Battery % top-right",
+            "Swipeable category chips directly beneath cutout with right-pinned Search & Settings buttons",
+            "Restored immersive fullscreen cutout bar hiding during video playback and swipe transient reveal",
+            "Full HelloTubeCoreUnitTest & Kotlin unit test suite passing"
+          ]
+        },
         {
           "version": "2026.12.21.01.00",
           "versionCode": 612210100,

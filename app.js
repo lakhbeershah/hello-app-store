@@ -79,8 +79,9 @@
     'hello-tv-browser': 'assets/icons/hello-tv-browser.png?v=61272',
     'hello-tv-file-manager': 'assets/icons/hello-file-manager.png?v=61272',
     'hello-tv': 'assets/icons/hello-tv.png?v=61272',
-    'hello-gamebox': 'assets/icons/hello-gamebox.png?v=61220',
-    'hello-duplicate-remover': 'assets/icons/hello-duplicate-remover.png?v=612101535',
+    'hello-gamebox': 'assets/icons/hello-gamebox.png?v=61221',
+    'hello-duplicate-remover': 'assets/icons/hello-duplicate-remover.png?v=61221',
+    'hello-tube': 'assets/icons/hello-tube.png?v=61221',
     'smarttube': 'assets/icons/smarttube.png?v=3299',
   };
 
