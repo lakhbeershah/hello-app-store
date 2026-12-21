@@ -773,12 +773,17 @@ html[data-theme="light"] .modal-backdrop { background: rgba(15, 23, 42, 0.56); }
   font-size: 0.86rem;
   color: var(--text-muted);
   display: flex;
-  gap: 8px;
+  align-items: flex-start;
+  gap: 10px;
 }
 .summary-list li::before {
-  content: "✓";
-  color: var(--accent);
-  font-weight: 800;
+  content: "";
+  width: 6px;
+  height: 6px;
+  min-width: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 8px;
 }
 
 .history-details summary {

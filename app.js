@@ -85,6 +85,20 @@
     'smarttube': 'assets/icons/smarttube.png?v=3299',
   };
 
+  function svgIcon(pathD, size = 14, fill = 'currentColor', stroke = false) {
+    return stroke
+      ? `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="${fill}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;" aria-hidden="true">${pathD}</svg>`
+      : `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="${fill}" style="vertical-align:-2px;" aria-hidden="true">${pathD}</svg>`;
+  }
+  const ICO_STAR = svgIcon('<path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>', 13);
+  const ICO_DL = svgIcon('<path d="M5 20h14v-2H5v2zm7-18v10.17l3.59-3.58L17 10l-5 5-5-5 1.41-1.41L11 12.17V2h1z"/>', 15);
+  const ICO_WEB = svgIcon('<circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18"/>', 15, 'currentColor', true);
+  const ICO_PLAY = svgIcon('<path d="M8 5v14l11-7z"/>', 14);
+  const ICO_PREV = svgIcon('<path d="M15 18l-6-6 6-6"/>', 16, 'currentColor', true);
+  const ICO_NEXT = svgIcon('<path d="M9 18l6-6-6-6"/>', 16, 'currentColor', true);
+  const ICO_CHEV_DOWN = svgIcon('<path d="M6 9l6 6 6-6"/>', 14, 'currentColor', true);
+  const ICO_CHECK = svgIcon('<path d="M20 6L9 17l-5-5"/>', 14, 'currentColor', true);
+
   function appIconUrl(app) {
     return app?.iconUrl || APP_ICONS[app?.id] || '';
   }
@@ -183,7 +197,7 @@
             ${iconSrc ? `<img src="${esc(iconSrc)}" alt="${esc(app.name)}" loading="lazy" />` : ''}
           </div>
           <h2 class="tile-name">${esc(app.name)}</h2>
-          <div class="tile-meta-mini">★ ${esc(app.rating || '4.9')} · ${esc(ed?.apkSize || '')}</div>
+          <div class="tile-meta-mini">${ICO_STAR} ${esc(app.rating || '4.9')} · ${esc(ed?.apkSize || '')}</div>
         </button>
       `;
     }).join('');
@@ -268,16 +282,16 @@
     els.detailSub.innerHTML = `
       <span class="latest-pill">Latest v${esc(ed?.version || '')}</span>
       <span>${esc(app.category)}</span>
-      <span>★ ${esc(app.rating || '4.9')}</span>
+      <span>${ICO_STAR} ${esc(app.rating || '4.9')}</span>
       <span>${esc(ed?.apkSize || '')}</span>
       <span>TV &amp; Phone</span>
     `;
     const webAction = app.webAppUrl
-      ? `<a class="btn-secondary-dl tv-focusable" style="margin-left:10px;background:rgba(255,255,255,0.12);color:inherit;padding:11px 18px;border-radius:12px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;" href="${esc(app.webAppUrl)}" target="_blank" rel="noopener">🌐 Open Web App</a>`
+      ? `<a class="btn-secondary-dl tv-focusable" style="margin-left:10px;background:var(--surface-elev);color:var(--text);padding:11px 18px;border-radius:12px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;gap:6px;" href="${esc(app.webAppUrl)}" target="_blank" rel="noopener">${ICO_WEB}<span>Open Web App</span></a>`
       : '';
     els.detailPrimaryActions.innerHTML = `
       <a class="btn-primary-dl tv-focusable" href="${esc(ed?.apkUrl || '#')}" download>
-        <span>⬇ Download APK (${esc(ed?.apkSize || '')})</span>
+        <span style="display:inline-flex;align-items:center;gap:6px;">${ICO_DL}<span>Download APK (${esc(ed?.apkSize || '')})</span></span>
       </a>
       ${webAction}
     `;
@@ -290,8 +304,8 @@
         <div class="detail-section-head">
           <h3>${mediaHeading}</h3>
           <div class="scroll-arrows">
-            <button type="button" class="mini-arrow tv-focusable" id="mediaScrollLeft" aria-label="Scroll left">◀</button>
-            <button type="button" class="mini-arrow tv-focusable" id="mediaScrollRight" aria-label="Scroll right">▶</button>
+            <button type="button" class="mini-arrow tv-focusable" id="mediaScrollLeft" aria-label="Scroll left">${ICO_PREV}</button>
+            <button type="button" class="mini-arrow tv-focusable" id="mediaScrollRight" aria-label="Scroll right">${ICO_NEXT}</button>
           </div>
         </div>
         <div class="shots-row" id="detailShotsRow">
@@ -299,8 +313,8 @@
             if (m.kind === 'video') {
               return `
                 <button type="button" class="shot-thumb tv-focusable" data-media-idx="${idx}">
-                  <span class="video-dur-pill">▶ ${esc(m.duration)}</span>
-                  <span class="video-play-badge">▶</span>
+                  <span class="video-dur-pill">${ICO_PLAY} ${esc(m.duration)}</span>
+                  <span class="video-play-badge">${ICO_PLAY}</span>
                   <img src="${esc(m.posterUrl)}" alt="${esc(m.caption)}" loading="lazy" />
                   <span>${esc(m.caption)}</span>
                 </button>
@@ -333,7 +347,7 @@
               <h3 style="margin-bottom:4px;">What's New · v${esc(ed?.version || '')}</h3>
               ${latestNotes.map((n) => `<div style="font-size:0.84rem;color:var(--text-muted);">• ${esc(n)}</div>`).join('')}
             </div>
-            ${vHist.length ? `<span style="font-size:0.78rem;color:var(--accent);font-weight:800;white-space:nowrap;">History (${vHist.length}) ▾</span>` : ''}
+            ${vHist.length ? `<span style="font-size:0.78rem;color:var(--accent);font-weight:800;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;">History (${vHist.length}) ${ICO_CHEV_DOWN}</span>` : ''}
           </summary>
           ${vHist.length ? `
             <div class="history-list">
@@ -357,7 +371,7 @@
       <div class="detail-section">
         <div class="detail-section-head">
           <h3>About this app</h3>
-          <span style="font-size:0.76rem;color:var(--accent);font-weight:800;">${app.upstreamGithub?.repo ? '✓ GitHub Release · Verified' : '✓ Verified Safe'}</span>
+          <span style="font-size:0.76rem;color:var(--accent);font-weight:800;display:inline-flex;align-items:center;gap:4px;">${ICO_CHECK} ${app.upstreamGithub?.repo ? 'GitHub Release · Verified' : 'Verified Safe'}</span>
         </div>
         <p style="margin:0;color:var(--text-muted);font-size:0.88rem;">${esc(ed?.about || ed?.shortDesc || '')}</p>
         ${summaryBulletsHtml}
