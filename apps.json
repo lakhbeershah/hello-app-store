@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-24T17:05:00+05:30",
+  "generatedAt": "2026-12-24T19:21:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -489,8 +489,8 @@
           "desc": "Scores Color Harmony, Formality, Silhouette, Pattern Balance, and Novelty so every Refresh suggests stylish wearable outfits instead of random clashes."
         },
         {
-          "title": "Dual Studio Lookbook & Cutout Flat-Lay",
-          "desc": "View clean generated garment illustrations tinted to your exact fabric hex colors, or switch in 1 tap to real background-removed cutouts."
+          "title": "600x720 Studio Image Synthesis & Cutout Flat-Lay",
+          "desc": "Generates realistic 600x720 studio garment photos complete with fabric grain, cloth folds, washed denim details, and proportionally preserved chest text/graphics alongside real cutouts."
         },
         {
           "title": "100% Free, Offline-First PWA & Android App",
@@ -507,29 +507,44 @@
       ],
       "opensource": {
         "packageId": "com.hello.wardrobe",
-        "version": "2026.12.24.16.50",
-        "versionCode": 612241650,
+        "version": "2026.12.24.19.20",
+        "versionCode": 612241920,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "3.82 MB",
-        "apkSha256": "27D0EB87AED46CAF02C97AFD5D4A82CACA73B1FE5CA888D34E85EAFBCD4ABD9F",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.16.50/HelloWardrobe-2026.12.24.16.50.apk",
+        "apkSize": "4.15 MB",
+        "apkSha256": "BAAC394AFCAD3EBFACD6844493D1917A7D173876EC4A4638CD354C6ABD38762D",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.20/HelloWardrobe-2026.12.24.19.20.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "Free AI Wardrobe Organizer & Exact-Color Outfit Studio for Android & Web PWA — bulk upload clothes, lock exact colors, and tap Refresh for stylish daily combos.",
-        "about": "Hello Wardrobe organizes your shirts, t-shirts, jeans, lowers, shorts, sneakers, chappals, and earrings completely on-device with zero fees. AI strips backgrounds, classifies every piece, extracts exact CIELAB hex colors, and generates stylish outfits via Studio Lookbook illustrations or Cutout Flat-Lay boards.",
+        "shortDesc": "Free AI Wardrobe Organizer & Exact-Color Outfit Studio for Android & Web PWA — bulk upload HEIC/JPG clothes, generate realistic 600x720 studio looks, and match clash-free daily outfits.",
+        "about": "Hello Wardrobe organizes your shirts, t-shirts, jeans, lowers, shorts, sneakers, chappals, and earrings completely on-device with zero pre-loaded demo clutter or fees. AI strips messy backgrounds, auto-rotates sideways garments upright, extracts exact CIELAB hex colors + proportional chest prints, synthesizes realistic 600x720 studio apparel photos, and enforces strict color-harmony blocking so only clean, flattering combos are suggested.",
         "summaryBullets": [
-          "Bulk upload 1-50 photos at once with automatic categorization and 1-tap swatch correction",
-          "Exact CIELAB color lock + Tap-on-Photo Eyedropper so outfit previews match your true garment shades",
-          "Smart Stylist Refresh engine with Lock/Pin slots, Vibe filters, Laundry toggle & New-Item matching",
-          "Works both as an Android APK and live installable Web PWA with Hinglish/English toggle & ZIP backup"
+          "Bulk upload 1-50 HEIC, JPG, WebP, or PNG photos with auto-upright rotation and 1-tap category chips",
+          "Generates realistic 600x720 studio garment photos preserving exact fabric shades and proportional chest text/graphics",
+          "Smart Stylist Refresh engine blocks color clashes (like brown + pink) and requires >=75% score to suggest outfits",
+          "100% clean empty start (zero demo clothes), works as Android APK & offline Web PWA with ZIP backup"
         ],
         "changelog": [
+          "v2026.12.24.19.20: Added realistic 600x720 studio garment photo synthesis (woven cotton/denim texture, cloth folds, interior neck/waist depth & proportional chest print scaling), native browser HEIC decoding + auto-upright rotation, smoky slate-indigo denim calibration, drawstring athletic shorts geometry recognition, strict color-clash blocking (hiding low-scoring/clashing combos), and completely clean empty closet startup (removed all pre-loaded demo clothes).",
           "v2026.12.24.16.50: Initial release of Hello Wardrobe for Android & Web PWA — local background segmentation, CIELAB exact-color lock, parametric exact-hex Studio Lookbook + Cutout Flat-Lay toggle, Smart Stylist scoring engine, Lock/Pin slots, Hinglish/English UI, and ZIP backup."
         ]
       },
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.24.19.20",
+          "versionCode": 612241920,
+          "releaseDate": "2026-12-24 19:21 IST",
+          "apkFileName": "HelloWardrobe-2026.12.24.19.20.apk",
+          "apkSize": "4.15 MB",
+          "apkSha256": "BAAC394AFCAD3EBFACD6844493D1917A7D173876EC4A4638CD354C6ABD38762D",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.20/HelloWardrobe-2026.12.24.19.20.apk",
+          "changes": [
+            "Realistic 600x720 studio product photo generation with true fabric drape, washed denim finish, athletic shorts styling, and exact proportional chest prints",
+            "Browser HEIC photo decoding + automatic upright garment rotation + dark-hem GrabCut protection",
+            "Removed all pre-loaded demo items and enforced strict color-clash blocking with No Strong Color Match state"
+          ]
+        },
         {
           "version": "2026.12.24.16.50",
           "versionCode": 612241650,
