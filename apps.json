@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-21T21:30:29+05:30",
+  "generatedAt": "2026-12-24T17:05:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -11,12 +11,13 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "2026.12.21.18.05",
-    "versionCode": 612211805,
-    "apkSize": "3.96 MB",
-    "apkSha256": "33EC08C8C5D7B3E39262FB27B5A929B1D34FD023C53F31223151DC4F3EDAE164",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.21.30/HelloAppStore-2026.12.21.18.05.apk",
+    "versionName": "2026.12.24.16.50",
+    "versionCode": 612241650,
+    "apkSize": "4.04 MB",
+    "apkSha256": "CBAB8C6732DAA5AFE3C48B2AA549E2ECB35D042B2F7D97E18998A488598DA4AA",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.16.50/HelloAppStore-2026.12.24.16.50.apk",
     "changelog": [
+      "v2026.12.24.16.50: Added native Hello Wardrobe (com.hello.wardrobe) detection, package queries, icon fallback & catalog support.",
       "v2026.12.21.18.05: Material 3 dynamic tonal Store & Website redesign — follows system Light/Dark on Phone (while locking Dark on TV), Compose Material3 tokens & vector badges, inline SVG Storefront web icons, and balanced narrow-phone TopBar spacing.",
       "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
       "v2026.12.20.17.20: Added full native support, icon, package visibility & OTA update bridge for HelloTube (com.hello.tube), our lightweight ~3.92 MB ad-free YouTube app for TV, Mobile, and Web.",
@@ -97,13 +98,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "2026.12.21.18.05",
-        "versionCode": 612211805,
+        "version": "2026.12.24.16.50",
+        "versionCode": 612241650,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "3.96 MB",
-        "apkSha256": "33EC08C8C5D7B3E39262FB27B5A929B1D34FD023C53F31223151DC4F3EDAE164",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.21.30/HelloAppStore-2026.12.21.18.05.apk",
+        "apkSize": "4.04 MB",
+        "apkSha256": "CBAB8C6732DAA5AFE3C48B2AA549E2ECB35D042B2F7D97E18998A488598DA4AA",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.16.50/HelloAppStore-2026.12.24.16.50.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Minimal App Store for Android Phone & TV by Lakhbeer Shah — 1.20x zoomed TV tiles with scroll chevrons, passive lowered showcase, HelloTube support, and auto-updates.",
         "about": "Clean, fast app store for Android TV & Android Phones by Lakhbeer Shah. Zero ads, zero sign-in, buttery TV D-pad navigation with 1.20x zoomed wide rectangular app cards, dynamic scroll chevrons, 1-screen fit across 540p–4K TVs, instant HelloTube installation & OTA updates, swipe/D-pad photo lightbox, and automatic updates.",
@@ -114,6 +115,7 @@
           "Crisp Black/Cobalt Light Mode & Dark theme with automatic silent updates"
         ],
         "changelog": [
+          "v2026.12.24.16.50: Added native Hello Wardrobe (com.hello.wardrobe) detection, package queries, icon fallback & catalog support.",
           "v2026.12.21.18.05: Material 3 dynamic tonal Store & Website redesign — follows system Light/Dark on Phone (while locking Dark on TV), Compose Material3 tokens & vector badges, inline SVG Storefront web icons, and balanced narrow-phone TopBar spacing.",
           "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
           "v2026.12.20.17.20: Added full native support, icon & package visibility for HelloTube (com.hello.tube) across Android TV, Phone, and Web.",
@@ -130,6 +132,19 @@
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.24.16.50",
+          "versionCode": 612241650,
+          "releaseDate": "2026-12-24 17:05 IST",
+          "apkFileName": "HelloAppStore-2026.12.24.16.50.apk",
+          "apkSize": "4.04 MB",
+          "apkSha256": "CBAB8C6732DAA5AFE3C48B2AA549E2ECB35D042B2F7D97E18998A488598DA4AA",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.16.50/HelloAppStore-2026.12.24.16.50.apk",
+          "changes": [
+            "Added Hello Wardrobe (com.hello.wardrobe) package visibility, adaptive card icon, and live update tracking",
+            "Supports both Android APK install and Web PWA catalog launching"
+          ]
+        },
         {
           "version": "2026.12.21.18.05",
           "versionCode": 612211805,
@@ -432,6 +447,102 @@
       ],
       "dualEditionButtons": false,
       "iconUrl": "assets/icons/hello-app-store.png?v=61272"
+    },
+    {
+      "id": "hello-wardrobe",
+      "name": "Hello Wardrobe",
+      "category": "Lifestyle · AI Outfit Studio",
+      "rating": "5.0",
+      "gradStart": "#0B57D0",
+      "gradEnd": "#062E6F",
+      "iconType": "wardrobe",
+      "iconUrl": "assets/icons/hello-wardrobe.png?v=612241650",
+      "githubRepo": null,
+      "webAppUrl": "hellowardrobe/index.html",
+      "promoVideo": null,
+      "screenshots": [
+        {
+          "src": "screenshots/wardrobe-studio.png",
+          "caption": "Exact-Color Outfit Studio with Match Score, Lock Slots & Vibe Filters"
+        },
+        {
+          "src": "screenshots/wardrobe-closet.png",
+          "caption": "Auto-Categorized Closet with Locked Hex Swatches & Laundry Toggle"
+        },
+        {
+          "src": "screenshots/wardrobe-add.png",
+          "caption": "Bulk Photo Upload (1-50 Items) with Local AI & Color Extraction"
+        }
+      ],
+      "permissions": [
+        "LOCAL STORAGE / INDEXEDDB (Private on-device wardrobe photos & outfits)",
+        "CAMERA / PHOTO PICKER (Add 1-50 shirts, jeans, lowers, shorts, shoes & earrings)",
+        "INTERNET (Optional in-browser CLIP Vision download or BYOK Gemini boost)"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "Auto-Categorization & Exact Color Lock",
+          "desc": "Strips messy backgrounds locally and uses CIELAB K-Means + geometry/vision AI to lock exact garment hex colors and classify shirts, jeans, lowers, shorts, shoes, chappals, and earrings."
+        },
+        {
+          "title": "Smart Non-Random Outfit Refresh",
+          "desc": "Scores Color Harmony, Formality, Silhouette, Pattern Balance, and Novelty so every Refresh suggests stylish wearable outfits instead of random clashes."
+        },
+        {
+          "title": "Dual Studio Lookbook & Cutout Flat-Lay",
+          "desc": "View clean generated garment illustrations tinted to your exact fabric hex colors, or switch in 1 tap to real background-removed cutouts."
+        },
+        {
+          "title": "100% Free, Offline-First PWA & Android App",
+          "desc": "Zero subscriptions or mandatory cloud accounts — includes Lock/Pin items, Newly Added priority matching, Laundry toggles, Hinglish/English labels, and ZIP backup."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "Hello Studio Community",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "Bulk uploaded 30 shirts and jeans in minutes, and Refresh gives spot-on combinations with exact fabric colors."
+        }
+      ],
+      "opensource": {
+        "packageId": "com.hello.wardrobe",
+        "version": "2026.12.24.16.50",
+        "versionCode": 612241650,
+        "minSdk": "Android 8.0+",
+        "targetSdk": "Android 15",
+        "apkSize": "3.82 MB",
+        "apkSha256": "27D0EB87AED46CAF02C97AFD5D4A82CACA73B1FE5CA888D34E85EAFBCD4ABD9F",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.16.50/HelloWardrobe-2026.12.24.16.50.apk",
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
+        "shortDesc": "Free AI Wardrobe Organizer & Exact-Color Outfit Studio for Android & Web PWA — bulk upload clothes, lock exact colors, and tap Refresh for stylish daily combos.",
+        "about": "Hello Wardrobe organizes your shirts, t-shirts, jeans, lowers, shorts, sneakers, chappals, and earrings completely on-device with zero fees. AI strips backgrounds, classifies every piece, extracts exact CIELAB hex colors, and generates stylish outfits via Studio Lookbook illustrations or Cutout Flat-Lay boards.",
+        "summaryBullets": [
+          "Bulk upload 1-50 photos at once with automatic categorization and 1-tap swatch correction",
+          "Exact CIELAB color lock + Tap-on-Photo Eyedropper so outfit previews match your true garment shades",
+          "Smart Stylist Refresh engine with Lock/Pin slots, Vibe filters, Laundry toggle & New-Item matching",
+          "Works both as an Android APK and live installable Web PWA with Hinglish/English toggle & ZIP backup"
+        ],
+        "changelog": [
+          "v2026.12.24.16.50: Initial release of Hello Wardrobe for Android & Web PWA — local background segmentation, CIELAB exact-color lock, parametric exact-hex Studio Lookbook + Cutout Flat-Lay toggle, Smart Stylist scoring engine, Lock/Pin slots, Hinglish/English UI, and ZIP backup."
+        ]
+      },
+      "playstore": null,
+      "dualEditionButtons": false,
+      "versionHistory": [
+        {
+          "version": "2026.12.24.16.50",
+          "versionCode": 612241650,
+          "releaseDate": "2026-12-24 17:05 IST",
+          "apkFileName": "HelloWardrobe-2026.12.24.16.50.apk",
+          "apkSize": "3.82 MB",
+          "apkSha256": "27D0EB87AED46CAF02C97AFD5D4A82CACA73B1FE5CA888D34E85EAFBCD4ABD9F",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.16.50/HelloWardrobe-2026.12.24.16.50.apk",
+          "changes": [
+            "Initial Hello Wardrobe Android APK & Web PWA launch with exact-color CIELAB extraction, auto-categorization, and Smart Stylist Refresh engine"
+          ]
+        }
+      ]
     },
     {
       "id": "hello-tv-launcher",

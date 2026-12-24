@@ -82,6 +82,7 @@
     'hello-gamebox': 'assets/icons/hello-gamebox.png?v=61221',
     'hello-duplicate-remover': 'assets/icons/hello-duplicate-remover.png?v=61221',
     'hello-tube': 'assets/icons/hello-tube.png?v=61221',
+    'hello-wardrobe': 'assets/icons/hello-wardrobe.png?v=612241650',
     'smarttube': 'assets/icons/smarttube.png?v=3299',
   };
 
