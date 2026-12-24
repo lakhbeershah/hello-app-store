@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-25T00:50:00+05:30",
+  "generatedAt": "2026-12-25T03:18:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -17,23 +17,8 @@
     "apkSha256": "D2E88F669408BEEF332F6E6651A0C312BA1439F78C320DBF8BB96745153770D2",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloAppStore-2026.12.25.00.50.apk",
     "iconUrl": "assets/icons/hello-app-store.png?v=612250050",
-    "changelog": [
-      "v2026.12.25.00.50: Added Hello File Opener (com.hello.fileopener) and Hello Rotation & Screen Control (com.hello.orientation) package detection, Tools category filters, and vector fallbacks.",
-      "v2026.12.24.16.50: Added native Hello Wardrobe (com.hello.wardrobe) detection, package queries, icon fallback & catalog support.",
-      "v2026.12.21.18.05: Material 3 dynamic tonal Store & Website redesign — follows system Light/Dark on Phone (while locking Dark on TV), Compose Material3 tokens & vector badges, inline SVG Storefront web icons, and balanced narrow-phone TopBar spacing.",
-      "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
-      "v2026.12.20.17.20: Added full native support, icon, package visibility & OTA update bridge for HelloTube (com.hello.tube), our lightweight ~3.92 MB ad-free YouTube app for TV, Mobile, and Web.",
-      "v2026.12.20.05.30: TV focus polish — 1.20x zoom-in on selected app card, dynamic left/right scroll indicator chevrons (right-only at start, both when scrolled), passive non-selectable showcase card & brand header on TV, and 5-10% lower balanced vertical spacing.",
-      "v2026.12.20.05.00: Android TV D-Pad & multi-resolution overhaul — compact corner-tucked header, jitter-free Left/Right horizontal rectangular app tiles without needing OK, balanced 1-screen feature showcase fitting 540p/720p/1080p/4K with zero bottom cropping, D-Pad Down reachability everywhere, and hidden arrow buttons on TV Photos & Lightbox.",
-      "v2026.12.20.04.15: Added live GitHub-synced apps (starting with SmartTube from yuliskov/SmartTube) with direct GitHub Release APK downloads, smart per-device ABI selection (armeabi-v7a / arm64-v8a / x86 / universal), official icons & screenshots, and automatic upstream release detection.",
-      "v2026.12.20.02.45: Clean minimal Store redesign across TV, Phone & Web — persistent 'App Store by Lakhbeer Shah' Home logo + live Top-Bar Update/Auto-Install status pill, zero filter clutter, hover point-wise feature showcase on TV, crisp Black/Cobalt Light Mode, pinned Detail header (no icon clipping), Video-first 'Video & Photos' strip, and swipe/arrow Media Lightbox.",
-      "v2026.12.19.22.20: Universal Android TV detection (Leanback, TV UiMode, no-touchscreen AOSP boxes) + TV search keyboard trigger (SoftwareKeyboardController on OK/Enter) + adjustResize soft-input support across Phone Portrait/Landscape & TV.",
-      "v2026.12.19.18.35: Tightened catalog update consistency, verified App Grid/Icon Dock navigation polish, and refreshed suite SHA-256 verification metadata.",
-      "v2026.12.19.17.20: Uncropped 1:1 icons & 9:16 portrait screenshots (ContentScale.Fit) + fullscreen Lightbox viewer, TV 5% overscan safe padding (48dp H / 27dp V), FlowRow Settings chips, Phone Portrait Spotlight & Landscape Dock scroll fixes, and compact PromoVideo/Update dialogs",
-      "v2026.12.10.21.30: Phone Portrait & Landscape polish (single-row Store header without text wrapping, compact Icon Dock strip on Phone Landscape, BackHandler stack & Long-Press / Hold-OK Quick Action Dialog across all app cards)",
-      "v2026.12.10.15.35: Added Hello Duplicate File Remover (com.hello.duplicateremover) to Store package visibility <queries>, legacy scanner, update bridge names, and catalog",
-      "v2026.12.7.22.02: Added two Google Play TV-inspired Store Layout Themes switchable in Settings — App Grid (3-col Icon + Name tiles with full Details & sticky bottom CTA) and Icon Dock (Spotlight Hero + compact horizontal icon strip with Slide-up Detail sheet)"
-    ]
+    "changelog": "v2026.12.25.00.50: Added Hello File Opener (com.hello.fileopener) and Hello Rotation & Screen Control (com.hello.orientation) package detection, Tools category filters, and vector fallbacks.",
+    "version": "2026.12.25.00.50"
   },
   "apps": [
     {
@@ -117,6 +102,7 @@
         ],
         "changelog": [
           "v2026.12.25.00.50: Added Hello File Opener & Hello Rotation package queries, Tools filtering, and catalog support.",
+          "v2026.12.25.00.50: Added Hello File Opener & Hello Rotation package queries, Tools filtering, and catalog support.",
           "v2026.12.24.16.50: Added native Hello Wardrobe (com.hello.wardrobe) detection, package queries, icon fallback & catalog support.",
           "v2026.12.21.18.05: Material 3 dynamic tonal Store & Website redesign — follows system Light/Dark on Phone (while locking Dark on TV), Compose Material3 tokens & vector badges, inline SVG Storefront web icons, and balanced narrow-phone TopBar spacing.",
           "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
@@ -134,6 +120,18 @@
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.25.00.50",
+          "versionCode": 612250050,
+          "releaseDate": "2026-12-25 00:50 IST",
+          "apkFileName": "HelloAppStore-2026.12.25.00.50.apk",
+          "apkSize": "4.06 MB",
+          "apkSha256": "D2E88F669408BEEF332F6E6651A0C312BA1439F78C320DBF8BB96745153770D2",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloAppStore-2026.12.25.00.50.apk",
+          "changes": [
+            "Added Hello File Opener (com.hello.fileopener) & Hello Rotation (com.hello.orientation) detection & Store support"
+          ]
+        },
         {
           "version": "2026.12.25.00.50",
           "versionCode": 612250050,
@@ -2506,23 +2504,25 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.25.00.50",
-        "versionCode": 612250050,
+        "version": "2026.12.25.03.08",
+        "versionCode": 612250308,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "4.28 MB",
-        "apkSha256": "F0BFF53D44ADD451D799275BB4DF7FBF828FAA8797BCF5F968A11A8D0B871491",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloTube-2026.12.25.00.50.apk",
+        "apkSize": "4.34 MB",
+        "apkSha256": "4E2762B6CC0402833517CD01FFF5AB8CA8087D78934F4B2B8D31C9F69BC2DDD1",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.03.08/HelloTube-2026.12.25.03.08.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "4.28 MB ad-free YouTube for Android TV & Phone — Draggable Floating In-App PiP, multi-format MP4 (360p-1080p) & MP3 (128/192/320 kbps) downloads to Download/HelloTube, Downloads tab on Phone & TV, resilient Chrome OAuth login sync, maxres/hq720 thumbnails, complete views/date/channel avatars & 7-option card menu.",
-        "about": "HelloTube replaces bloated YouTube clients with a 4.28 MB ad-free player built for Phone and Android TV: swipe-down Floating In-App PiP over Home/Feeds, offline MP4 (360p–1080p via MediaMuxer) & pure MP3 (128/192/320 kbps) downloads to Download/HelloTube/{Audio,Video}, dedicated Phone Bottom Bar & TV Rail Downloads tabs, resilient Chrome device login sync, crisp maxres/hq720 thumbnails with view/date & channel avatar hydration, and the full 7-option video 3-dot/Hold-OK menu.",
+        "shortDesc": "4.34 MB ad-free YouTube for Android TV & Phone — YouTube-style overlay player controls & synced live captions, native status bar cutout header, YtMorph Subscriptions, You & 8-category Settings hub, multi-format MP4 & MP3 downloads, MediaSession lock-screen playback, DoH network recovery, fresh feeds & ad filtering.",
+        "about": "HelloTube replaces bloated YouTube clients with a 4.34 MB ad-free player built for Phone and Android TV: YouTube-style video hover overlay (center Play/Pause, bottom timestamp & action icons above flush seekbar, synced CC captions), native status bar with unclipped Home category chips, vertical Phone Subscriptions feed, YtMorph You profile/history/playlists hub & 8-category Settings, background MediaSession lock-screen notifications, MP4 (AVC/VP9/HLS MediaMuxer) & MP3 (128/192/320 kbps) downloads, DoH + network change recovery, and freshly ranked ad-free search & feeds.",
         "summaryBullets": [
-          "YouTube-style draggable corner-snapping Floating In-App PiP on Phone swipe-down + gesture-clean Player without 10s/Play-Pause clutter",
-          "Multi-format MP4 (360p/480p/720p/1080p) & MP3 (128/192/320 kbps) downloader saving directly into Download/HelloTube/{Audio,Video} + Phone & TV Downloads tab",
-          "Resilient Chrome browser sign-in sync on resume + maxres/hq720 HD thumbnails & hydrated view counts, upload dates & channel avatars",
-          "Exact 7-option card 3-dot & TV Hold-OK menu: Play next, Watch Later, Save to playlist, Download video, Share, Not interested & Don't recommend channel"
+          "YouTube-style video hover overlay: tap empty video to show/hide center Play/Pause, bottom timestamp & Download/Quality/Speed/CC/Share/Settings/Fullscreen icons over flush seekbar, plus synced live WebVTT captions",
+          "MediaSession foreground notification & lock-screen playback controls, plus Offline LOCAL_URI playback & DoH DNS + network change recovery",
+          "Multi-format MP4 (H.264/VP9/AV1/HLS MediaMuxer) & MP3 (128/192/320 kbps) downloads to Download/HelloTube/{Audio,Video}",
+          "Clean Phone UI: native Android status bar, unclipped Home categories, vertical Subscriptions feed, YtMorph You library tab, and 8-category Settings hub with zero duplicate toggles"
         ],
         "changelog": [
+          "v2026.12.25.03.08: Added YouTube-style video hover controls (center Play/Pause, bottom timing + action icons above flush seekbar, single-tap toggle without accidental pause, auto-hide on Play) and synced live WebVTT/XML captions overlay; restored native Android status bar with unclipped 2-row Home header; upgraded Phone Subscriptions to vertical feed with channel & time filters and Library to YtMorph You tab; rebuilt Settings into 8 structured categories removing duplicated toggles and adding System Notification Settings link; fixed MediaSession playback notifications, offline LOCAL_URI downloads, DoH DNS + network-switch recovery, MP4 download availability via VP9/HLS/MediaMuxer PTS interleaving, Quality picker deduplication, Indian/English view count parsing, duration badge scanning, ad filtering, Search sort filters & fresh Home categories.",
+          "v2026.12.25.00.50: Fixed blurry/low-res thumbnails across Home, Search, Mini-Player, Floating PiP, Shorts, Playlists & Downloads using 4-tier progressive upgrades (maxresdefault -> hq720 -> sddefault -> hqdefault), Coil Precision.EXACT targets, and blank-videoId ytimg ?sqp= URL rewriting.",
           "v2026.12.25.00.50: Fixed blurry/low-res thumbnails across Home, Search, Mini-Player, Floating PiP, Shorts, Playlists & Downloads using 4-tier progressive upgrades (maxresdefault -> hq720 -> sddefault -> hqdefault), Coil Precision.EXACT targets, and blank-videoId ytimg ?sqp= URL rewriting.",
           "v2026.12.24.21.30: Added YouTube-style draggable Floating In-App PiP on Phone swipe-down; removed Play/Pause & 10s button clutter on Phone player controls; added Multi-Format Video (360p/480p/720p/1080p MediaMuxer MP4) & MP3 Audio (128/192/320 kbps) Downloader saving directly to Internal Storage Download/HelloTube/{Audio,Video} plus dedicated Downloads section on Phone Bottom Bar & TV Left Rail; fixed Chrome device login failing to reflect in-app after browser completion; upgraded thumbnails to maxresdefault/hq720 & fixed missing view counts, upload dates and channel avatars across renderers; and updated every video 3-dot & TV Hold-OK menu to the exact 7 actions with custom Playlist Picker, Not Interested & Channel Blocking.",
           "v2026.12.24.19.20: Fixed auto-generated & srv3 XML captions crashing ExoPlayer by normalizing caption URLs to WebVTT (fmt=vtt) across InnerTube & NewPipe plus automatic subtitle track failure recovery; upgraded thumbnails across TV, Phone & Shorts to HD 720p (hq720.jpg with hqdefault fallback and higher Coil decode targets); replaced the 'Call-Safe' text pill over videos with an icon-only phone badge; and fixed auto-generated CC selection highlighting.",
@@ -2542,6 +2542,20 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.25.03.08",
+          "versionCode": 612250308,
+          "releaseDate": "2026-12-25 03:18 IST",
+          "apkFileName": "HelloTube-2026.12.25.03.08.apk",
+          "apkSize": "4.34 MB",
+          "apkSha256": "4E2762B6CC0402833517CD01FFF5AB8CA8087D78934F4B2B8D31C9F69BC2DDD1",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.03.08/HelloTube-2026.12.25.03.08.apk",
+          "changes": [
+            "YouTube-style video hover overlay (center Play/Pause, bottom timestamp & 7 action icons over flush seekbar, empty-tap show/hide without accidental play/pause) and synced WebVTT/XML live captions overlay",
+            "Restored native Android status bar, unclipped 2-row Home header/category chips, vertical Phone Subscriptions feed, YtMorph You tab, and 8-category Settings hub without duplicated toggles",
+            "Wired MediaSession background playback notifications, offline LOCAL_URI downloads, DoH + network-switch recovery, MP4 (VP9/HLS/MediaMuxer) download options, deduplicated quality picker, multi-overlay duration & Indian view parsing, ad filtering, and search sort filters"
+          ]
+        },
         {
           "version": "2026.12.25.00.50",
           "versionCode": 612250050,
