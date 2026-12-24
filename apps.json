@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-24T19:21:00+05:30",
+  "generatedAt": "2026-12-24T19:45:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -693,6 +693,21 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.24.19.40",
+          "versionCode": 612241940,
+          "releaseDate": "2026-12-24 19:45 IST",
+          "apkFileName": "HelloTvFileManager-2026.12.24.19.40.apk",
+          "apkSize": "3.71 MB",
+          "apkSha256": "1DD8196AF7D71C979FDF162A8BBFC1865B09A92BAA0E9AEA064D753A7B92948B",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.45/HelloTvFileManager-2026.12.24.19.40.apk",
+          "changes": [
+            "Fixed reopen startup freeze by moving report cache decoding, breakdown hydration & Home StatFs/directory counts off the UI thread",
+            "Streamlined Phone Home & Bottom Bar: hidden toggleable Search bar, removed duplicate Internal Storage card, bottom Files tab & 'Browse All Files' item",
+            "Clickable STORAGE card opens Internal Storage Explorer directly; clickable MEMORY card opens RAM & App Cache cleaner bottom sheet",
+            "Added safe leaf-first Empty Folder Cleaner protecting system and standard folders + distraction-free fullscreen external file opening"
+          ]
+        },
         {
           "version": "2026.12.21.18.05",
           "versionCode": 612211805,
@@ -1412,22 +1427,23 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvfilebox",
-        "version": "2026.12.21.18.05",
-        "versionCode": 612211805,
+        "version": "2026.12.24.19.40",
+        "versionCode": 612241940,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "3.71 MB",
-        "apkSha256": "680DE89DBE275EEB30196E54FD8D5B8B993553C7EC87C89E758A1697CC43C07F",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.21.30/HelloTvFileManager-2026.12.21.18.05.apk",
-        "shortDesc": "3.61 MB Phone & Android TV file manager with live PDF/Office/image/APK thumbnails, silent word-highlighted PDF search, tv_screensaver_2 integration, PIN-locked vault, and built-in document viewer & editor.",
-        "about": "HelloTvFileManager combines a fast Samsung My Files-inspired browser (Recent, Images, Videos, Audio, Documents, Downloads, Installation APKs, Favorites, PIN-Locked Folder, tv_screensaver_2 shortcut, clickable breadcrumbs, global recursive search, folder item counts + sizes, live PDF/Doc/Media/APK thumbnails, and compact contextual action menus) with a full built-in document viewer/editor for PDF (with word-level yellow/orange match highlighters and silent Next/Prev navigation), DOCX, XLSX, PPTX, CSV, TXT/Code, Images/HEIC, Video/Audio, and ZIP — built cleanly for Phone Portrait, Landscape & Android TV.",
+        "apkSha256": "1DD8196AF7D71C979FDF162A8BBFC1865B09A92BAA0E9AEA064D753A7B92948B",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.45/HelloTvFileManager-2026.12.24.19.40.apk",
+        "shortDesc": "3.71 MB Phone & Android TV file manager with non-blocking instant startup, Empty Folder Cleaner, live RAM & Cache sheet, PDF/Office/image/APK thumbnails, silent word-highlighted PDF search, tv_screensaver_2 integration, PIN vault & fullscreen external viewer.",
+        "about": "HelloTvFileManager combines a fast Samsung My Files-inspired browser (Recent, Images, Videos, Audio, Documents, Downloads, Installation APKs, Cleaner + Empty Folder Cleaner, Favorites, PIN-Locked Folder, tv_screensaver_2 shortcut, clickable breadcrumbs, global toggleable search, live PDF/Doc/Media/APK thumbnails, and interactive Storage/Memory hero cards) with a full built-in document viewer/editor for PDF (with word-level yellow/orange match highlighters and silent Next/Prev navigation), DOCX, XLSX, PPTX, CSV, TXT/Code, Images/HEIC, Video/Audio, and ZIP — built cleanly for Phone Portrait, Landscape & Android TV.",
         "summaryBullets": [
-          "Top Global Search + Categories (Recent, Images, Videos, Audio, Documents, Downloads, Installation files/APKs, Cleaner) + Favorites, PIN Vault & tv_screensaver_2 shortcut",
-          "Word-level PDF Search Highlighter (active amber + yellow match boxes across pages) with zero Toast popup interruptions when stepping Next/Prev",
-          "Live file row thumbnails (PDF Page 1, DOCX/XLSX/PPTX/CSV/TXT snippet cards, Photos, Video keyframes, APK icons) + folder date, item count & recursive size",
-          "Full built-in multi-format Viewer & Editor (PDF, DOCX, XLSX, PPTX, CSV, Images/HEIC, Media, ZIP) with Reading Mode, Search & On-Device OCR in 3.61 MB"
+          "Clickable STORAGE card opens Internal Storage Explorer directly; clickable MEMORY card opens live RAM & App Cache cleaner sheet",
+          "Clean toggleable Search bar, uncluttered Home & 4-tab Phone bar, plus safe leaf-first Empty Folder Cleaner with system/DCIM/Download guards",
+          "Instant non-blocking cold/warm startup (off-main-thread report cache & breakdown telemetry) + distraction-free fullscreen external ACTION_VIEW viewer",
+          "Built-in multi-format Viewer & Editor (PDF, DOCX, XLSX, PPTX, CSV, Images/HEIC, Media, ZIP) with Reading Mode, Search & On-Device OCR in 3.71 MB"
         ],
         "changelog": [
+          "v2026.12.24.19.40: Eliminated reopen startup freeze by moving report cache decoding, JSON metric hydration, StatFs & Home folder counts completely off the main thread; removed redundant Internal Storage card, top permanent Search bar, bottom Files button & 'Browse All Files' item; wired STORAGE hero card directly to Internal Storage Explorer and MEMORY hero card to a Material 3 RAM & App Cache cleaner sheet; added safe leaf-first Empty Folder Cleaner protecting Android/DCIM/Downloads; and launched external ACTION_VIEW files in clean distraction-free fullscreen.",
           "v2026.12.21.18.05: Material 3 tonal Explorer & Viewer redesign — added M3Theme resources (Light/Dark + Dynamic Color + TV), vector category/filetype icons replacing emojis, Phone nav-bar polarity, zero label truncation on Storage/Downloads/APKs cards, and empty-folder action CTAs.",
           "v2026.12.21.02.58: Eliminated legacy Holo theme in favor of crisp DeviceDefault Obsidian borderless cards, Phone cutout HUD (Time + Battery %), Explorer Grid <-> List toggle, 30-Day Recycle Bin safe restore/purge, custom Screensaver Folder picker, and 2-Way Wi-Fi Beam GET /download.",
           "v2026.12.19.22.17: Unified Android TV detection across MainActivity, Viewer & Transfer screens plus forced TV/Phone IME keyboard triggers across Global Search, Viewer Search & file dialogs.",
@@ -1447,6 +1463,21 @@
         "com.example.tvfilebox"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.24.19.40",
+          "versionCode": 612241940,
+          "releaseDate": "2026-12-24 19:45 IST",
+          "apkFileName": "HelloTvFileManager-2026.12.24.19.40.apk",
+          "apkSize": "3.71 MB",
+          "apkSha256": "1DD8196AF7D71C979FDF162A8BBFC1865B09A92BAA0E9AEA064D753A7B92948B",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.45/HelloTvFileManager-2026.12.24.19.40.apk",
+          "changes": [
+            "Fixed reopen startup freeze by moving report cache decoding, breakdown hydration & Home StatFs/directory counts off the UI thread",
+            "Streamlined Phone Home & Bottom Bar: hidden toggleable Search bar, removed duplicate Internal Storage card, bottom Files tab & 'Browse All Files' item",
+            "Clickable STORAGE card opens Internal Storage Explorer directly; clickable MEMORY card opens RAM & App Cache cleaner bottom sheet",
+            "Added safe leaf-first Empty Folder Cleaner protecting system and standard folders + distraction-free fullscreen external file opening"
+          ]
+        },
         {
           "version": "2026.12.21.18.05",
           "versionCode": 612211805,
@@ -2446,23 +2477,24 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.21.21.30",
-        "versionCode": 612212130,
+        "version": "2026.12.24.19.20",
+        "versionCode": 612241920,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "4.14 MB",
-        "apkSha256": "19D89AD838C99884EA5C11CA2406645F46721AB026341F5A10AB94202FA835EF",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.21.21.30/HelloTube-2026.12.21.21.30.apk",
+        "apkSha256": "56D71D42A4F6290F9DD867D0BE0ECCDE9D90A92A9B3E343E5F6260D38F1C1B36",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.45/HelloTube-2026.12.24.19.20.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "4.14 MB ad-free YouTube for Android TV & Phone — 8x faster buttery TV scroll & GPU Left Rail, seamless in-call video playback, tearing-free speed/audio switch, Phone Swipe-Down Mini-Player, 1-tap Chrome Sign-In, DJ / Party Mode, Play Queue & direct OTA updates.",
-        "about": "HelloTube replaces bloated YouTube clients with a 4.14 MB ad-free player engineered for 1 GB Android TVs and Phones: silky D-Pad vertical scrolling & GPU Left Rail, permissionless voice/video-call coexistence, split avc1/av01 DASH & seamless audio switching, Phone Swipe-Down Mini-Player + 1-tap Chrome Sign-In, full DJ / Party Mode with Lounge + Play Queue + LoudnessEnhancer, and in-app APK updates.",
+        "shortDesc": "4.14 MB ad-free YouTube for Android TV & Phone — HD hq720 thumbnails, crash-free auto-generated VTT captions, icon-only call indicator, 8x faster TV scroll & GPU Left Rail, seamless in-call video playback, tearing-free speed/audio switch, Phone Swipe-Down Mini-Player & DJ Party Mode.",
+        "about": "HelloTube replaces bloated YouTube clients with a 4.14 MB ad-free player engineered for 1 GB Android TVs and Phones: HD hq720 thumbnails with automatic fallback, crash-free auto-generated VTT captions, subtle icon-only in-call badge, silky D-Pad vertical scrolling & GPU Left Rail, permissionless voice/video-call coexistence, split avc1/av01 DASH & seamless audio switching, Phone Swipe-Down Mini-Player + 1-tap Chrome Sign-In, full DJ / Party Mode with Lounge + Play Queue + LoudnessEnhancer, and in-app APK updates.",
         "summaryBullets": [
-          "Butter-Smooth 1 GB TV Performance: 8x–15x faster vertical D-Pad scroll & GPU Left Rail, isolated seekbar/stats ticks, and zero SurfaceView leak",
-          "Seamless Voice/Video-Call Playback + Zero-Tearing Codec/Audio/Speed Engine (split AVC/AV1 DASH AdaptationSets, in-place DASH audio switch, decoder fallback)",
-          "DJ / Party Mode (Hindi, Punjabi, Desi, Retro, EDM) + Interactive Play Queue Drawer + Play Next / Add to Queue + Loudness Normalization",
-          "Phone Portrait Swipe-Down Mini-Player (including over Search), Mini-Player Fullscreen Restore, 1-Tap Chrome Sign-In & Direct In-App APK OTA Installer"
+          "Crisp HD hq720 (1280x720) thumbnails across TV, Phone & Shorts + crash-free auto-generated VTT captions with automatic error recovery",
+          "Minimal icon-only phone badge during calls + seamless voice/video-call coexistence & split AVC/AV1 DASH playback",
+          "Butter-Smooth 1 GB TV Performance: 8x–15x faster vertical D-Pad scroll & GPU Left Rail, isolated seekbar/stats ticks, zero SurfaceView leak",
+          "DJ / Party Mode (Hindi, Punjabi, Desi, Retro, EDM) + Interactive Play Queue Drawer + 1-Tap Chrome Sign-In & Direct In-App APK OTA Installer"
         ],
         "changelog": [
+          "v2026.12.24.19.20: Fixed auto-generated & srv3 XML captions crashing ExoPlayer by normalizing caption URLs to WebVTT (fmt=vtt) across InnerTube & NewPipe plus automatic subtitle track failure recovery; upgraded thumbnails across TV, Phone & Shorts to HD 720p (hq720.jpg with hqdefault fallback and higher Coil decode targets); replaced the 'Call-Safe' text pill over videos with an icon-only phone badge; and fixed auto-generated CC selection highlighting.",
           "v2026.12.21.21.30: Added iOS & Android direct InnerTube stream fallback for music mixes & Content-ID tracks blocked on VR clients (resolving false UNPLAYABLE \"This video is not available\" errors), and automatically filtered upcoming/members-only/deleted/unplayable videos from feeds and history.",
           "v2026.12.21.02.37: Edge-to-edge Phone cutout strip positioning 'HelloTube [IN]' top-left & compact Time · Battery % top-right beside swipeable category chips with pinned right Search + Settings, seamless fullscreen player status-bar hiding, and full verified unit suite.",
           "v2026.12.21.01.00: Major smoothness, call-coexistence & DJ Party Mode release — eliminated Android TV vertical D-Pad scroll stalls (P95: 200ms -> 23ms, P99: 300ms -> 32ms) and Left Rail lag (P90: 200ms -> 13ms) via idle shelf warming, lazy focus animators, clip-layer removal & isolated 4Hz seekbar/stats leaves; enabled uninterrupted video playback during active voice & video calls (0 extra permissions) with 720p call-safe cap; fixed speed/audio-switch video tearing by separating avc1/av01 DASH AdaptationSets, fixing MergingMediaSource + in-place DASH audio selection & throttling speed writes; added Phone Portrait Swipe-Down Mini-Player (also over Search) + Fullscreen Mini-Player restore + 1-tap Copy & Open in Chrome TV Sign-In; added DJ / Party Mode (Hindi Hooklines, Punjabi Bass, Haryanvi & Desi, Retro Remix, EDM & Club) with Start Party Mix, Play Queue drawer, Play Next / Add to Queue menus, Party Ambient Lounge & LoudnessEnhancer; and added direct in-app FileProvider OTA APK updates.",
@@ -2479,6 +2511,20 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.24.19.20",
+          "versionCode": 612241920,
+          "releaseDate": "2026-12-24 19:45 IST",
+          "apkFileName": "HelloTube-2026.12.24.19.20.apk",
+          "apkSize": "4.14 MB",
+          "apkSha256": "56D71D42A4F6290F9DD867D0BE0ECCDE9D90A92A9B3E343E5F6260D38F1C1B36",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.45/HelloTube-2026.12.24.19.20.apk",
+          "changes": [
+            "Fixed auto-generated & srv3 XML captions crashing playback (normalizeCaptionVttUrl forcing fmt=vtt + automatic subtitle fallback recovery)",
+            "Upgraded TV, Phone & Shorts thumbnails to crisp HD hq720 (1280x720) with higher Coil decode bounds and automatic hqdefault fallback",
+            "Replaced overlapping 'Call-Safe' pill text with an icon-only phone indicator + fixed auto-generated caption row selection"
+          ]
+        },
         {
           "version": "2026.12.21.21.30",
           "versionCode": 612212130,
