@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-24T21:35:00+05:30",
+  "generatedAt": "2026-12-25T00:50:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -12,27 +12,13 @@
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
     "versionName": "2026.12.24.16.50",
-    "versionCode": 612241650,
-    "apkSize": "4.04 MB",
-    "apkSha256": "CBAB8C6732DAA5AFE3C48B2AA549E2ECB35D042B2F7D97E18998A488598DA4AA",
-    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.16.50/HelloAppStore-2026.12.24.16.50.apk",
-    "changelog": [
-      "v2026.12.24.16.50: Added native Hello Wardrobe (com.hello.wardrobe) detection, package queries, icon fallback & catalog support.",
-      "v2026.12.21.18.05: Material 3 dynamic tonal Store & Website redesign — follows system Light/Dark on Phone (while locking Dark on TV), Compose Material3 tokens & vector badges, inline SVG Storefront web icons, and balanced narrow-phone TopBar spacing.",
-      "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
-      "v2026.12.20.17.20: Added full native support, icon, package visibility & OTA update bridge for HelloTube (com.hello.tube), our lightweight ~3.92 MB ad-free YouTube app for TV, Mobile, and Web.",
-      "v2026.12.20.05.30: TV focus polish — 1.20x zoom-in on selected app card, dynamic left/right scroll indicator chevrons (right-only at start, both when scrolled), passive non-selectable showcase card & brand header on TV, and 5-10% lower balanced vertical spacing.",
-      "v2026.12.20.05.00: Android TV D-Pad & multi-resolution overhaul — compact corner-tucked header, jitter-free Left/Right horizontal rectangular app tiles without needing OK, balanced 1-screen feature showcase fitting 540p/720p/1080p/4K with zero bottom cropping, D-Pad Down reachability everywhere, and hidden arrow buttons on TV Photos & Lightbox.",
-      "v2026.12.20.04.15: Added live GitHub-synced apps (starting with SmartTube from yuliskov/SmartTube) with direct GitHub Release APK downloads, smart per-device ABI selection (armeabi-v7a / arm64-v8a / x86 / universal), official icons & screenshots, and automatic upstream release detection.",
-      "v2026.12.20.02.45: Clean minimal Store redesign across TV, Phone & Web — persistent 'App Store by Lakhbeer Shah' Home logo + live Top-Bar Update/Auto-Install status pill, zero filter clutter, hover point-wise feature showcase on TV, crisp Black/Cobalt Light Mode, pinned Detail header (no icon clipping), Video-first 'Video & Photos' strip, and swipe/arrow Media Lightbox.",
-      "v2026.12.19.22.20: Universal Android TV detection (Leanback, TV UiMode, no-touchscreen AOSP boxes) + TV search keyboard trigger (SoftwareKeyboardController on OK/Enter) + adjustResize soft-input support across Phone Portrait/Landscape & TV.",
-      "v2026.12.19.18.35: Tightened catalog update consistency, verified App Grid/Icon Dock navigation polish, and refreshed suite SHA-256 verification metadata.",
-      "v2026.12.19.17.20: Uncropped 1:1 icons & 9:16 portrait screenshots (ContentScale.Fit) + fullscreen Lightbox viewer, TV 5% overscan safe padding (48dp H / 27dp V), FlowRow Settings chips, Phone Portrait Spotlight & Landscape Dock scroll fixes, and compact PromoVideo/Update dialogs",
-      "v2026.12.10.21.30: Phone Portrait & Landscape polish (single-row Store header without text wrapping, compact Icon Dock strip on Phone Landscape, BackHandler stack & Long-Press / Hold-OK Quick Action Dialog across all app cards)",
-      "v2026.12.10.15.35: Added Hello Duplicate File Remover (com.hello.duplicateremover) to Store package visibility <queries>, legacy scanner, update bridge names, and catalog",
-      "v2026.12.7.22.02: Added two Google Play TV-inspired Store Layout Themes switchable in Settings — App Grid (3-col Icon + Name tiles with full Details & sticky bottom CTA) and Icon Dock (Spotlight Hero + compact horizontal icon strip with Slide-up Detail sheet)"
-    ],
-    "iconUrl": "assets/icons/hello-app-store.png?v=61272"
+    "versionCode": 612250050,
+    "apkSize": "4.06 MB",
+    "apkSha256": "D2E88F669408BEEF332F6E6651A0C312BA1439F78C320DBF8BB96745153770D2",
+    "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloAppStore-2026.12.25.00.50.apk",
+    "changelog": "v2026.12.25.00.50: Added Hello File Opener (com.hello.fileopener) and Hello Rotation & Screen Control (com.hello.orientation) package detection, Tools category filters, and vector fallbacks.",
+    "iconUrl": "assets/icons/hello-app-store.png?v=61272",
+    "version": "2026.12.25.00.50"
   },
   "apps": [
     {
@@ -98,13 +84,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.appstore",
-        "version": "2026.12.24.16.50",
-        "versionCode": 612241650,
+        "version": "2026.12.25.00.50",
+        "versionCode": 612250050,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "4.04 MB",
-        "apkSha256": "CBAB8C6732DAA5AFE3C48B2AA549E2ECB35D042B2F7D97E18998A488598DA4AA",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.16.50/HelloAppStore-2026.12.24.16.50.apk",
+        "apkSize": "4.06 MB",
+        "apkSha256": "D2E88F669408BEEF332F6E6651A0C312BA1439F78C320DBF8BB96745153770D2",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloAppStore-2026.12.25.00.50.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Minimal App Store for Android Phone & TV by Lakhbeer Shah — 1.20x zoomed TV tiles with scroll chevrons, passive lowered showcase, HelloTube support, and auto-updates.",
         "about": "Clean, fast app store for Android TV & Android Phones by Lakhbeer Shah. Zero ads, zero sign-in, buttery TV D-pad navigation with 1.20x zoomed wide rectangular app cards, dynamic scroll chevrons, 1-screen fit across 540p–4K TVs, instant HelloTube installation & OTA updates, swipe/D-pad photo lightbox, and automatic updates.",
@@ -115,6 +101,7 @@
           "Crisp Black/Cobalt Light Mode & Dark theme with automatic silent updates"
         ],
         "changelog": [
+          "v2026.12.25.00.50: Added Hello File Opener & Hello Rotation package queries, Tools filtering, and catalog support.",
           "v2026.12.24.16.50: Added native Hello Wardrobe (com.hello.wardrobe) detection, package queries, icon fallback & catalog support.",
           "v2026.12.21.18.05: Material 3 dynamic tonal Store & Website redesign — follows system Light/Dark on Phone (while locking Dark on TV), Compose Material3 tokens & vector badges, inline SVG Storefront web icons, and balanced narrow-phone TopBar spacing.",
           "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
@@ -132,6 +119,18 @@
         ]
       },
       "versionHistory": [
+        {
+          "version": "2026.12.25.00.50",
+          "versionCode": 612250050,
+          "releaseDate": "2026-12-25 00:50 IST",
+          "apkFileName": "HelloAppStore-2026.12.25.00.50.apk",
+          "apkSize": "4.06 MB",
+          "apkSha256": "D2E88F669408BEEF332F6E6651A0C312BA1439F78C320DBF8BB96745153770D2",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloAppStore-2026.12.25.00.50.apk",
+          "changes": [
+            "Added Hello File Opener (com.hello.fileopener) & Hello Rotation (com.hello.orientation) detection & Store support"
+          ]
+        },
         {
           "version": "2026.12.24.16.50",
           "versionCode": 612241650,
@@ -2492,13 +2491,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.24.21.30",
-        "versionCode": 612242130,
+        "version": "2026.12.25.00.50",
+        "versionCode": 612250050,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "4.28 MB",
-        "apkSha256": "EC859DA565B56D403133DA91A7E9AA5E79D4FBCF540950710B275B7F56C638BB",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.21.30/HelloTube-2026.12.24.21.30.apk",
+        "apkSha256": "F0BFF53D44ADD451D799275BB4DF7FBF828FAA8797BCF5F968A11A8D0B871491",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloTube-2026.12.25.00.50.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "4.28 MB ad-free YouTube for Android TV & Phone — Draggable Floating In-App PiP, multi-format MP4 (360p-1080p) & MP3 (128/192/320 kbps) downloads to Download/HelloTube, Downloads tab on Phone & TV, resilient Chrome OAuth login sync, maxres/hq720 thumbnails, complete views/date/channel avatars & 7-option card menu.",
         "about": "HelloTube replaces bloated YouTube clients with a 4.28 MB ad-free player built for Phone and Android TV: swipe-down Floating In-App PiP over Home/Feeds, offline MP4 (360p–1080p via MediaMuxer) & pure MP3 (128/192/320 kbps) downloads to Download/HelloTube/{Audio,Video}, dedicated Phone Bottom Bar & TV Rail Downloads tabs, resilient Chrome device login sync, crisp maxres/hq720 thumbnails with view/date & channel avatar hydration, and the full 7-option video 3-dot/Hold-OK menu.",
@@ -2509,6 +2508,7 @@
           "Exact 7-option card 3-dot & TV Hold-OK menu: Play next, Watch Later, Save to playlist, Download video, Share, Not interested & Don't recommend channel"
         ],
         "changelog": [
+          "v2026.12.25.00.50: Fixed blurry/low-res thumbnails across Home, Search, Mini-Player, Floating PiP, Shorts, Playlists & Downloads using 4-tier progressive upgrades (maxresdefault -> hq720 -> sddefault -> hqdefault), Coil Precision.EXACT targets, and blank-videoId ytimg ?sqp= URL rewriting.",
           "v2026.12.24.21.30: Added YouTube-style draggable Floating In-App PiP on Phone swipe-down; removed Play/Pause & 10s button clutter on Phone player controls; added Multi-Format Video (360p/480p/720p/1080p MediaMuxer MP4) & MP3 Audio (128/192/320 kbps) Downloader saving directly to Internal Storage Download/HelloTube/{Audio,Video} plus dedicated Downloads section on Phone Bottom Bar & TV Left Rail; fixed Chrome device login failing to reflect in-app after browser completion; upgraded thumbnails to maxresdefault/hq720 & fixed missing view counts, upload dates and channel avatars across renderers; and updated every video 3-dot & TV Hold-OK menu to the exact 7 actions with custom Playlist Picker, Not Interested & Channel Blocking.",
           "v2026.12.24.19.20: Fixed auto-generated & srv3 XML captions crashing ExoPlayer by normalizing caption URLs to WebVTT (fmt=vtt) across InnerTube & NewPipe plus automatic subtitle track failure recovery; upgraded thumbnails across TV, Phone & Shorts to HD 720p (hq720.jpg with hqdefault fallback and higher Coil decode targets); replaced the 'Call-Safe' text pill over videos with an icon-only phone badge; and fixed auto-generated CC selection highlighting.",
           "v2026.12.21.21.30: Added iOS & Android direct InnerTube stream fallback for music mixes & Content-ID tracks blocked on VR clients (resolving false UNPLAYABLE \"This video is not available\" errors), and automatically filtered upcoming/members-only/deleted/unplayable videos from feeds and history.",
@@ -2527,6 +2527,20 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.25.00.50",
+          "versionCode": 612250050,
+          "releaseDate": "2026-12-25 00:50 IST",
+          "apkFileName": "HelloTube-2026.12.25.00.50.apk",
+          "apkSize": "4.28 MB",
+          "apkSha256": "F0BFF53D44ADD451D799275BB4DF7FBF828FAA8797BCF5F968A11A8D0B871491",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloTube-2026.12.25.00.50.apk",
+          "changes": [
+            "Enforced Coil Precision.EXACT at full HD target sizes across Home cards, Shorts, Playlists, Mini-Player, Floating PiP & Downloads",
+            "Added 4-tier progressive thumbnail retry (maxresdefault -> hq720 -> sddefault -> clean hqdefault)",
+            "Fixed blank-videoId ytimg.com/?sqp= thumbnail URLs in Playlist & mixed feed cards"
+          ]
+        },
         {
           "version": "2026.12.24.21.30",
           "versionCode": 612242130,
@@ -2689,6 +2703,191 @@
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.20.17/HelloTube-2026.12.20.17.15.apk",
           "changes": [
             "Initial HelloTube release replacing SmartTube with ultra-light 3.92 MB ad-free YouTube for Android TV, Mobile & Web."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hello-file-opener",
+      "name": "Hello File Opener",
+      "category": "Tools & Utilities · Viewer",
+      "rating": "4.9",
+      "gradStart": "#0B57D0",
+      "gradEnd": "#1B3B6F",
+      "iconType": "fileopener",
+      "iconUrl": "assets/icons/hello-file-opener.png?v=612250050",
+      "githubRepo": "https://github.com/lakhbeershah/hello-file-opener",
+      "webAppUrl": null,
+      "promoVideo": null,
+      "screenshots": [
+        {
+          "src": "screenshots/opener-pdf-zerochrome.png",
+          "caption": "100% Fullscreen Zero-Chrome Opening (No Top/Bottom Clutter on Launch)"
+        },
+        {
+          "src": "screenshots/opener-pdf-hud.png",
+          "caption": "1-Tap Floating M3 HUD Pill — Search, Reader Themes, Copy Text & Rotate"
+        },
+        {
+          "src": "screenshots/opener-home.png",
+          "caption": "Material 3 Launcher Home with SAF File Picker, Default Helper & Recents"
+        }
+      ],
+      "permissions": [
+        "URI Read Grants only (opens content:// and file:// attachments without broad storage scraping)"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "Instant Zero-Chrome Fullscreen",
+          "desc": "Opens PDF, DOCX, XLSX, PPTX, CSV, TXT/Code, ZIP, Images & Media straight from Android 'Open with -> Always' without toolbars."
+        },
+        {
+          "title": "1-Tap Floating Material 3 HUD",
+          "desc": "Single tap reveals Search with Next/Prev & page highlights, Text Selection & Copy sheet, Rotate, Zoom Reset, Share & Dark/Paper/Sepia themes."
+        },
+        {
+          "title": "High-DPI 6x Pinch Zoom & Inertial Pan",
+          "desc": "PDF pages automatically re-rasterize crisp up to 3200px when zooming in, paired with native PDFBox search highlights and password unlock."
+        },
+        {
+          "title": "Lean 3.95 MB Offline Engine",
+          "desc": "Pure offline XML/OOXML/CSV/Zip/PDF rendering with zero analytics and zero http/https web link hijacking."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "Hello Suite QA",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "Opens WhatsApp & Gmail PDFs fullscreen in an instant, and 1 tap brings up search & copy cleanly."
+        }
+      ],
+      "opensource": {
+        "packageId": "com.hello.fileopener",
+        "version": "2026.12.25.00.50",
+        "versionCode": 612250050,
+        "minSdk": "Android 8.0+",
+        "targetSdk": "Android 15 (API 35)",
+        "apkSize": "3.95 MB",
+        "apkSha256": "6D7DCDE7A187271E4050225F48401E14195BF68D9EF0DA37E579717D16A3BAB8",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloFileOpener-2026.12.25.00.50.apk",
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
+        "shortDesc": "3.95 MB Zero-Chrome Default File Viewer for PDF, Word, Excel, PPTX, CSV, Code, ZIP, Images & Media with 1-tap Search, Copy & Reader Themes.",
+        "about": "Set Hello File Opener as your Android 'Open with -> Always' default viewer. Opens documents directly into 100% fullscreen edge-to-edge content and reveals floating search, text selection/copy, 6x high-DPI PDF zoom, 2D spreadsheets, ZIP preview & Dark/Paper/Sepia themes on a single tap.",
+        "summaryBullets": [
+          "100% fullscreen zero-chrome document open from Files, WhatsApp & Gmail (strictly content:// and file://, never http/https)",
+          "Offline support for PDF (incl. password unlock & line-box search), DOCX, XLSX/CSV 2D sheets, PPTX, TXT/Code, ZIP & Media3",
+          "1-tap floating M3 HUD with Search Next/Prev, Select & Copy sheet, Rotation & Dark/Paper/Sepia reader themes"
+        ],
+        "changelog": [
+          "v2026.12.25.00.50: Initial release of Hello File Opener (3.95 MB) with zero-chrome fullscreen launch, high-DPI PDF pinch-zoom, pure OOXML/CSV/PPTX/ZIP/Media3 viewers, in-file search & floating M3 HUD."
+        ]
+      },
+      "playstore": null,
+      "dualEditionButtons": false,
+      "versionHistory": [
+        {
+          "version": "2026.12.25.00.50",
+          "versionCode": 612250050,
+          "releaseDate": "2026-12-25 00:50 IST",
+          "apkFileName": "HelloFileOpener-2026.12.25.00.50.apk",
+          "apkSize": "3.95 MB",
+          "apkSha256": "6D7DCDE7A187271E4050225F48401E14195BF68D9EF0DA37E579717D16A3BAB8",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloFileOpener-2026.12.25.00.50.apk",
+          "changes": [
+            "Initial release: Zero-Chrome Default File Opener supporting PDF, DOCX, XLSX, PPTX, CSV, Code, ZIP, Images & Media in 3.95 MB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hello-orientation",
+      "name": "Hello Rotation",
+      "category": "Tools & Utilities · Screen",
+      "rating": "4.9",
+      "gradStart": "#146C2E",
+      "gradEnd": "#0B57D0",
+      "iconType": "orientation",
+      "iconUrl": "assets/icons/hello-orientation.png?v=612250050",
+      "githubRepo": "https://github.com/lakhbeershah/hello-orientation",
+      "webAppUrl": null,
+      "promoVideo": null,
+      "screenshots": [
+        {
+          "src": "screenshots/orientation-dark.png",
+          "caption": "Obsidian Dark Mode — Active Toggle, Permission Onboarding & Modes"
+        },
+        {
+          "src": "screenshots/orientation-light.png",
+          "caption": "Paper Light Mode — Bed Mode 0/180, Timeout Presets & Anti-Hang Shield"
+        }
+      ],
+      "permissions": [
+        "SYSTEM_ALERT_WINDOW (0x0 untouchable overlay window to enforce 180/360 rotation across apps)",
+        "PACKAGE_USAGE_STATS (optional: powers Anti-Hang Shield for Snapchat & camera apps)",
+        "WRITE_SETTINGS (optional: writes Screen Timeout presets like 15s, 30s, 5m, 30m)",
+        "POST_NOTIFICATIONS (persistent notification quick mode switcher)"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "180 deg Reverse Portrait & Auto 360",
+          "desc": "Unlocks genuine upside-down 180 deg portrait and full 360 deg orientation globally across Android apps."
+        },
+        {
+          "title": "Bed Mode Hysteresis Engine",
+          "desc": "Requires >=32 deg inversion tilt held for >=450ms before flipping 0 <-> 180 deg, eliminating flat-bed flicker."
+        },
+        {
+          "title": "Snapchat & Camera Anti-Hang Shield",
+          "desc": "Screen-ON UsageStats detector automatically passes UNSPECIFIED control to Snapchat, Camera & UPI scanners so 0/180 flip-flop hangs never happen."
+        },
+        {
+          "title": "QS Tile, Screen Timeout & Keep Awake",
+          "desc": "Quick Settings tile, persistent notification mode buttons, Screen Timeout presets & Keep Screen Awake toggle in 1.07 MB."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "Hello Suite QA",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "180 deg Bed Mode works while charging and Snapchat opens normally without any 0-to-180 hang loop."
+        }
+      ],
+      "opensource": {
+        "packageId": "com.hello.orientation",
+        "version": "2026.12.25.00.50",
+        "versionCode": 612250050,
+        "minSdk": "Android 8.0+",
+        "targetSdk": "Android 15 (API 35)",
+        "apkSize": "1.07 MB",
+        "apkSha256": "4E31172C4CC44D1CF0D01A2C5D12389CFFDE54539D22400F356D94549EF18D7D",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloOrientation-2026.12.25.00.50.apk",
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
+        "shortDesc": "1.07 MB 180 deg Reverse Portrait & 360 deg Rotation Controller with >=450ms Bed Mode hysteresis, Snapchat Anti-Hang Shield, QS Tile & Screen Timeout controls.",
+        "about": "Take complete control over Android screen rotation and sleep behavior. Unlocks 180 deg Reverse Portrait and 360 deg rotation globally using an untouchable 0x0 system overlay while shielding Snapchat, cameras, and UPI scanners from orientation flip-flop hangs.",
+        "summaryBullets": [
+          "6 instant rotation modes: Auto 360, Bed Mode (0/180), Portrait 0, Flip 180, Landscape & System Default",
+          "Pre-seeded Anti-Hang Shield bypasses Snapchat, Camera2 & UPI scanners only when screen is ON (zero screen-off battery drain)",
+          "Quick Settings Tile, persistent notification toggles, Keep Awake lock & Screen Timeout presets (15s to 30m)"
+        ],
+        "changelog": [
+          "v2026.12.25.00.50: Initial release of Hello Rotation & Screen Control (1.07 MB) with 180 deg Reverse Portrait, hysteresis Bed Mode, Snapchat Anti-Hang Shield, QS Tile & Screen Timeout controls."
+        ]
+      },
+      "playstore": null,
+      "dualEditionButtons": false,
+      "versionHistory": [
+        {
+          "version": "2026.12.25.00.50",
+          "versionCode": 612250050,
+          "releaseDate": "2026-12-25 00:50 IST",
+          "apkFileName": "HelloOrientation-2026.12.25.00.50.apk",
+          "apkSize": "1.07 MB",
+          "apkSha256": "4E31172C4CC44D1CF0D01A2C5D12389CFFDE54539D22400F356D94549EF18D7D",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloOrientation-2026.12.25.00.50.apk",
+          "changes": [
+            "Initial release: 180/360 Rotation Controller with Bed Mode hysteresis, Snapchat Anti-Hang Shield, QS Tile & Screen Timeout controls"
           ]
         }
       ]
