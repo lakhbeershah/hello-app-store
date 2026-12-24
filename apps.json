@@ -11,14 +11,29 @@
   },
   "storeSelfUpdate": {
     "packageId": "com.hello.appstore",
-    "versionName": "2026.12.24.16.50",
+    "versionName": "2026.12.25.00.50",
     "versionCode": 612250050,
     "apkSize": "4.06 MB",
     "apkSha256": "D2E88F669408BEEF332F6E6651A0C312BA1439F78C320DBF8BB96745153770D2",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloAppStore-2026.12.25.00.50.apk",
-    "changelog": "v2026.12.25.00.50: Added Hello File Opener (com.hello.fileopener) and Hello Rotation & Screen Control (com.hello.orientation) package detection, Tools category filters, and vector fallbacks.",
-    "iconUrl": "assets/icons/hello-app-store.png?v=61272",
-    "version": "2026.12.25.00.50"
+    "iconUrl": "assets/icons/hello-app-store.png?v=612250050",
+    "changelog": [
+      "v2026.12.25.00.50: Added Hello File Opener (com.hello.fileopener) and Hello Rotation & Screen Control (com.hello.orientation) package detection, Tools category filters, and vector fallbacks.",
+      "v2026.12.24.16.50: Added native Hello Wardrobe (com.hello.wardrobe) detection, package queries, icon fallback & catalog support.",
+      "v2026.12.21.18.05: Material 3 dynamic tonal Store & Website redesign — follows system Light/Dark on Phone (while locking Dark on TV), Compose Material3 tokens & vector badges, inline SVG Storefront web icons, and balanced narrow-phone TopBar spacing.",
+      "v2026.12.21.10.03: Edge-to-edge Phone cutout bar (HH:mm + Battery %) with double-swipe system shade, 5% Android TV overscan padding, 540p verticalScroll safety, clickable grid scroll chevrons, single-line ellipsis update pill, adaptive 2/3/4-column layout, upgraded Hello GameBox icon, and TV/Touch hover media-query guard.",
+      "v2026.12.20.17.20: Added full native support, icon, package visibility & OTA update bridge for HelloTube (com.hello.tube), our lightweight ~3.92 MB ad-free YouTube app for TV, Mobile, and Web.",
+      "v2026.12.20.05.30: TV focus polish — 1.20x zoom-in on selected app card, dynamic left/right scroll indicator chevrons (right-only at start, both when scrolled), passive non-selectable showcase card & brand header on TV, and 5-10% lower balanced vertical spacing.",
+      "v2026.12.20.05.00: Android TV D-Pad & multi-resolution overhaul — compact corner-tucked header, jitter-free Left/Right horizontal rectangular app tiles without needing OK, balanced 1-screen feature showcase fitting 540p/720p/1080p/4K with zero bottom cropping, D-Pad Down reachability everywhere, and hidden arrow buttons on TV Photos & Lightbox.",
+      "v2026.12.20.04.15: Added live GitHub-synced apps (starting with SmartTube from yuliskov/SmartTube) with direct GitHub Release APK downloads, smart per-device ABI selection (armeabi-v7a / arm64-v8a / x86 / universal), official icons & screenshots, and automatic upstream release detection.",
+      "v2026.12.20.02.45: Clean minimal Store redesign across TV, Phone & Web — persistent 'App Store by Lakhbeer Shah' Home logo + live Top-Bar Update/Auto-Install status pill, zero filter clutter, hover point-wise feature showcase on TV, crisp Black/Cobalt Light Mode, pinned Detail header (no icon clipping), Video-first 'Video & Photos' strip, and swipe/arrow Media Lightbox.",
+      "v2026.12.19.22.20: Universal Android TV detection (Leanback, TV UiMode, no-touchscreen AOSP boxes) + TV search keyboard trigger (SoftwareKeyboardController on OK/Enter) + adjustResize soft-input support across Phone Portrait/Landscape & TV.",
+      "v2026.12.19.18.35: Tightened catalog update consistency, verified App Grid/Icon Dock navigation polish, and refreshed suite SHA-256 verification metadata.",
+      "v2026.12.19.17.20: Uncropped 1:1 icons & 9:16 portrait screenshots (ContentScale.Fit) + fullscreen Lightbox viewer, TV 5% overscan safe padding (48dp H / 27dp V), FlowRow Settings chips, Phone Portrait Spotlight & Landscape Dock scroll fixes, and compact PromoVideo/Update dialogs",
+      "v2026.12.10.21.30: Phone Portrait & Landscape polish (single-row Store header without text wrapping, compact Icon Dock strip on Phone Landscape, BackHandler stack & Long-Press / Hold-OK Quick Action Dialog across all app cards)",
+      "v2026.12.10.15.35: Added Hello Duplicate File Remover (com.hello.duplicateremover) to Store package visibility <queries>, legacy scanner, update bridge names, and catalog",
+      "v2026.12.7.22.02: Added two Google Play TV-inspired Store Layout Themes switchable in Settings — App Grid (3-col Icon + Name tiles with full Details & sticky bottom CTA) and Icon Dock (Spotlight Hero + compact horizontal icon strip with Slide-up Detail sheet)"
+    ]
   },
   "apps": [
     {
