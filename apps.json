@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-24T19:45:00+05:30",
+  "generatedAt": "2026-12-24T21:35:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -531,6 +531,21 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.24.21.30",
+          "versionCode": 612242130,
+          "releaseDate": "2026-12-24 21:35 IST",
+          "apkFileName": "HelloTube-2026.12.24.21.30.apk",
+          "apkSize": "4.28 MB",
+          "apkSha256": "EC859DA565B56D403133DA91A7E9AA5E79D4FBCF540950710B275B7F56C638BB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.21.30/HelloTube-2026.12.24.21.30.apk",
+          "changes": [
+            "Added YouTube-style draggable Floating In-App PiP overlay when swiping down in Phone portrait watch mode",
+            "Removed redundant Play/Pause & 10s skip buttons on Phone player controls; added Download CTA to Player, Card Menu, Phone Bottom Bar & TV Left Rail",
+            "Added Multi-Format Video (360p/480p/720p/1080p MP4) & MP3 Audio (128/192/320 kbps) downloader saving directly to Download/HelloTube/{Audio,Video}",
+            "Fixed Chrome browser device login sync on resume, upgraded thumbnails to maxresdefault/hq720, restored missing view/date/channel avatars, and standardized all 7 video card menu actions"
+          ]
+        },
         {
           "version": "2026.12.24.19.20",
           "versionCode": 612241920,
@@ -2451,6 +2466,10 @@
       ],
       "detailedFunctions": [
         {
+          "title": "Floating In-App PiP & Multi-Format MP3/MP4 Downloads",
+          "desc": "Swipe down in Portrait to shrink into a draggable corner-snapping floating video PiP overlay over Home/Feeds, and download Videos (360p/480p/720p/1080p MP4) or MP3 Audio (128/192/320 kbps) straight to Download/HelloTube/{Audio,Video}."
+        },
+        {
           "title": "8x–15x Faster TV D-Pad & GPU Left Rail",
           "desc": "Eliminates Android TV vertical scroll stalls (P95: 200ms -> 23ms, P99: 300ms -> 32ms) via background idle shelf warming, lazy focus animators, clip-layer removal & isolated 4Hz seekbar updates, plus GPU-only Left Rail expansion (P90: 200ms -> 13ms)."
         },
@@ -2459,12 +2478,8 @@
           "desc": "Dedicated DJ / Party Mode across Hindi Hooklines, Punjabi Bass, Haryanvi & Desi Remix, Retro 90s/2000s & EDM Club sets with 1-tap Start Party Mix, Shuffle/Repeat Queue drawer, Play Next / Add to Queue card menus, DJ Ambient Lounge & LoudnessEnhancer."
         },
         {
-          "title": "In-Call Video Coexistence, Split Codec DASH & Seamless Audio Switch",
-          "desc": "Continues playing videos smoothly during voice & video calls (zero extra permissions), splits avc1 vs av01 DASH AdaptationSets for tearing-free hardware AVC playback, switches DASH audio in-place, and throttles speed drag disk writes."
-        },
-        {
-          "title": "Phone Swipe Minimize, 1-Tap Sign-In & Direct OTA",
-          "desc": "Swipe down in Portrait to drop into the Mini-Player (including on Search) instead of forcing PiP, tap Mini-Player Fullscreen directly, 1-tap Copy Code + Copy & Open in Chrome for TV Sign-In, and install APK updates directly in-app."
+          "title": "In-Call Video Coexistence, Offline Player & 7-Action Card Menu",
+          "desc": "Uninterrupted video playback during voice & video calls, dedicated Phone Bottom Bar & TV Rail Downloads manager for offline MP3/MP4 playback, resilient Chrome OAuth login sync, and full 7-item 3-dot/Hold-OK card menu."
         }
       ],
       "reviews": [
@@ -2477,23 +2492,24 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.24.19.20",
-        "versionCode": 612241920,
+        "version": "2026.12.24.21.30",
+        "versionCode": 612242130,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "4.14 MB",
-        "apkSha256": "56D71D42A4F6290F9DD867D0BE0ECCDE9D90A92A9B3E343E5F6260D38F1C1B36",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.45/HelloTube-2026.12.24.19.20.apk",
+        "apkSize": "4.28 MB",
+        "apkSha256": "EC859DA565B56D403133DA91A7E9AA5E79D4FBCF540950710B275B7F56C638BB",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.21.30/HelloTube-2026.12.24.21.30.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "4.14 MB ad-free YouTube for Android TV & Phone — HD hq720 thumbnails, crash-free auto-generated VTT captions, icon-only call indicator, 8x faster TV scroll & GPU Left Rail, seamless in-call video playback, tearing-free speed/audio switch, Phone Swipe-Down Mini-Player & DJ Party Mode.",
-        "about": "HelloTube replaces bloated YouTube clients with a 4.14 MB ad-free player engineered for 1 GB Android TVs and Phones: HD hq720 thumbnails with automatic fallback, crash-free auto-generated VTT captions, subtle icon-only in-call badge, silky D-Pad vertical scrolling & GPU Left Rail, permissionless voice/video-call coexistence, split avc1/av01 DASH & seamless audio switching, Phone Swipe-Down Mini-Player + 1-tap Chrome Sign-In, full DJ / Party Mode with Lounge + Play Queue + LoudnessEnhancer, and in-app APK updates.",
+        "shortDesc": "4.28 MB ad-free YouTube for Android TV & Phone — Draggable Floating In-App PiP, multi-format MP4 (360p-1080p) & MP3 (128/192/320 kbps) downloads to Download/HelloTube, Downloads tab on Phone & TV, resilient Chrome OAuth login sync, maxres/hq720 thumbnails, complete views/date/channel avatars & 7-option card menu.",
+        "about": "HelloTube replaces bloated YouTube clients with a 4.28 MB ad-free player built for Phone and Android TV: swipe-down Floating In-App PiP over Home/Feeds, offline MP4 (360p–1080p via MediaMuxer) & pure MP3 (128/192/320 kbps) downloads to Download/HelloTube/{Audio,Video}, dedicated Phone Bottom Bar & TV Rail Downloads tabs, resilient Chrome device login sync, crisp maxres/hq720 thumbnails with view/date & channel avatar hydration, and the full 7-option video 3-dot/Hold-OK menu.",
         "summaryBullets": [
-          "Crisp HD hq720 (1280x720) thumbnails across TV, Phone & Shorts + crash-free auto-generated VTT captions with automatic error recovery",
-          "Minimal icon-only phone badge during calls + seamless voice/video-call coexistence & split AVC/AV1 DASH playback",
-          "Butter-Smooth 1 GB TV Performance: 8x–15x faster vertical D-Pad scroll & GPU Left Rail, isolated seekbar/stats ticks, zero SurfaceView leak",
-          "DJ / Party Mode (Hindi, Punjabi, Desi, Retro, EDM) + Interactive Play Queue Drawer + 1-Tap Chrome Sign-In & Direct In-App APK OTA Installer"
+          "YouTube-style draggable corner-snapping Floating In-App PiP on Phone swipe-down + gesture-clean Player without 10s/Play-Pause clutter",
+          "Multi-format MP4 (360p/480p/720p/1080p) & MP3 (128/192/320 kbps) downloader saving directly into Download/HelloTube/{Audio,Video} + Phone & TV Downloads tab",
+          "Resilient Chrome browser sign-in sync on resume + maxres/hq720 HD thumbnails & hydrated view counts, upload dates & channel avatars",
+          "Exact 7-option card 3-dot & TV Hold-OK menu: Play next, Watch Later, Save to playlist, Download video, Share, Not interested & Don't recommend channel"
         ],
         "changelog": [
+          "v2026.12.24.21.30: Added YouTube-style draggable Floating In-App PiP on Phone swipe-down; removed Play/Pause & 10s button clutter on Phone player controls; added Multi-Format Video (360p/480p/720p/1080p MediaMuxer MP4) & MP3 Audio (128/192/320 kbps) Downloader saving directly to Internal Storage Download/HelloTube/{Audio,Video} plus dedicated Downloads section on Phone Bottom Bar & TV Left Rail; fixed Chrome device login failing to reflect in-app after browser completion; upgraded thumbnails to maxresdefault/hq720 & fixed missing view counts, upload dates and channel avatars across renderers; and updated every video 3-dot & TV Hold-OK menu to the exact 7 actions with custom Playlist Picker, Not Interested & Channel Blocking.",
           "v2026.12.24.19.20: Fixed auto-generated & srv3 XML captions crashing ExoPlayer by normalizing caption URLs to WebVTT (fmt=vtt) across InnerTube & NewPipe plus automatic subtitle track failure recovery; upgraded thumbnails across TV, Phone & Shorts to HD 720p (hq720.jpg with hqdefault fallback and higher Coil decode targets); replaced the 'Call-Safe' text pill over videos with an icon-only phone badge; and fixed auto-generated CC selection highlighting.",
           "v2026.12.21.21.30: Added iOS & Android direct InnerTube stream fallback for music mixes & Content-ID tracks blocked on VR clients (resolving false UNPLAYABLE \"This video is not available\" errors), and automatically filtered upcoming/members-only/deleted/unplayable videos from feeds and history.",
           "v2026.12.21.02.37: Edge-to-edge Phone cutout strip positioning 'HelloTube [IN]' top-left & compact Time · Battery % top-right beside swipeable category chips with pinned right Search + Settings, seamless fullscreen player status-bar hiding, and full verified unit suite.",
@@ -2511,6 +2527,21 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.24.21.30",
+          "versionCode": 612242130,
+          "releaseDate": "2026-12-24 21:35 IST",
+          "apkFileName": "HelloTube-2026.12.24.21.30.apk",
+          "apkSize": "4.28 MB",
+          "apkSha256": "EC859DA565B56D403133DA91A7E9AA5E79D4FBCF540950710B275B7F56C638BB",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.21.30/HelloTube-2026.12.24.21.30.apk",
+          "changes": [
+            "Added YouTube-style draggable Floating In-App PiP overlay when swiping down in Phone portrait watch mode",
+            "Removed redundant Play/Pause & 10s skip buttons on Phone player controls; added Download CTA to Player, Card Menu, Phone Bottom Bar & TV Left Rail",
+            "Added Multi-Format Video (360p/480p/720p/1080p MP4) & MP3 Audio (128/192/320 kbps) downloader saving directly to Download/HelloTube/{Audio,Video}",
+            "Fixed Chrome browser device login sync on resume, upgraded thumbnails to maxresdefault/hq720, restored missing view/date/channel avatars, and standardized all 7 video card menu actions"
+          ]
+        },
         {
           "version": "2026.12.24.19.20",
           "versionCode": 612241920,
