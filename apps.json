@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-25T13:20:00+05:30",
+  "generatedAt": "2026-12-25T15:25:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -2577,25 +2577,25 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.25.03.08",
-        "versionCode": 612250308,
+        "version": "2026.12.25.15.00",
+        "versionCode": 612251500,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "4.34 MB",
-        "apkSha256": "4E2762B6CC0402833517CD01FFF5AB8CA8087D78934F4B2B8D31C9F69BC2DDD1",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.03.08/HelloTube-2026.12.25.03.08.apk",
+        "apkSize": "4.37 MB",
+        "apkSha256": "3C19DD7476872D799E7C1F4ED0C5837FEF885EF1B2F1BD3AB2894B845F6989BF",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.15.00/HelloTube-2026.12.25.15.00.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
-        "shortDesc": "4.34 MB ad-free YouTube for Android TV & Phone — YouTube-style overlay player controls & synced live captions, native status bar cutout header, YtMorph Subscriptions, You & 8-category Settings hub, multi-format MP4 & MP3 downloads, MediaSession lock-screen playback, DoH network recovery, fresh feeds & ad filtering.",
-        "about": "HelloTube replaces bloated YouTube clients with a 4.34 MB ad-free player built for Phone and Android TV: YouTube-style video hover overlay (center Play/Pause, bottom timestamp & action icons above flush seekbar, synced CC captions), native status bar with unclipped Home category chips, vertical Phone Subscriptions feed, YtMorph You profile/history/playlists hub & 8-category Settings, background MediaSession lock-screen notifications, MP4 (AVC/VP9/HLS MediaMuxer) & MP3 (128/192/320 kbps) downloads, DoH + network change recovery, and freshly ranked ad-free search & feeds.",
+        "shortDesc": "4.37 MB ad-free YouTube for Android TV & Phone — Hello Tube cutout strip with Time · Date · Battery pill, swipeable short sub-categories, breaking News & Local topic search, mood-aware Music, account profile sync, and clean non-overlapping overlays.",
+        "about": "HelloTube replaces bloated YouTube clients with a 4.37 MB ad-free player built for Phone and Android TV: clean Hello Tube cutout bar with Time · Date · Battery % pill, swipeable short-named sub-categories across All, News & Live, Music, and DJ / Party, breaking independent News & inline Local area/topic search, mood-aware Music (auto-picked + 1-tap vibe selector), full signed-in Google/YouTube account identity & avatar hydration, single-header Downloads/Playlists/Subscriptions/You tabs, YouTube-style overlay player controls, synced captions, MP4/MP3 downloads, and zero Shorts/spam leakage.",
         "summaryBullets": [
-          "YouTube-style video hover overlay: tap empty video to show/hide center Play/Pause, bottom timestamp & Download/Quality/Speed/CC/Share/Settings/Fullscreen icons over flush seekbar, plus synced live WebVTT captions",
-          "MediaSession foreground notification & lock-screen playback controls, plus Offline LOCAL_URI playback & DoH DNS + network change recovery",
-          "Multi-format MP4 (H.264/VP9/AV1/HLS MediaMuxer) & MP3 (128/192/320 kbps) downloads to Download/HelloTube/{Audio,Video}",
-          "Clean Phone UI: native Android status bar, unclipped Home categories, vertical Subscriptions feed, YtMorph You library tab, and 8-category Settings hub with zero duplicate toggles"
+          "Cutout strip + clean Phone UI: 'Hello Tube' top-left & 'Time · Date · Battery%' pill top-right, zero duplicate headers across Downloads/Playlists/Subscriptions/You, and non-overlapping Player controls",
+          "Swipeable short sub-categories across All, News & Live, Music, and DJ / Party with breaking independent News, inline Local topic search (e.g. area/city reports), and auto-picked Mood Music",
+          "Auto-synced Google/YouTube account name, handle & photo, hydrated views/dates/avatars everywhere, plus #shorts #live Home spam removal",
+          "Multi-format MP4 (H.264/VP9/AV1/HLS MediaMuxer) & MP3 (128/192/320 kbps) downloads, MediaSession lock-screen controls, and DoH network recovery"
         ],
         "changelog": [
+          "v2026.12.25.15.00: Restored top-left 'Hello Tube' cutout header + top-right 'Time · Date · Battery%' pill with transient system bar and clean Row 2 category + utility actions; eliminated duplicate headers on Downloads/Playlists and player overlay collisions (DJ MIX & Paused badge, Download dialog Close, Save on Liked videos); added HorizontalPager swipeable short-named sub-categories across All, News & Live, Music, and DJ / Party; prioritized breaking & fresh independent News (plus inline Local area/topic search), Mood-aware Music selector, auto-hydrated signed-in account name/photo/handle + cloud subscription channels, hydrated views/dates/avatars across feeds/history/playlists, and strict #shorts #live Home spam filtering.",
           "v2026.12.25.03.08: Added YouTube-style video hover controls (center Play/Pause, bottom timing + action icons above flush seekbar, single-tap toggle without accidental pause, auto-hide on Play) and synced live WebVTT/XML captions overlay; restored native Android status bar with unclipped 2-row Home header; upgraded Phone Subscriptions to vertical feed with channel & time filters and Library to YtMorph You tab; rebuilt Settings into 8 structured categories removing duplicated toggles and adding System Notification Settings link; fixed MediaSession playback notifications, offline LOCAL_URI downloads, DoH DNS + network-switch recovery, MP4 download availability via VP9/HLS/MediaMuxer PTS interleaving, Quality picker deduplication, Indian/English view count parsing, duration badge scanning, ad filtering, Search sort filters & fresh Home categories.",
-          "v2026.12.25.00.50: Fixed blurry/low-res thumbnails across Home, Search, Mini-Player, Floating PiP, Shorts, Playlists & Downloads using 4-tier progressive upgrades (maxresdefault -> hq720 -> sddefault -> hqdefault), Coil Precision.EXACT targets, and blank-videoId ytimg ?sqp= URL rewriting.",
           "v2026.12.25.00.50: Fixed blurry/low-res thumbnails across Home, Search, Mini-Player, Floating PiP, Shorts, Playlists & Downloads using 4-tier progressive upgrades (maxresdefault -> hq720 -> sddefault -> hqdefault), Coil Precision.EXACT targets, and blank-videoId ytimg ?sqp= URL rewriting.",
           "v2026.12.24.21.30: Added YouTube-style draggable Floating In-App PiP on Phone swipe-down; removed Play/Pause & 10s button clutter on Phone player controls; added Multi-Format Video (360p/480p/720p/1080p MediaMuxer MP4) & MP3 Audio (128/192/320 kbps) Downloader saving directly to Internal Storage Download/HelloTube/{Audio,Video} plus dedicated Downloads section on Phone Bottom Bar & TV Left Rail; fixed Chrome device login failing to reflect in-app after browser completion; upgraded thumbnails to maxresdefault/hq720 & fixed missing view counts, upload dates and channel avatars across renderers; and updated every video 3-dot & TV Hold-OK menu to the exact 7 actions with custom Playlist Picker, Not Interested & Channel Blocking.",
           "v2026.12.24.19.20: Fixed auto-generated & srv3 XML captions crashing ExoPlayer by normalizing caption URLs to WebVTT (fmt=vtt) across InnerTube & NewPipe plus automatic subtitle track failure recovery; upgraded thumbnails across TV, Phone & Shorts to HD 720p (hq720.jpg with hqdefault fallback and higher Coil decode targets); replaced the 'Call-Safe' text pill over videos with an icon-only phone badge; and fixed auto-generated CC selection highlighting.",
@@ -2615,6 +2615,20 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.25.15.00",
+          "versionCode": 612251500,
+          "releaseDate": "2026-12-25 15:25 IST",
+          "apkFileName": "HelloTube-2026.12.25.15.00.apk",
+          "apkSize": "4.37 MB",
+          "apkSha256": "3C19DD7476872D799E7C1F4ED0C5837FEF885EF1B2F1BD3AB2894B845F6989BF",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.15.00/HelloTube-2026.12.25.15.00.apk",
+          "changes": [
+            "Restored top-left Hello Tube cutout header + Time · Date · Battery % pill, zero duplicate headers across Downloads/Playlists/Subscriptions/You, and non-overlapping Phone Player controls",
+            "Added swipeable HorizontalPager short-named sub-categories across All, News & Live, Music, and DJ / Party with breaking independent News, Local area/topic search, and auto-picked Mood Music",
+            "Auto-synced Google/YouTube account identity, avatar & cloud subscriptions, hydrated views/dates/avatars everywhere, and stripped #shorts #live Home spam"
+          ]
+        },
         {
           "version": "2026.12.25.03.08",
           "versionCode": 612250308,

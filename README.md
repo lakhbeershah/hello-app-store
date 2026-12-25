@@ -17,7 +17,7 @@ Every APK and AAB published across the suite is reproducibly signed with the sha
 | <img src="assets/icons/hello-tv.png" width="44" alt="Hello IPTV" /> | **Hello IPTV** | `com.hello.tv` | `2026.12.25.12.50` | `3.42 MB` | 276 live channels + M3U import, swipe EPG drawer, PiP `MediaStyle` controls & native phone UI · [Repo](https://github.com/lakhbeershah/hello-tv) |
 | <img src="assets/icons/hello-gamebox.png" width="44" alt="Hello Gamebox" /> | **Hello Gamebox** | `com.hello.gamebox` | `2026.12.25.12.50` | `17.21 MB` | Retro NES console on Phone & TV + Wi-Fi companion gamepad with live Peer & Stop Remote notification · [Repo](https://github.com/lakhbeershah/hello-gamebox) |
 | <img src="assets/icons/hello-duplicate-remover.png" width="44" alt="Hello Duplicate File Remover" /> | **Hello Duplicate File Remover** | `com.hello.duplicateremover` | `2026.12.21.11.13` | `7.38 MB` | MD5 + byte-level exact duplicate photo, video, audio & document cleaner · Catalog-hosted |
-| <img src="assets/icons/hello-tube.png" width="44" alt="HelloTube" /> | **HelloTube** | `com.hello.tube` | `2026.12.25.03.08` | `4.34 MB` | SponsorBlock, PiP, Queue, Watch History & native Phone/TV playback without ads · [Repo](https://github.com/lakhbeershah/hello-tube) |
+| <img src="assets/icons/hello-tube.png" width="44" alt="HelloTube" /> | **HelloTube** | `com.hello.tube` | `2026.12.25.15.00` | `4.37 MB` | Cutout bar, swipeable sub-tabs, breaking News + Local search, Mood Music, SponsorBlock & ad-free TV/Phone · [Repo](https://github.com/lakhbeershah/hello-tube) |
 | <img src="assets/icons/hello-wardrobe.png" width="44" alt="Hello Wardrobe" /> | **Hello Wardrobe** | `com.hello.wardrobe` | `2026.12.24.19.20` | `4.15 MB` | Personal closet organizer, AI outfit studio & Android app/PWA catalog integration · Suite member |
 | <img src="assets/icons/hello-file-opener.png" width="44" alt="Hello File Opener" /> | **Hello File Opener** | `com.hello.fileopener` | `2026.12.25.12.40` | `4.00 MB` | Zero-chrome default viewer with per-format Video/Audio/Image/PDF/Word/Sheet/ZIP HUDs & direct caller Back · [Repo](https://github.com/lakhbeershah/hello-file-opener) |
 | <img src="assets/icons/hello-orientation.png" width="44" alt="Hello Rotation" /> | **Hello Rotation** | `com.hello.orientation` | `2026.12.25.12.50` | `1.07 MB` | Global 180°/360° orientation, Bed Mode hysteresis, Snapchat Anti-Hang Shield & Pause/Resume tray · [Repo](https://github.com/lakhbeershah/hello-orientation) |
@@ -32,6 +32,7 @@ All binaries updated in this release are built with Release R8/ProGuard optimiza
 
 | Artifact | Size | SHA-256 |
 | :--- | :---: | :--- |
+| `HelloTube-2026.12.25.15.00.apk` | `4.37 MB` | `3C19DD7476872D799E7C1F4ED0C5837FEF885EF1B2F1BD3AB2894B845F6989BF` |
 | `HelloAppStore-2026.12.25.12.50.apk` | `4.28 MB` | `9C91C8E3E2CEE619EFF62F63395C59048B2220FFA2076570AAD0D76BE52F77FB` |
 | `HelloFileOpener-2026.12.25.12.40.apk` | `4.00 MB` | `7AFC1A9BAA5F125ED1ED61E1A057CB0817EC9BD837FECA516AF1B66D872B242` |
 | `HelloFileManager-2026.12.25.12.45.apk` | `3.72 MB` | `C8DF5CB92563CBA29405CE578E41F1BBBE3B4B0A6A11A4C13CD77CD8129443E7` |
