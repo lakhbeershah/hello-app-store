@@ -1,36 +1,43 @@
-# Hello App Store
+# Hello App Store (`com.hello.appstore`)
 
-Official distribution hub for lightweight, ad-free **Android & Android TV** software crafted in **New Delhi, India** by **Lakhbeer Shah (Data Engineer)**.
+Native Android TV & Android Phone showcase and OTA app distributor for the **Hello Suite** by **Lakhbeer Shah** — published live at [lakhbeershah.github.io/hello-app-store](https://lakhbeershah.github.io/hello-app-store/).
 
-## Live Storefront
-- Hosted on GitHub Pages: **https://lakhbeershah.github.io/hello-app-store/**
+Every APK and AAB published across the suite is reproducibly signed with the shared release certificate (`51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B`) and carries its full SHA-256 checksum in [`apps.json`](apps.json) so Hello App Store and web users verify every binary before installation.
 
-## Hello TV Launcher Showcase (Captured Live on Xiaomi Android TV)
-| Control Center & Live RAM | 3-Tab Studio (Clock, Sound & AdGuard DNS) |
-|---|---|
-| ![Hello TV Launcher Control Center](screenshots/launcher-control.png) | ![Hello TV Launcher Studio Clock](screenshots/launcher-studio-clock.png) |
+---
 
-| Studio Layout Customizer | Permissions & Default Home |
-|---|---|
-| ![Hello TV Launcher Studio Layout](screenshots/launcher-studio-layout.png) | ![Hello TV Launcher Studio Permissions](screenshots/launcher-studio-perms.png) |
+## Hello Suite Showcase (13 Apps)
 
-| TV Home & App Dock | Live TV Preview |
-|---|---|
-| ![Hello TV Launcher Home](screenshots/launcher-home.png) | All screenshots captured live on Xiaomi Android TV (`1280×720`) |
+| Icon | App Name | Package ID | Version | Size | Highlights & Repository |
+| :---: | :--- | :--- | :--- | :---: | :--- |
+| <img src="assets/icons/hello-app-store.png" width="44" alt="Hello App Store" /> | **Hello App Store** | `com.hello.appstore` | `2026.12.25.12.50` | `4.28 MB` | Unified catalog, live `%` queue notifications, SHA-256 verification & OTA self-updates · [Store Web](https://github.com/lakhbeershah/hello-app-store) / [Android](https://github.com/lakhbeershah/hello-app-store-android) |
+| <img src="assets/icons/hello-tv-launcher.png" width="44" alt="Hello TV Launcher" /> | **Hello TV Launcher** | `com.hello.tvlauncher` | `2026.12.21.18.05` | `1.18 MB` | Minimal ad-free Android TV Leanback launcher & smart app dock · [Repo](https://github.com/lakhbeershah/hello-tv-launcher) |
+| <img src="assets/icons/hello-tv-browser.png" width="44" alt="Hello TV Browser" /> | **Hello TV Browser** | `com.hello.tvbrowser` | `2026.12.25.12.50` | `1.37 MB` | Compact Phone bar, 4-tier Brave-grade AdBlock, D-Pad pointer, Private Vault & `MediaStyle` audio · [Repo](https://github.com/lakhbeershah/hello-tv-browser) |
+| <img src="assets/icons/hello-file-manager.png" width="44" alt="Hello File Manager" /> | **Hello File Manager** | `com.hello.tvfilebox` | `2026.12.25.12.45` | `3.72 MB` | Phone & TV explorer, Empty Folder Cleaner, Wi-Fi HTTP Server + `MediaStyle` player & Office/PDF suite · [Repo](https://github.com/lakhbeershah/hello-tv-file-manager) |
+| <img src="assets/icons/hello-tv.png" width="44" alt="Hello IPTV" /> | **Hello IPTV** | `com.hello.tv` | `2026.12.25.12.50` | `3.42 MB` | 276 live channels + M3U import, swipe EPG drawer, PiP `MediaStyle` controls & native phone UI · [Repo](https://github.com/lakhbeershah/hello-tv) |
+| <img src="assets/icons/hello-gamebox.png" width="44" alt="Hello Gamebox" /> | **Hello Gamebox** | `com.hello.gamebox` | `2026.12.25.12.50` | `17.21 MB` | Retro NES console on Phone & TV + Wi-Fi companion gamepad with live Peer & Stop Remote notification · [Repo](https://github.com/lakhbeershah/hello-gamebox) |
+| <img src="assets/icons/hello-duplicate-remover.png" width="44" alt="Hello Duplicate File Remover" /> | **Hello Duplicate File Remover** | `com.hello.duplicateremover` | `2026.12.21.11.13` | `7.38 MB` | MD5 + byte-level exact duplicate photo, video, audio & document cleaner · Catalog-hosted |
+| <img src="assets/icons/hello-tube.png" width="44" alt="HelloTube" /> | **HelloTube** | `com.hello.tube` | `2026.12.25.03.08` | `4.34 MB` | SponsorBlock, PiP, Queue, Watch History & native Phone/TV playback without ads · [Repo](https://github.com/lakhbeershah/hello-tube) |
+| <img src="assets/icons/hello-wardrobe.png" width="44" alt="Hello Wardrobe" /> | **Hello Wardrobe** | `com.hello.wardrobe` | `2026.12.24.19.20` | `4.15 MB` | Personal closet organizer, AI outfit studio & Android app/PWA catalog integration · Suite member |
+| <img src="assets/icons/hello-file-opener.png" width="44" alt="Hello File Opener" /> | **Hello File Opener** | `com.hello.fileopener` | `2026.12.25.12.40` | `4.00 MB` | Zero-chrome default viewer with per-format Video/Audio/Image/PDF/Word/Sheet/ZIP HUDs & direct caller Back · [Repo](https://github.com/lakhbeershah/hello-file-opener) |
+| <img src="assets/icons/hello-orientation.png" width="44" alt="Hello Rotation" /> | **Hello Rotation** | `com.hello.orientation` | `2026.12.25.12.50` | `1.07 MB` | Global 180°/360° orientation, Bed Mode hysteresis, Snapchat Anti-Hang Shield & Pause/Resume tray · [Repo](https://github.com/lakhbeershah/hello-orientation) |
+| <img src="assets/icons/hello-media-studio.png" width="44" alt="Hello Media Studio" /> | **Hello Media Studio** | `com.hello.mediastudio` | `2026.12.25.11.15` | `1.97 MB` | Video→MP3, Audio Converter, Trimmer, Media3 Video Joiner, 28-template Collage Studio & Target-KB Image Lab · [Repo](https://github.com/lakhbeershah/hello-media-studio) |
+| <img src="assets/icons/hello-doc-scanner.png" width="44" alt="Hello Scan & Vault" /> | **Hello Scan & Vault** | `com.hello.docscanner` | `2026.12.25.11.15` | `4.56 MB` | CameraX batch scan, 4-corner loupe warp, Magic Color / Stamp boost, PDF E-Sign/Lock, ML Kit OCR & Biometric Vault · [Repo](https://github.com/lakhbeershah/hello-doc-scanner) |
 
-## Two Editions Inside One Store
-1. **Open-Source Apps (`.APK`)** — Full-featured direct sideload builds (includes bundled ROMs / curated 276-channel IPTV / Stream Hub tools).
-2. **Play Store Apps (`.APK` + `.AAB`)** — Policy-clean builds with zero third-party stream URLs, zero bundled ROMs, and signed Google Play App Bundles (`.aab`) ready for Play Console submission.
+---
 
-## Suite Catalog (`om-suite-v2`)
+## Latest Release Verification (`hello-suite-2026.12.25.12.50`)
 
-| App | Open-Source Package | Open-Source APK | Play Store Package | Play Store APK / `.AAB` |
-|---|---|---|---|---|
-| **Hello TV Launcher** | `com.hello.tvlauncher` (`3.0`) | 36.8 MB | `com.hello.tvlauncher` (`3.0`) | 36.8 MB APK · 18.5 MB `.AAB` |
-| **Hello TV Browser** | `com.hello.tvbrowser` (`2.0.0`) | 577 KB | `com.hello.tvbrowser` (`2.0.0`) | 568 KB APK · 819 KB `.AAB` |
-| **Hello TV File Manager** | `com.hello.tvfilebox` (`2.0.0`) | 99 KB | `com.hello.tvfilebox` (`2.0.0`) | 99 KB APK · 152 KB `.AAB` |
-| **Hello TV** | `com.hello.tv` (`1.6`) | 3.81 MB | `com.hello.tv` (`1.6.0` BYO-M3U) | 3.01 MB APK · 2.88 MB `.AAB` |
-| **Hello Gamebox** | `com.hello.gamebox` (`1.0`) | 16.7 MB | `com.hello.gamebox.remoteplay` (`1.0` Clean) | 1.78 MB APK · 2.63 MB `.AAB` |
+All binaries updated in this release are built with Release R8/ProGuard optimization, verified with Android `lintRelease`, unit-tested, and signed with the suite release key:
 
-## Integrity Verification
-Every `.apk` and `.aab` in `om-suite-v2` carries its SHA-256 checksum inside [`apps.json`](apps.json) so users and reviewers can verify downloads before installing on Android TV or uploading to Play Console.
+| Artifact | Size | SHA-256 |
+| :--- | :---: | :--- |
+| `HelloAppStore-2026.12.25.12.50.apk` | `4.28 MB` | `9C91C8E3E2CEE619EFF62F63395C59048B2220FFA2076570AAD0D76BE52F77FB` |
+| `HelloFileOpener-2026.12.25.12.40.apk` | `4.00 MB` | `7AFC1A9BAA5F125ED1ED61E1A057CB0817EC9BD837FECA516AF1B66D872B242` |
+| `HelloFileManager-2026.12.25.12.45.apk` | `3.72 MB` | `C8DF5CB92563CBA29405CE578E41F1BBBE3B4B0A6A11A4C13CD77CD8129443E7` |
+| `HelloBrowser-OpenSource-2026.12.25.12.50.apk` | `1.37 MB` | `28D9B4BE3895E49418763A73CE2D902104D9E936217F150D5D6E5DB15C17CCCA` |
+| `HelloTV-2026.12.25.12.50.apk` | `3.42 MB` | `9623DC724AE4731D96DECC438BA63C53FC604EC650F87B9DD43D82EAA7BF9C58` |
+| `HelloGamebox-2026.12.25.12.50.apk` | `17.21 MB` | `FB6F790AA2421EB88EAAF7F87B27658B3793D2F5B9EE8B7AF47DA37453C9776B` |
+| `HelloOrientation-2026.12.25.12.50.apk` | `1.07 MB` | `2D52D030A8454F7CF683233B948D61FA64D4CE20844A82F61999B729DCDB97E5` |
+
+> **Dual-Edition Releases:** `Hello TV Browser`, `Hello IPTV`, and `Hello Gamebox` also produce stripped `PlayStore` APKs & signed `.aab` bundles under `E:\HelloStudio\Output-Data\...\LATEST\` ready for Play Console submission (`*.clean` / `*.remoteplay`).

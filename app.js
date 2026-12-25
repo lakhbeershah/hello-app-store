@@ -83,6 +83,8 @@
     'hello-duplicate-remover': 'assets/icons/hello-duplicate-remover.png?v=61221',
     'hello-tube': 'assets/icons/hello-tube.png?v=61221',
     'hello-wardrobe': 'assets/icons/hello-wardrobe.png?v=612241650',
+    'hello-file-opener': 'assets/icons/hello-file-opener.png?v=612251240',
+    'hello-orientation': 'assets/icons/hello-orientation.png?v=612251240',
     'hello-media-studio': 'assets/icons/hello-media-studio.png?v=612251115',
     'hello-doc-scanner': 'assets/icons/hello-doc-scanner.png?v=612251115',
     'smarttube': 'assets/icons/smarttube.png?v=3299',
@@ -197,7 +199,7 @@
         <button type="button" class="app-tile tv-focusable ${isFoc ? 'is-focused' : ''}" data-action="detail" data-id="${esc(app.id)}">
           <span class="tile-status-dot">Get</span>
           <div class="tile-icon-box">
-            ${iconSrc ? `<img src="${esc(iconSrc)}" alt="${esc(app.name)}" loading="lazy" />` : ''}
+            ${iconSrc ? `<img src="${esc(iconSrc)}" alt="${esc(app.name)}" />` : ''}
           </div>
           <h2 class="tile-name">${esc(app.name)}</h2>
           <div class="tile-meta-mini">${ICO_STAR} ${esc(app.rating || '4.9')} · ${esc(ed?.apkSize || '')}</div>
