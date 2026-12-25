@@ -83,6 +83,8 @@
     'hello-duplicate-remover': 'assets/icons/hello-duplicate-remover.png?v=61221',
     'hello-tube': 'assets/icons/hello-tube.png?v=61221',
     'hello-wardrobe': 'assets/icons/hello-wardrobe.png?v=612241650',
+    'hello-media-studio': 'assets/icons/hello-media-studio.png?v=612251115',
+    'hello-doc-scanner': 'assets/icons/hello-doc-scanner.png?v=612251115',
     'smarttube': 'assets/icons/smarttube.png?v=3299',
   };
 

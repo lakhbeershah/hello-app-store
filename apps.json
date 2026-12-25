@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-25T03:18:00+05:30",
+  "generatedAt": "2026-12-25T11:55:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -2919,6 +2919,170 @@
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloOrientation-2026.12.25.00.50.apk",
           "changes": [
             "Initial release: 180/360 Rotation Controller with Bed Mode hysteresis, Snapchat Anti-Hang Shield, QS Tile & Screen Timeout controls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hello-media-studio",
+      "name": "Hello Media Studio",
+      "category": "Tools & Video · Media Lab",
+      "rating": "5.0",
+      "gradStart": "#2563EB",
+      "gradEnd": "#6D28D9",
+      "iconType": "mediastudio",
+      "iconUrl": "assets/icons/hello-media-studio.png?v=612251115",
+      "githubRepo": null,
+      "promoVideo": null,
+      "screenshots": [],
+      "permissions": [
+        "ANDROID PHOTO PICKER (Zero broad gallery permission — read-only selected photos & videos)",
+        "FOREGROUND_SERVICE_DATA_SYNC / POST_NOTIFICATIONS (Live % progress & Cancel during Video Join / Conversion)",
+        "SHARE SHEET / MEDIASTORE OUTPUT (Save & share MP3/M4A/WAV/FLAC, MP4, JPG/PNG, & PDF)"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "Video to MP3 & Multi-Format Audio Converter",
+          "desc": "Extract MP3 audio (128, 192, or 320 kbps) or convert tracks cleanly into MP3, M4A (AAC), WAV, or FLAC with on-device MediaCodec + LAME encoding."
+        },
+        {
+          "title": "Audio/Video Trimmer & Multi-Video Joiner",
+          "desc": "Cut video/audio clips with exact time ranges or stitch multiple MP4 clips sequentially at 720p/1080p using Media3 Transformer inside a Foreground Service."
+        },
+        {
+          "title": "ACTION_SEND Collage Studio (28 Templates)",
+          "desc": "Share 1-9 photos directly from Gallery or WhatsApp into 28 Grid/Bento/Magazine layouts with social presets (4:3, 1080p, Insta 1:1/4:5, Reels 9:16, FB, LinkedIn) & pinch/pan per cell."
+        },
+        {
+          "title": "Image Target-KB Lab & Batch Images to PDF",
+          "desc": "Shrink photos to exact form upload targets (e.g. 50 KB / 100 KB), upscale DPI/resolution without bloat, and compile multi-page A4/Letter PDFs."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "Hello Studio Community",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "Under 2 MB with instant Video-to-MP3 320 kbps, multi-clip joiner, exact KB image shrinker, and WhatsApp share-to-collage."
+        }
+      ],
+      "opensource": {
+        "packageId": "com.hello.mediastudio",
+        "version": "2026.12.25.11.15",
+        "versionCode": 612251115,
+        "minSdk": "Android 8.0+",
+        "targetSdk": "Android 15",
+        "apkSize": "1.97 MB",
+        "apkSha256": "FD1F9C8A2BFA6A5207935DEDD9415645CC70266CD398D8BA9E7212F91A295402",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.11.15/HelloMediaStudio-2026.12.25.11.15.apk",
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
+        "shortDesc": "Offline All-in-One Media Lab (1.97 MB) — Video to MP3 (128/192/320 kbps), Audio Converter, Trimmer, Media3 Video Joiner, 28-Template Share-Sheet Collage Studio, Target-KB Image Lab & PDF Maker.",
+        "about": "Hello Media Studio packs Video-to-MP3, Audio Format Converter (MP3/M4A/WAV/FLAC), Video & Audio Trimmer, Media3 Transformer Video Joiner, Share-Sheet 28-Template Social Collage Builder (Insta 1:1/4:5, Reels 9:16, FB, LinkedIn), exact Target-KB Image Reducer & Increaser, and Batch Images-to-PDF into a clean 1.97 MB Material 3 app with zero ads or trackers.",
+        "summaryBullets": [
+          "Video to MP3 (128/192/320 kbps) & M4A/WAV/FLAC Converter + Trimmer + Media3 Video Joiner with notification progress",
+          "Receives ACTION_SEND / ACTION_SEND_MULTIPLE straight into 28 Grid/Bento/Magazine collage templates with social presets",
+          "Binary-search Target-KB Image Reducer & Upscaler plus multi-page A4/Letter/Fit Images-to-PDF",
+          "Play-compliant Photo Picker & Scoped Storage — zero broad storage permissions, 100% offline processing"
+        ],
+        "changelog": [
+          "v2026.12.25.11.15: Initial release of Hello Media Studio (1.97 MB) with Video/Audio converter, trimmer, Media3 Transformer joiner, 28-template collage studio, exact Target-KB image lab, and batch PDF creator."
+        ]
+      },
+      "playstore": null,
+      "dualEditionButtons": false,
+      "versionHistory": [
+        {
+          "version": "2026.12.25.11.15",
+          "versionCode": 612251115,
+          "releaseDate": "2026-12-25 11:15 IST",
+          "apkFileName": "HelloMediaStudio-2026.12.25.11.15.apk",
+          "apkSize": "1.97 MB",
+          "apkSha256": "FD1F9C8A2BFA6A5207935DEDD9415645CC70266CD398D8BA9E7212F91A295402",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.11.15/HelloMediaStudio-2026.12.25.11.15.apk",
+          "changes": [
+            "Initial release: Video to MP3/M4A/WAV/FLAC, Trimmer, Media3 Video Joiner, 28-template Social Collage Builder, Image Size Lab & Batch PDF"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hello-doc-scanner",
+      "name": "Hello Scan & Vault",
+      "category": "Tools & Utilities · Doc Vault",
+      "rating": "5.0",
+      "gradStart": "#0F766E",
+      "gradEnd": "#1D4ED8",
+      "iconType": "docscanner",
+      "iconUrl": "assets/icons/hello-doc-scanner.png?v=612251115",
+      "githubRepo": null,
+      "promoVideo": null,
+      "screenshots": [],
+      "permissions": [
+        "CAMERA (Batch paper document capture with grid overlay & torch toggle)",
+        "USE_BIOMETRIC (Hardware fingerprint / face unlock for Private Vault)",
+        "PHOTO PICKER / SCOPED STORAGE (Import scans/PDFs & export encrypted .hvault backups)"
+      ],
+      "detailedFunctions": [
+        {
+          "title": "CameraX Batch Scan & 4-Corner Loupe Warp",
+          "desc": "Capture multi-page receipts, Aadhaar/IDs, deeds, and books or import photos, auto-detect document corners, and fine-tune with a zoomed corner magnifier loupe."
+        },
+        {
+          "title": "Magic Color, Crisp B&W & Stamp/Ink Boost Filters",
+          "desc": "Strip yellow paper haze and shadows cleanly into bright Magic Color, adaptive Crisp B&W, or blue Stamp & Ink Boost with real-time Brightness & Contrast tuning."
+        },
+        {
+          "title": "Highlighter, Saved E-Signature, Redact & PDF Suite",
+          "desc": "Mark lines with freehand/straight-line Highlighter, stamp saved E-Signatures, Whiteout/Redact sensitive fields, watermark pages, and Merge, Compress, or AES-Password lock PDFs."
+        },
+        {
+          "title": "Offline ML Kit OCR Vault & Encrypted .hvault Backup",
+          "desc": "Index scanned text completely offline for instant keyword search across Property, IDs, Bills, Medical, and Custom folders secured behind Biometric Lock."
+        }
+      ],
+      "reviews": [
+        {
+          "author": "Hello Studio Community",
+          "stars": 5,
+          "date": "Dec 2026",
+          "text": "Clean CamScanner alternative with zoomed corner warp, Magic Color, AES-locked PDFs, instant offline OCR search, and biometric vault."
+        }
+      ],
+      "opensource": {
+        "packageId": "com.hello.docscanner",
+        "version": "2026.12.25.11.15",
+        "versionCode": 612251115,
+        "minSdk": "Android 8.0+",
+        "targetSdk": "Android 15",
+        "apkSize": "4.56 MB",
+        "apkSha256": "9182D35981252F85BF8BDDA43870A02D3937913AC10CEF4CCB13CE97B9465497",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.11.15/HelloDocScanner-2026.12.25.11.15.apk",
+        "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
+        "shortDesc": "Offline Document Scanner, Multi-Page PDF Editor & Biometric Vault (4.56 MB) — 4-corner loupe warp, Magic Color / Crisp B&W, E-Sign, Redact, PDF Merge/Compress/Lock & ML Kit OCR Search.",
+        "about": "Hello Scan & Vault turns paper documents, contracts, bills, receipts, and IDs into crisp searchable PDFs stored in an encrypted biometric Room Vault. Includes CameraX batch scanning, zoomed corner loupe perspective correction, Stamp & Ink Boost filters, Highlighter/E-Signature/Whiteout/Watermark tools, PdfBox Merge/Compress/AES Password protection, offline ML Kit OCR indexing, and AES-GCM encrypted .hvault ZIP backups.",
+        "summaryBullets": [
+          "CameraX batch capture + draggable 4-corner warp with live corner magnifier loupe & ID card dual-side mode",
+          "5 paper-cleanup filters (Magic Color, Crisp B&W, Stamp & Ink Boost, Grayscale, Original) + Brightness/Contrast",
+          "Annotations (Highlighter, Saved E-Signature, Whiteout/Redact, Watermark) + PDF Merge, Compress & AES Lock",
+          "Offline ML Kit OCR text search, Room Vault folders, Biometric lock & encrypted .hvault backup/restore"
+        ],
+        "changelog": [
+          "v2026.12.25.11.15: Initial release of Hello Scan & Vault (4.56 MB) with batch CameraX scan, zoomed loupe perspective warp, document cleanup filters, E-Signature/Redact/Watermark, PDF tools, offline ML Kit OCR, and Biometric Vault."
+        ]
+      },
+      "playstore": null,
+      "dualEditionButtons": false,
+      "versionHistory": [
+        {
+          "version": "2026.12.25.11.15",
+          "versionCode": 612251115,
+          "releaseDate": "2026-12-25 11:15 IST",
+          "apkFileName": "HelloDocScanner-2026.12.25.11.15.apk",
+          "apkSize": "4.56 MB",
+          "apkSha256": "9182D35981252F85BF8BDDA43870A02D3937913AC10CEF4CCB13CE97B9465497",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.11.15/HelloDocScanner-2026.12.25.11.15.apk",
+          "changes": [
+            "Initial release: Batch CameraX Document Scanner, 4-Corner Loupe Warp, Filters, E-Sign/PDF Suite, Offline OCR & Biometric Vault"
           ]
         }
       ]
