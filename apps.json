@@ -17,7 +17,9 @@
     "apkSha256": "D2E88F669408BEEF332F6E6651A0C312BA1439F78C320DBF8BB96745153770D2",
     "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.00.50/HelloAppStore-2026.12.25.00.50.apk",
     "iconUrl": "assets/icons/hello-app-store.png?v=612250050",
-    "changelog": "v2026.12.25.00.50: Added Hello File Opener (com.hello.fileopener) and Hello Rotation & Screen Control (com.hello.orientation) package detection, Tools category filters, and vector fallbacks.",
+    "changelog": [
+      "v2026.12.25.00.50: Added Hello File Opener (com.hello.fileopener) and Hello Rotation & Screen Control (com.hello.orientation) package detection, Tools category filters, and vector fallbacks."
+    ],
     "version": "2026.12.25.00.50"
   },
   "apps": [
