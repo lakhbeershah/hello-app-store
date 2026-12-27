@@ -74,17 +74,17 @@
   }
 
   const APP_ICONS = {
-    'hello-app-store': 'assets/icons/hello-app-store.png?v=61272',
+    'hello-app-store': 'assets/icons/hello-app-store.png?v=612251250',
     'hello-tv-launcher': 'assets/icons/hello-tv-launcher.png?v=61272',
     'hello-tv-browser': 'assets/icons/hello-tv-browser.png?v=61272',
     'hello-tv-file-manager': 'assets/icons/hello-file-manager.png?v=61272',
     'hello-tv': 'assets/icons/hello-tv.png?v=61272',
-    'hello-gamebox': 'assets/icons/hello-gamebox.png?v=61221',
-    'hello-duplicate-remover': 'assets/icons/hello-duplicate-remover.png?v=61221',
-    'hello-tube': 'assets/icons/hello-tube.png?v=61221',
+    'hello-gamebox': 'assets/icons/hello-gamebox.png?v=612210954',
+    'hello-duplicate-remover': 'assets/icons/hello-duplicate-remover.png?v=612101535',
+    'hello-tube': 'assets/icons/hello-tube.png?v=612201715',
     'hello-wardrobe': 'assets/icons/hello-wardrobe.png?v=612241650',
     'hello-file-opener': 'assets/icons/hello-file-opener.png?v=612251240',
-    'hello-orientation': 'assets/icons/hello-orientation.png?v=612251240',
+    'hello-orientation': 'assets/icons/hello-orientation.png?v=612250050',
     'hello-media-studio': 'assets/icons/hello-media-studio.png?v=612251115',
     'hello-doc-scanner': 'assets/icons/hello-doc-scanner.png?v=612251115',
     'smarttube': 'assets/icons/smarttube.png?v=3299',

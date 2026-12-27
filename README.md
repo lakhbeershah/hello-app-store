@@ -26,19 +26,24 @@ Every APK and AAB published across the suite is reproducibly signed with the sha
 
 ---
 
-## Latest Release Verification (`hello-suite-2026.12.25.12.50`)
+## Latest Release Verification (`hello-suite-2026.12.25.19.00`)
 
-All binaries updated in this release are built with Release R8/ProGuard optimization, verified with Android `lintRelease`, unit-tested, and signed with the suite release key:
+All binaries published across the suite are built with Release R8/ProGuard optimization, verified with Android `lintRelease`, unit-tested, and signed with the suite release key:
 
 | Artifact | Size | SHA-256 |
 | :--- | :---: | :--- |
-| `HelloTube-2026.12.25.19.00.apk` | `4.42 MB` | `BF0E385DCB0965A629D8BF80C5F527A9D9FA539A0AB13D69FB6A7B9856DC2045` |
 | `HelloAppStore-2026.12.25.12.50.apk` | `4.28 MB` | `9C91C8E3E2CEE619EFF62F63395C59048B2220FFA2076570AAD0D76BE52F77FB` |
-| `HelloFileOpener-2026.12.25.12.40.apk` | `4.00 MB` | `7AFC1A9BAA5F125ED1ED61E1A057CB0817EC9BD837FECA516AF1B66D872B242` |
-| `HelloFileManager-2026.12.25.12.45.apk` | `3.72 MB` | `C8DF5CB92563CBA29405CE578E41F1BBBE3B4B0A6A11A4C13CD77CD8129443E7` |
+| `HelloWardrobe-2026.12.24.19.20.apk` | `4.15 MB` | `BAAC394AFCAD3EBFACD6844493D1917A7D173876EC4A4638CD354C6ABD38762D` |
+| `HelloTvLauncher-2026.12.21.18.05.apk` | `1.18 MB` | `7DA11B64A1A511C74BA7D6790E45A90923627D9263AD1155495A9DECE2254FF2` |
 | `HelloBrowser-OpenSource-2026.12.25.12.50.apk` | `1.37 MB` | `28D9B4BE3895E49418763A73CE2D902104D9E936217F150D5D6E5DB15C17CCCA` |
+| `HelloFileManager-2026.12.25.12.45.apk` | `3.72 MB` | `C8DF5CB92563CBA29405CE578E41F1BBBE3B4B0A6A11A4C13CD77CD8129443E7` |
 | `HelloTV-2026.12.25.12.50.apk` | `3.42 MB` | `9623DC724AE4731D96DECC438BA63C53FC604EC650F87B9DD43D82EAA7BF9C58` |
 | `HelloGamebox-2026.12.25.12.50.apk` | `17.21 MB` | `FB6F790AA2421EB88EAAF7F87B27658B3793D2F5B9EE8B7AF47DA37453C9776B` |
+| `HelloDuplicateRemover-2026.12.21.11.13.apk` | `7.38 MB` | `6592D139A70F2EBFCD780D237B2C500C8217E74EDED5EC9736E3909840CA2205` |
+| `HelloTube-2026.12.25.19.00.apk` | `4.42 MB` | `BF0E385DCB0965A629D8BF80C5F527A9D9FA539A0AB13D69FB6A7B9856DC2045` |
+| `HelloFileOpener-2026.12.25.12.40.apk` | `4.00 MB` | `7AFC1A9BAA5F125ED1ED61E1A057CB50817EC9BD837FECA516AF1B66D872B242` |
 | `HelloOrientation-2026.12.25.12.50.apk` | `1.07 MB` | `2D52D030A8454F7CF683233B948D61FA64D4CE20844A82F61999B729DCDB97E5` |
+| `HelloMediaStudio-2026.12.25.11.15.apk` | `1.97 MB` | `FD1F9C8A2BFA6A5207935DEDD9415645CC70266CD398D8BA9E7212F91A295402` |
+| `HelloDocScanner-2026.12.25.11.15.apk` | `4.56 MB` | `9182D35981252F85BF8BDDA43870A02D3937913AC10CEF4CCB13CE97B9465497` |
 
 > **Dual-Edition Releases:** `Hello TV Browser`, `Hello IPTV`, and `Hello Gamebox` also produce stripped `PlayStore` APKs & signed `.aab` bundles under `E:\HelloStudio\Output-Data\...\LATEST\` ready for Play Console submission (`*.clean` / `*.remoteplay`).

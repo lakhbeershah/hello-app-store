@@ -549,21 +549,6 @@
       "dualEditionButtons": false,
       "versionHistory": [
         {
-          "version": "2026.12.24.21.30",
-          "versionCode": 612242130,
-          "releaseDate": "2026-12-24 21:35 IST",
-          "apkFileName": "HelloTube-2026.12.24.21.30.apk",
-          "apkSize": "4.28 MB",
-          "apkSha256": "EC859DA565B56D403133DA91A7E9AA5E79D4FBCF540950710B275B7F56C638BB",
-          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.21.30/HelloTube-2026.12.24.21.30.apk",
-          "changes": [
-            "Added YouTube-style draggable Floating In-App PiP overlay when swiping down in Phone portrait watch mode",
-            "Removed redundant Play/Pause & 10s skip buttons on Phone player controls; added Download CTA to Player, Card Menu, Phone Bottom Bar & TV Left Rail",
-            "Added Multi-Format Video (360p/480p/720p/1080p MP4) & MP3 Audio (128/192/320 kbps) downloader saving directly to Download/HelloTube/{Audio,Video}",
-            "Fixed Chrome browser device login sync on resume, upgraded thumbnails to maxresdefault/hq720, restored missing view/date/channel avatars, and standardized all 7 video card menu actions"
-          ]
-        },
-        {
           "version": "2026.12.24.19.20",
           "versionCode": 612241920,
           "releaseDate": "2026-12-24 19:21 IST",
@@ -725,34 +710,6 @@
         "com.gathin.tvhome"
       ],
       "versionHistory": [
-        {
-          "version": "2026.12.25.12.45",
-          "versionCode": 612251245,
-          "releaseDate": "2026-12-25 12:45 IST",
-          "apkFileName": "HelloFileManager-2026.12.25.12.45.apk",
-          "apkSize": "3.72 MB",
-          "apkSha256": "C8DF5CB92563CBA29405CE578E41F1BBBE3B4B0A6A11A4C13CD77CD8129443E7",
-          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.12.50/HelloFileManager-2026.12.25.12.45.apk",
-          "changes": [
-            "Unified display name as Hello File Manager, restored native Phone status bar, switched Portrait Category Grid to 3 columns with 16dp margins",
-            "Added background MediaStyle audio service & persistent Wi-Fi Transfer notification with 1-tap Stop Server action"
-          ]
-        },
-        {
-          "version": "2026.12.24.19.40",
-          "versionCode": 612241940,
-          "releaseDate": "2026-12-24 19:45 IST",
-          "apkFileName": "HelloTvFileManager-2026.12.24.19.40.apk",
-          "apkSize": "3.71 MB",
-          "apkSha256": "1DD8196AF7D71C979FDF162A8BBFC1865B09A92BAA0E9AEA064D753A7B92948B",
-          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.24.19.45/HelloTvFileManager-2026.12.24.19.40.apk",
-          "changes": [
-            "Fixed reopen startup freeze by moving report cache decoding, breakdown hydration & Home StatFs/directory counts off the UI thread",
-            "Streamlined Phone Home & Bottom Bar: hidden toggleable Search bar, removed duplicate Internal Storage card, bottom Files tab & 'Browse All Files' item",
-            "Clickable STORAGE card opens Internal Storage Explorer directly; clickable MEMORY card opens RAM & App Cache cleaner bottom sheet",
-            "Added safe leaf-first Empty Folder Cleaner protecting system and standard folders + distraction-free fullscreen external file opening"
-          ]
-        },
         {
           "version": "2026.12.21.18.05",
           "versionCode": 612211805,
@@ -2900,7 +2857,7 @@
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "4.00 MB",
-        "apkSha256": "7AFC1A9BAA5F125ED1ED61E1A057CB0817EC9BD837FECA516AF1B66D872B242",
+        "apkSha256": "7AFC1A9BAA5F125ED1ED61E1A057CB50817EC9BD837FECA516AF1B66D872B242",
         "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.12.50/HelloFileOpener-2026.12.25.12.40.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "4.00 MB Zero-Chrome Default File Viewer with per-format Video/Audio/Image/PDF/Doc/Sheet/ZIP HUDs, MediaStyle background audio & instant Back-to-caller navigation.",
@@ -2924,7 +2881,7 @@
           "releaseDate": "2026-12-25 12:40 IST",
           "apkFileName": "HelloFileOpener-2026.12.25.12.40.apk",
           "apkSize": "4.00 MB",
-          "apkSha256": "7AFC1A9BAA5F125ED1ED61E1A057CB0817EC9BD837FECA516AF1B66D872B242",
+          "apkSha256": "7AFC1A9BAA5F125ED1ED61E1A057CB50817EC9BD837FECA516AF1B66D872B242",
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.12.50/HelloFileOpener-2026.12.25.12.40.apk",
           "changes": [
             "Format-tailored HUDs across Video, Audio, Image, PDF, Word/Text, Spreadsheet & ZIP (no irrelevant document tools on media/images)",
