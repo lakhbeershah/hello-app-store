@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-30T19:25:00+05:30",
+  "generatedAt": "2026-12-30T20:05:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -2235,13 +2235,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.orientation",
-        "version": "2026.12.30.19.00",
-        "versionCode": 612301900,
+        "version": "2026.12.30.20.05",
+        "versionCode": 612302005,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "1.07 MB",
-        "apkSha256": "DF95265F66DF57EC06EE9059B9D545C15651918AD07AB086B296D32A1D48FA55",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloOrientation-2026.12.30.19.00.apk",
+        "apkSize": "1.12 MB",
+        "apkSha256": "08846BB68388827FB0F3910A2F2106FE0BCA35CCA0E4ABF8AA9C47DC4F5C61CE",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.20.05/HelloOrientation-2026.12.30.20.05.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "1.07 MB 180 deg Reverse Portrait & 360 deg Rotation Controller with >=450ms Bed Mode hysteresis, Snapchat Anti-Hang Shield, ongoing Pause/Resume notification, QS Tile & Screen Timeout controls.",
         "about": "Take complete control over Android screen rotation and sleep behavior. Unlocks 180 deg Reverse Portrait and 360 deg rotation globally using an untouchable 0x0 system overlay with quick notification Pause/Resume & Notification Settings controls while shielding Snapchat, cameras, and UPI scanners from orientation flip-flop hangs.",
@@ -2251,6 +2251,7 @@
           "Pre-seeded Anti-Hang Shield bypasses Snapchat, Camera2 & UPI scanners + Quick Settings Tile & Screen Timeout presets in 1.07 MB"
         ],
         "changelog": [
+          "v2026.12.30.20.05: Added compact 6-icon notification control strip (360°, 0°, 90°, 180°, 270°, Off) requiring zero scrolling, with active-angle highlight and Light/Dark contrast. Simplified Home screen: removed Control Shade & Status Icon card and redundant Pause button; moved Anti-Hang Shield app list behind a single button card opening a Modal Bottom Sheet; streamlined Orientation Mode grid to 6 crisp tiles (360°, 0°, 90°, 180°, 270°, Bed).",
           "v2026.12.30.19.00: Fixed bug where tapping the ON button or Quick Settings tile did nothing when the rotation service was stopped — now cleanly starts the foreground rotation service and launches overlay permission prompt when needed. Hardened Android 13+/14+ foreground service startup ordering and RECEIVER_NOT_EXPORTED registration with a 1x1 overlay anchor.",
           "v2026.12.25.12.50: Added quick Pause/Resume action to the ongoing rotation service notification and an in-app Notification Settings shortcut for toggling persistent tray visibility cleanly.",
           "v2026.12.25.00.50: Initial release of Hello Rotation & Screen Control (1.07 MB) with 180 deg Reverse Portrait, hysteresis Bed Mode, Snapchat Anti-Hang Shield, QS Tile & Screen Timeout controls."
@@ -2259,6 +2260,19 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.30.20.05",
+          "versionCode": 612302005,
+          "releaseDate": "2026-12-30 20:05 IST",
+          "apkFileName": "HelloOrientation-2026.12.30.20.05.apk",
+          "apkSize": "1.12 MB",
+          "apkSha256": "08846BB68388827FB0F3910A2F2106FE0BCA35CCA0E4ABF8AA9C47DC4F5C61CE",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.20.05/HelloOrientation-2026.12.30.20.05.apk",
+          "changes": [
+            "Added compact 6-icon notification control strip (360°, 0°, 90°, 180°, 270°, Off) requiring zero scrolling, with active-angle highlight and Light/Dark contrast.",
+            "Simplified Home screen: removed Control Shade & Status Icon card and redundant Pause button; moved Anti-Hang Shield app list behind a single button card opening a Modal Bottom Sheet; streamlined Orientation Mode grid to 6 crisp tiles (360°, 0°, 90°, 180°, 270°, Bed)."
+          ]
+        },
         {
           "version": "2026.12.30.19.00",
           "versionCode": 612301900,
