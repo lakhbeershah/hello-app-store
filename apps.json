@@ -878,13 +878,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvbrowser",
-        "version": "2026.12.30.19.15",
-        "versionCode": 612301915,
+        "version": "2026.12.30.23.25",
+        "versionCode": 612302325,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "1.37 MB",
-        "apkSha256": "0C5496B70923A57AEB44438157FDD2CCBD4E61563CE808B9009864FA9C6B96AD",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloBrowser-OpenSource-2026.12.30.19.15.apk",
+        "apkSize": "1.38 MB",
+        "apkSha256": "8D08B243757D136085395014A3FE1C81569406B1F94180A882C61D7BFC260068",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.23.25/HelloBrowser-OpenSource-2026.12.30.23.25.apk",
         "shortDesc": "100% fullscreen TV & Phone browser with compact mobile bar, rich MediaStyle background audio & download notifications, 4-tier Brave-grade AdBlock, synced Private Vault & smooth D-Pad cursor.",
         "about": "Hello TV Browser (Open-Source Edition) delivers fast browsing on Android Phones (compact 44dp top bar with Shield & Forward, 4-column bookmarks grid, rich MediaStyle background audio & live download notifications) and Android TVs. Features Hello App Store on Speed Dial, built-in Downloads manager + Image Viewer, scrollable Quick Menu & PIN Vault dialogs, and 4-mode Brave-grade AdBlock.",
         "summaryBullets": [
@@ -894,6 +894,7 @@
           "Android TV D-Pad pointer, Red-bordered Incognito Private Home (5 pins & 4 tabs) & Hold-OK / Long-Press parity"
         ],
         "changelog": [
+          "v2026.12.30.23.25: Added compact pointer-anchored Hold-OK 4-way cross menu on TV (no fullscreen scrim, opaque dark pills, auto-hides mouse arrow, 120ms pop animation, corner-clamped, Hold-OK actions: URL ↑, Home ←, Mode →, Tools ↓, Reload OK). Fixed BACK key ACTION_UP leak when closing cross menu so BACK stays on page; Hold-BACK reliably goes Forward. Converted TV Left Rail to auto-collapsing 64dp icon rail (expands to 208dp on focus) and removed visible Private Vault buttons (secret Konami ↑↑↓↓←←→→ on TV, long-press Tabs [1] on Phone). Upgraded Pointer & Scroll Settings with 10-step cobalt bars and clear primary Done button. Docked Tools Drawer cleanly on right edge over live webpages.",
           "v2026.12.30.19.15: Redesigned Android TV Home with a modern D-pad Left Navigation Rail featuring quick Back, Forward & Refresh controls, Home, Active Page, Downloads, Edit 8 Pins, Private Vault, live AdBlock Shield & Settings. Replaced Phone 3-dots centered popup with a Chrome-style anchored overflow menu (top icon bar for Back/Forward/Refresh/Home/Copy URL + vertical actions). Fixed duplicate 'SP' badge on Game Links (now crisp amber 'GL') and synced Shield tier readout across rail & badges.",
           "v2026.12.30.18.31: Replaced remaining neon cyan/raw-red remnants in Browser logo, private border, and stream_hub.html with M3 Cobalt/Obsidian tokens.",
           "v2026.12.25.12.50: Upgraded BackgroundAudioService to rich MediaStyle notifications with current page title/host, Play/Pause, Mute & Stop actions; added live % Download Progress/Complete notifications; compacted Phone top chrome bar (44dp) with inline AdBlock Shield tap + Forward navigation and switched Phone bookmarks to a clean 4-column grid.",
@@ -910,6 +911,21 @@
         "com.clean.browser"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.30.23.25",
+          "versionCode": 612302325,
+          "releaseDate": "2026-12-30 23:25 IST",
+          "apkFileName": "HelloBrowser-OpenSource-2026.12.30.23.25.apk",
+          "apkSize": "1.38 MB",
+          "apkSha256": "8D08B243757D136085395014A3FE1C81569406B1F94180A882C61D7BFC260068",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.23.25/HelloBrowser-OpenSource-2026.12.30.23.25.apk",
+          "changes": [
+            "Compact pointer-anchored Hold-OK 4-way cross menu on TV (no fullscreen scrim, opaque dark pills, auto-hides mouse arrow, 120ms pop animation, corner-clamped: URL ↑, Home ←, Mode →, Tools ↓, Reload OK).",
+            "Fixed BACK key ACTION_UP leak when closing cross menu so BACK stays on page; Hold-BACK reliably goes Forward.",
+            "Auto-collapsing 64dp TV Left Rail (expands to 208dp on D-pad focus) and removed visible Private Vault buttons (secret Konami ↑↑↓↓←←→→ on TV, long-press Tabs [1] on Phone).",
+            "Upgraded Pointer & Scroll Settings with 10-step cobalt progress bars and clear primary Done CTA; docked Tools Drawer on right edge over live webpages."
+          ]
+        },
         {
           "version": "2026.12.30.19.15",
           "versionCode": 612301915,
