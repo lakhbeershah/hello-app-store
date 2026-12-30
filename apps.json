@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-30T18:43:00+05:30",
+  "generatedAt": "2026-12-30T18:52:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -1291,13 +1291,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tv",
-        "version": "2026.12.30.18.14",
-        "versionCode": 612301814,
+        "version": "2026.12.30.18.50",
+        "versionCode": 612301850,
         "minSdk": "Android 7.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "3.42 MB",
-        "apkSha256": "96F1A19D0E181E1CECAE14C89E8068F73AFEC20CC248E5A63C61276D6B31A4E0",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.18.31/HelloTV-2026.12.30.18.14.apk",
+        "apkSize": "3.43 MB",
+        "apkSha256": "1C07F41F9DA2CE9433EAAB8D0E60FE78DDDA74201A60386022DF859CC830FAE6",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.18.50/HelloTV-2026.12.30.18.50.apk",
         "shortDesc": "276-channel live IPTV TV & Phone player with native Phone status bar, unclipped portrait controls, quiet video-area tuning indicator, PiP MediaStyle notifications & custom M3U support.",
         "about": "Hello IPTV (Open Source Edition, com.hello.tv) bundles the 276-channel live IPTV guide plus custom M3U playlist import, with native Android phone status bar visibility, unclipped wrapping Portrait action controls, subtle bottom-left video-area 'Tuning channel...' status pill, PiP/background MediaStyle Mute & Close controls, swipe Guide Drawer animation, Hold-OK / Long-Press Channel Modal, and clean Back hierarchy.",
         "summaryBullets": [
@@ -1307,11 +1307,11 @@
           "276 curated live IPTV channels ready immediately with custom M3U import and clean Android TV D-Pad navigation"
         ],
         "changelog": [
+          "v2026.12.30.18.50: Smooth slide-up auto-hide for top HUD (360p/time/CH), unconditional auto-skip on failed/10s-timed-out channels (zero click needed), instant GPU Guide open with live top-right mini-TV video window (0.2px exact slot alignment + debounced Up/Down mini-TV preview + smooth zoom back on OK/Back), cleaned right preview panel (removed logo/ZHD header & Watch button; kept Now Playing, Up Next & single Add to Favorites), and balanced TV Guide column widths.",
           "v2026.12.30.18.14: Fixed stale opensource flavor index.html (restores auto-PiP & Notification Mute), added 12s tuning/stall watchdog, Offline badges & smart CH+/CH- dead-stream skip, Recent Channels & Last Channel recall, IndexedDB large M3U storage, 4x2 Weather HUD City picker, Android 13+ runtime POST_NOTIFICATIONS, live TV CH HUD sync, removed Chromium Cast overlay icon, and eliminated long channel-name badge overlap.",
           "v2026.12.25.12.50: Removed Phone custom cutout HUD bar and kept native Android status bar visible; wrapped Portrait inline controls cleanly without bottom/right clipping and tucked a subtle 'TUNING CHANNEL...' pill inside the video surface; added IptvMediaService with PiP-only MediaStyle Mute & Close notification controls.",
           "v2026.12.21.18.45: Fixed JavaScript Temporal Dead Zone startup crash in docked Phone Portrait mode (live HUD clock, category icons, and instant 276-channel guide deck now render immediately) and eliminated Chromium default gray video placeholder icon.",
-          "v2026.12.21.11.55: Material 3 Live TV & Phone EPG redesign — flat tonal Light/Dark + TV palette, inline Material SVG icons replacing all EPG/toolbar emojis, crisp D-Pad focus highlights, and M3 native search/M3U dialogs.",
-          "v2026.12.21.03.00: Fixed Portrait Phone half-screen blank voids with a docked 16:9 player beneath 'Hello IPTV · LIVE' cutout HUD + Time/Battery%, inline playback touch controls, always-visible searchable channel guide deck beneath video, and preserved Landscape/TV fullscreen."
+          "v2026.12.21.11.55: Material 3 Live TV & Phone EPG redesign — flat tonal Light/Dark + TV palette, inline Material SVG icons replacing all EPG/toolbar emojis, crisp D-Pad focus highlights, and M3 native search/M3U dialogs."
         ],
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B"
       },
@@ -1323,6 +1323,18 @@
         "com.hinditv.live"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.30.18.50",
+          "versionCode": 612301850,
+          "releaseDate": "2026-12-30 18:50 IST",
+          "apkFileName": "HelloTV-2026.12.30.18.50.apk",
+          "apkSize": "3.43 MB",
+          "apkSha256": "1C07F41F9DA2CE9433EAAB8D0E60FE78DDDA74201A60386022DF859CC830FAE6",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.18.50/HelloTV-2026.12.30.18.50.apk",
+          "changes": [
+            "v2026.12.30.18.50: Smooth slide-up auto-hide for top HUD (360p/time/CH), unconditional auto-skip on failed/10s-timed-out channels (zero click needed), instant GPU Guide open with live top-right mini-TV video window (0.2px exact slot alignment + debounced Up/Down mini-TV preview + smooth zoom back on OK/Back), cleaned right preview panel (removed logo/ZHD header & Watch button; kept Now Playing, Up Next & single Add to Favorites), and balanced TV Guide column widths."
+          ]
+        },
         {
           "version": "2026.12.30.18.14",
           "versionCode": 612301814,
@@ -1411,18 +1423,6 @@
           "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.21.45.apk",
           "changes": [
             "v2026.12.19.21.45: Left-sidebar live search input (removes center search clutter), instant TV soft-keyboard trigger, and punctuation-insensitive token search matching."
-          ]
-        },
-        {
-          "version": "2026.12.19.21.35",
-          "versionCode": 612192135,
-          "releaseDate": "2026-12-19 21:31 IST",
-          "apkFileName": "HelloTV-2026.12.19.21.35.apk",
-          "apkSize": "3.40 MB",
-          "apkSha256": "4829EEF102C5566C9BD6EF22A62E3D638FD7D0A2EF1A4B7D6A9415A7807DDD6C",
-          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.19/HelloTV-2026.12.19.21.35.apk",
-          "changes": [
-            "v2026.12.19.21.35: Seamless TV guide remote (only OK opens Guide; Left no longer triggers menu while watching), single orange focus highlight + animated live playing wave icon, edge-to-edge couch-readable left category sidebar with Search above Favorites & All Channels removed, and cleaner divider-free channel list starting directly at Ch 001 News."
           ]
         }
       ],
