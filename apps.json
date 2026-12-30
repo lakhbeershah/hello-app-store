@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-30T21:22:00+05:30",
+  "generatedAt": "2026-12-30T21:30:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -1948,13 +1948,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.30.19.25",
-        "versionCode": 612301925,
+        "version": "2026.12.30.21.30",
+        "versionCode": 612302130,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "4.42 MB",
-        "apkSha256": "3AF612EF4539815BF97376BF181EC6886B5123B70D2A11A8CEDA96C796B52418",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloTube-2026.12.30.19.25.apk",
+        "apkSha256": "8AFC2B35E6BF3D180400D25856ACA77BDCE3D7F69889CD5D320D01817AE76081",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.21.30/HelloTube-2026.12.30.21.30.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "4.42 MB ad-free YouTube client modeled after ReVanced — Hello Tube cutout strip + Time · Date · Battery pill, Compass Explore drawer (+ YouTube Studio launcher), personalized 'All' & 'New to you' continuation feeds, multi-page ExoPlayer Shorts with tap-to-pause & scrubber bar, compact Watch player + live Comments modal, 5-tab bottom bar (Home/Shorts/Downloads/Subs/You), Recommended Downloads, and custom-DPI landscape fix.",
         "about": "HelloTube delivers a 4.42 MB ad-free YouTube experience combining ReVanced phone ergonomics with fast Android TV D-Pad navigation: top-left Hello Tube cutout bar with Time · Date · Battery % pill, Compass Explore drawer (Charts, Music, Movies & TV, Live, Gaming, News, Podcasts, DJ / Party, Playlists & YouTube Studio launcher), dynamic Browse chip feeds ('All' and 'New to you'), full-screen paginated ExoPlayer Shorts with tap play/pause, paused red scrubber bar and 3-dot sheet, single-row Watch actions + live Comments sheet + Lock screen + 1-tap PiP controls, Downloads tab replacing Create with recommended offline picks, Subscriptions 'All' channels sheet, Search autofill arrows, and custom-DPI safe phone landscape scaling.",
@@ -1965,6 +1965,7 @@
           "Downloads, Subscriptions & Responsive Scaling: 'Your downloads' + 'Recommended downloads' compact rows, Subscriptions right-pinned 'All' channels modal, Search autofill arrows, and >=600dp landscape tablet threshold"
         ],
         "changelog": [
+          "v2026.12.30.21.30: Fixed TV Left-focus stale closure bug so pressing Left from News/Music/DJ returns directly to the active rail item; tightened rail animation to 110ms for snappier TV navigation. Reordered TV Left Rail: Search -> Home -> News & Live -> Music -> Movies -> DJ / Party -> Tech -> Gaming -> Sports -> Playlists -> Subscriptions -> Library -> Downloads -> Settings. Redesigned TV card metadata: full-width Channel · Date under avatar + right-aligned Eye icon view count so dates stop clipping. Overhauled News & Live TV (removed stale Breaking News shelf; Explainers & Deep Analysis #1 strictly date-sorted newest-first with Ravish Kumar/Lallantop/Mohak/Nitish/Sarthak/Dhruv, 24x7 Live TV #2, Independent Reporting #3, World Affairs #4), Delhi Party DJ (6 nonstop continuous shelves), Tech (5 shelves adding Space/ISRO, Inventions/DIY, EVs/Robotics), and Music (6 curated shelves).",
           "v2026.12.30.19.25: Fixed missing left navigation rail icons and clipped focus ring under Recommended shelf on Android TV. Added disk SWR feed cache, raised concurrent parse semaphore to 4, and switched Music / DJ / News to instant progressive streaming so feeds render rapidly without hanging on a red spinner. Moved Phone Search bar to the bottom above navigation, removed top Search/Google buttons, showed first letter of logged-in email inside the You tab icon, displayed active email/account inside Account & Sign-in Details, and centered Phone loading spinner.",
           "v2026.12.30.18.31: Added clean TV empty-shelf state with Refresh action and replaced neon SponsorBlock seekbar/pill colors with cohesive tonal accents.",
           "v2026.12.25.19.00: ReVanced phone UX parity upgrade — replaced Create with 5th bottom tab position ('Home | Shorts | Downloads | Subs | You' with User avatar), added left Compass Explore drawer (Charts, Music, Movies & TV, Live, Gaming, News, Podcasts, DJ / Party, Playlists, YouTube Studio & YouTube Music launchers), wired authentic dynamic 'All' and 'New to you' InnerTube browse continuation chips, rebuilt mobile Shorts into an endless 30+ batch native ExoPlayer VerticalPager with next-Short prefetch, tap-only Play/Pause toggle, paused interactive red scrubber bar, and 3-dot sheet, added compact single-row Watch actions with live Comments preview card & modal sheet, Lock screen mode, and 1-tap Floating PiP buttons, added 'Recommended downloads' rows, Subscriptions 'All' channels sheet, Search trailing autofill arrow, and fixed landscape custom-DPI phone breakpoint (>= 600dp).",
@@ -1976,6 +1977,21 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.30.21.30",
+          "versionCode": 612302130,
+          "releaseDate": "2026-12-30 21:30 IST",
+          "apkFileName": "HelloTube-2026.12.30.21.30.apk",
+          "apkSize": "4.42 MB",
+          "apkSha256": "8AFC2B35E6BF3D180400D25856ACA77BDCE3D7F69889CD5D320D01817AE76081",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.21.30/HelloTube-2026.12.30.21.30.apk",
+          "changes": [
+            "Fixed TV Left-focus stale closure bug so pressing Left from News/Music/DJ returns directly to the active rail item; tightened rail animation to 110ms for snappier TV navigation.",
+            "Reordered TV Left Rail: Search -> Home -> News & Live -> Music -> Movies -> DJ / Party -> Tech -> Gaming -> Sports -> Playlists -> Subscriptions -> Library -> Downloads -> Settings.",
+            "Redesigned TV card metadata: full-width Channel · Date under avatar + right-aligned Eye icon view count so dates stop clipping.",
+            "Overhauled News & Live TV (removed stale Breaking News shelf; Explainers & Deep Analysis #1 strictly date-sorted newest-first with Ravish Kumar/Lallantop/Mohak/Nitish/Sarthak/Dhruv, 24x7 Live TV #2, Independent Reporting #3, World Affairs #4), Delhi Party DJ (6 nonstop continuous shelves), Tech (5 shelves adding Space/ISRO, Inventions/DIY, EVs/Robotics), and Music (6 curated shelves)."
+          ]
+        },
         {
           "version": "2026.12.30.19.25",
           "versionCode": 612301925,
