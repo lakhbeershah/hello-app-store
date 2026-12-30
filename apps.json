@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-30T20:38:00+05:30",
+  "generatedAt": "2026-12-30T21:15:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -1095,13 +1095,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvfilebox",
-        "version": "2026.12.30.18.20",
-        "versionCode": 612301820,
+        "version": "2026.12.30.21.15",
+        "versionCode": 612302115,
         "minSdk": "Android 5.0+",
         "targetSdk": "Android 15 (API 35)",
-        "apkSize": "3.72 MB",
-        "apkSha256": "8C18657BA31F22726692D39417B73EAB7B999922ABEB5ED6C6FEEA81C163C68B",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.18.31/HelloFileManager-2026.12.30.18.20.apk",
+        "apkSize": "3.73 MB",
+        "apkSha256": "A3D2DB3F36BC0C9D013FE36DB7DFF6BF1003B5F50BC343A94120C77C642E3A9E",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.21.15/HelloFileManager-2026.12.30.21.15.apk",
         "shortDesc": "3.72 MB Phone & Android TV file manager with Samsung My Files-inspired Portrait layout, MediaStyle background audio & Wi-Fi HTTP server notifications, Empty Folder Cleaner, live RAM/Cache sheet, thumbnails, PIN vault & built-in multi-format viewer.",
         "about": "Hello File Manager combines a crisp Samsung My Files-inspired Phone layout (3-column Portrait categories, native status bar, 16dp margins, clickable STORAGE/MEMORY hero cards, Empty Folder Cleaner, PIN vault, tv_screensaver_2 shortcut & global toggleable search) with MediaStyle background audio playback, one-tap Wi-Fi HTTP Server stop notification, and a full built-in document viewer/editor (PDF, DOCX, XLSX, PPTX, CSV, TXT/Code, Images, Video/Audio, ZIP) for Phone & Android TV.",
         "summaryBullets": [
@@ -1111,6 +1111,7 @@
           "Built-in multi-format Viewer & Editor (PDF, DOCX, XLSX, PPTX, CSV, Images/HEIC, Media, ZIP) with Reading Mode, Search & On-Device OCR in 3.72 MB"
         ],
         "changelog": [
+          "v2026.12.30.21.15: Added offline Doc Vault auto-organizer reading PDF/DOCX/TXT (+ optional OCR fallback for scanned PDFs) in the background into Warranty, Bills (Electricity/Water/Gas/Broadband/Other), Medical (per-patient, date-wise), Property, IDs, Finance, Education, Vehicle & Travel, and Other with full-text search. Fixed Move to Trash hang via same-volume renameTo (.hello_recycle_bin) + async background delete, and added a Recycle Bin ON/OFF setting in More menu. Added nested folder view inside Images, Videos, Audio & Documents showing only non-empty matching folders with latest files on top. One-hand Phone Home redesign: removed bottom nav bar, moved Trash next to Clean, added floating top-right Search icon (clean top search bar hiding Home header), hid Pictures & Wi-Fi Transfer on Home, showed Screensaver only on TV, and eliminated keyboard resize white flash.",
           "v2026.12.30.18.20: Added direct Files tab in Phone bottom bar, fixed gridViewMode list operations, moved folder.listFiles() off UI thread, dynamic 4 MB low-RAM ThumbnailLoader cache, removed duplicate image bounds decode, rendered BottomSheet subtitles, added TransferActivity empty state & Category Scan Now state, and aligned remaining colors to M3 Cobalt/Obsidian tokens.",
           "v2026.12.25.12.45: Unified display name to Hello File Manager across manifest & UI; removed redundant Phone custom clock/battery HUD pill and restored native Android status bar; switched Portrait Category grid to 3 columns with comfortable 16dp margins; added FileManagerMediaService with MediaStyle lock-screen controls; and added an ongoing Wi-Fi Transfer HTTP Server notification with instant 1-tap Stop Server action.",
           "v2026.12.24.19.40: Eliminated reopen startup freeze by moving report cache decoding, JSON metric hydration, StatFs & Home folder counts completely off the main thread; removed redundant Internal Storage card, top permanent Search bar, bottom Files button & 'Browse All Files' item; wired STORAGE hero card directly to Internal Storage Explorer and MEMORY hero card to a Material 3 RAM & App Cache cleaner sheet; added safe leaf-first Empty Folder Cleaner protecting Android/DCIM/Downloads; and launched external ACTION_VIEW files in clean distraction-free fullscreen.",
@@ -1126,6 +1127,21 @@
         "com.example.tvfilebox"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.30.21.15",
+          "versionCode": 612302115,
+          "releaseDate": "2026-12-30 21:15 IST",
+          "apkFileName": "HelloFileManager-2026.12.30.21.15.apk",
+          "apkSize": "3.73 MB",
+          "apkSha256": "A3D2DB3F36BC0C9D013FE36DB7DFF6BF1003B5F50BC343A94120C77C642E3A9E",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.21.15/HelloFileManager-2026.12.30.21.15.apk",
+          "changes": [
+            "Added offline Doc Vault auto-organizer reading PDF/DOCX/TXT (+ optional OCR fallback for scanned PDFs) in the background into Warranty, Bills (Electricity/Water/Gas/Broadband/Other), Medical (per-patient, date-wise), Property, IDs, Finance, Education, Vehicle & Travel, and Other with full-text search.",
+            "Fixed Move to Trash hang via same-volume renameTo (.hello_recycle_bin) + async background delete, and added a Recycle Bin ON/OFF setting in More menu.",
+            "Added nested folder view inside Images, Videos, Audio & Documents showing only non-empty matching folders with latest files on top.",
+            "One-hand Phone Home redesign: removed bottom nav bar, moved Trash next to Clean, added floating top-right Search icon (clean top search bar hiding Home header), hid Pictures & Wi-Fi Transfer on Home, showed Screensaver only on TV, and eliminated keyboard resize white flash."
+          ]
+        },
         {
           "version": "2026.12.30.18.20",
           "versionCode": 612301820,
