@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "storeName": "Hello App Store",
   "shortName": "H",
-  "generatedAt": "2026-12-30T18:52:00+05:30",
+  "generatedAt": "2026-12-30T19:25:00+05:30",
   "developer": {
     "name": "Lakhbeer Shah",
     "role": "Data Engineer & App Developer",
@@ -878,13 +878,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tvbrowser",
-        "version": "2026.12.30.18.31",
-        "versionCode": 612301831,
+        "version": "2026.12.30.19.15",
+        "versionCode": 612301915,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.37 MB",
-        "apkSha256": "1C4FAAFCB100AE261B69FC62F5D8F36DA8004A5A7A6B463DC11DCC28187A10AC",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.18.31/HelloBrowser-OpenSource-2026.12.30.18.31.apk",
+        "apkSha256": "0C5496B70923A57AEB44438157FDD2CCBD4E61563CE808B9009864FA9C6B96AD",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloBrowser-OpenSource-2026.12.30.19.15.apk",
         "shortDesc": "100% fullscreen TV & Phone browser with compact mobile bar, rich MediaStyle background audio & download notifications, 4-tier Brave-grade AdBlock, synced Private Vault & smooth D-Pad cursor.",
         "about": "Hello TV Browser (Open-Source Edition) delivers fast browsing on Android Phones (compact 44dp top bar with Shield & Forward, 4-column bookmarks grid, rich MediaStyle background audio & live download notifications) and Android TVs. Features Hello App Store on Speed Dial, built-in Downloads manager + Image Viewer, scrollable Quick Menu & PIN Vault dialogs, and 4-mode Brave-grade AdBlock.",
         "summaryBullets": [
@@ -894,6 +894,7 @@
           "Android TV D-Pad pointer, Red-bordered Incognito Private Home (5 pins & 4 tabs) & Hold-OK / Long-Press parity"
         ],
         "changelog": [
+          "v2026.12.30.19.15: Redesigned Android TV Home with a modern D-pad Left Navigation Rail featuring quick Back, Forward & Refresh controls, Home, Active Page, Downloads, Edit 8 Pins, Private Vault, live AdBlock Shield & Settings. Replaced Phone 3-dots centered popup with a Chrome-style anchored overflow menu (top icon bar for Back/Forward/Refresh/Home/Copy URL + vertical actions). Fixed duplicate 'SP' badge on Game Links (now crisp amber 'GL') and synced Shield tier readout across rail & badges.",
           "v2026.12.30.18.31: Replaced remaining neon cyan/raw-red remnants in Browser logo, private border, and stream_hub.html with M3 Cobalt/Obsidian tokens.",
           "v2026.12.25.12.50: Upgraded BackgroundAudioService to rich MediaStyle notifications with current page title/host, Play/Pause, Mute & Stop actions; added live % Download Progress/Complete notifications; compacted Phone top chrome bar (44dp) with inline AdBlock Shield tap + Forward navigation and switched Phone bookmarks to a clean 4-column grid.",
           "v2026.12.21.11.49: Material 3 tonal redesign across Phone & Android TV — added M3Theme dynamic tokens + Light/Dark system bars, vector Speed Dial & Quick Menu icons (zero UI emojis), TV focus rings, and empty/error state clarity.",
@@ -909,6 +910,20 @@
         "com.clean.browser"
       ],
       "versionHistory": [
+        {
+          "version": "2026.12.30.19.15",
+          "versionCode": 612301915,
+          "releaseDate": "2026-12-30 19:25 IST",
+          "apkFileName": "HelloBrowser-OpenSource-2026.12.30.19.15.apk",
+          "apkSize": "1.37 MB",
+          "apkSha256": "0C5496B70923A57AEB44438157FDD2CCBD4E61563CE808B9009864FA9C6B96AD",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloBrowser-OpenSource-2026.12.30.19.15.apk",
+          "changes": [
+            "Redesigned Android TV Home with a modern D-pad Left Navigation Rail featuring quick Back, Forward & Refresh controls, Home, Active Page, Downloads, Edit 8 Pins, Private Vault, live AdBlock Shield & Settings.",
+            "Replaced Phone 3-dots centered popup with a Chrome-style anchored overflow menu (top icon bar for Back/Forward/Refresh/Home/Copy URL + vertical actions).",
+            "Fixed duplicate 'SP' badge on Game Links (now crisp amber 'GL') and synced Shield tier readout across rail & badges."
+          ]
+        },
         {
           "version": "2026.12.30.18.31",
           "versionCode": 612301831,
@@ -1903,13 +1918,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.tube",
-        "version": "2026.12.30.18.31",
-        "versionCode": 612301831,
+        "version": "2026.12.30.19.25",
+        "versionCode": 612301925,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "4.42 MB",
-        "apkSha256": "4B1C512A59FA85D4863B50EF969A9DF0F4FEC67F5FB52004BF6F98297E4C0635",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.18.31/HelloTube-2026.12.30.18.31.apk",
+        "apkSha256": "3AF612EF4539815BF97376BF181EC6886B5123B70D2A11A8CEDA96C796B52418",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloTube-2026.12.30.19.25.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "4.42 MB ad-free YouTube client modeled after ReVanced — Hello Tube cutout strip + Time · Date · Battery pill, Compass Explore drawer (+ YouTube Studio launcher), personalized 'All' & 'New to you' continuation feeds, multi-page ExoPlayer Shorts with tap-to-pause & scrubber bar, compact Watch player + live Comments modal, 5-tab bottom bar (Home/Shorts/Downloads/Subs/You), Recommended Downloads, and custom-DPI landscape fix.",
         "about": "HelloTube delivers a 4.42 MB ad-free YouTube experience combining ReVanced phone ergonomics with fast Android TV D-Pad navigation: top-left Hello Tube cutout bar with Time · Date · Battery % pill, Compass Explore drawer (Charts, Music, Movies & TV, Live, Gaming, News, Podcasts, DJ / Party, Playlists & YouTube Studio launcher), dynamic Browse chip feeds ('All' and 'New to you'), full-screen paginated ExoPlayer Shorts with tap play/pause, paused red scrubber bar and 3-dot sheet, single-row Watch actions + live Comments sheet + Lock screen + 1-tap PiP controls, Downloads tab replacing Create with recommended offline picks, Subscriptions 'All' channels sheet, Search autofill arrows, and custom-DPI safe phone landscape scaling.",
@@ -1920,6 +1935,7 @@
           "Downloads, Subscriptions & Responsive Scaling: 'Your downloads' + 'Recommended downloads' compact rows, Subscriptions right-pinned 'All' channels modal, Search autofill arrows, and >=600dp landscape tablet threshold"
         ],
         "changelog": [
+          "v2026.12.30.19.25: Fixed missing left navigation rail icons and clipped focus ring under Recommended shelf on Android TV. Added disk SWR feed cache, raised concurrent parse semaphore to 4, and switched Music / DJ / News to instant progressive streaming so feeds render rapidly without hanging on a red spinner. Moved Phone Search bar to the bottom above navigation, removed top Search/Google buttons, showed first letter of logged-in email inside the You tab icon, displayed active email/account inside Account & Sign-in Details, and centered Phone loading spinner.",
           "v2026.12.30.18.31: Added clean TV empty-shelf state with Refresh action and replaced neon SponsorBlock seekbar/pill colors with cohesive tonal accents.",
           "v2026.12.25.19.00: ReVanced phone UX parity upgrade — replaced Create with 5th bottom tab position ('Home | Shorts | Downloads | Subs | You' with User avatar), added left Compass Explore drawer (Charts, Music, Movies & TV, Live, Gaming, News, Podcasts, DJ / Party, Playlists, YouTube Studio & YouTube Music launchers), wired authentic dynamic 'All' and 'New to you' InnerTube browse continuation chips, rebuilt mobile Shorts into an endless 30+ batch native ExoPlayer VerticalPager with next-Short prefetch, tap-only Play/Pause toggle, paused interactive red scrubber bar, and 3-dot sheet, added compact single-row Watch actions with live Comments preview card & modal sheet, Lock screen mode, and 1-tap Floating PiP buttons, added 'Recommended downloads' rows, Subscriptions 'All' channels sheet, Search trailing autofill arrow, and fixed landscape custom-DPI phone breakpoint (>= 600dp).",
           "v2026.12.25.15.00: Restored top-left 'Hello Tube' cutout header + top-right 'Time · Date · Battery%' pill with transient system bar and clean Row 2 category + utility actions; eliminated duplicate headers on Downloads/Playlists and player overlay collisions (DJ MIX & Paused badge, Download dialog Close, Save on Liked videos); added HorizontalPager swipeable short-named sub-categories across All, News & Live, Music, and DJ / Party; prioritized breaking & fresh independent News (plus inline Local area/topic search), Mood-aware Music selector, auto-hydrated signed-in account name/photo/handle + cloud subscription channels, hydrated views/dates/avatars across feeds/history/playlists, and strict #shorts #live Home spam filtering.",
@@ -1930,6 +1946,20 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.30.19.25",
+          "versionCode": 612301925,
+          "releaseDate": "2026-12-30 19:25 IST",
+          "apkFileName": "HelloTube-2026.12.30.19.25.apk",
+          "apkSize": "4.42 MB",
+          "apkSha256": "3AF612EF4539815BF97376BF181EC6886B5123B70D2A11A8CEDA96C796B52418",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloTube-2026.12.30.19.25.apk",
+          "changes": [
+            "Fixed missing left navigation rail icons and clipped focus ring under Recommended shelf on Android TV.",
+            "Added disk SWR feed cache, raised concurrent parse semaphore to 4, and switched Music / DJ / News to instant progressive streaming so feeds render rapidly without hanging on a red spinner.",
+            "Moved Phone Search bar to the bottom above navigation, removed top Search/Google buttons, showed first letter of logged-in email inside the You tab icon, displayed active email/account inside Account & Sign-in Details, and centered Phone loading spinner."
+          ]
+        },
         {
           "version": "2026.12.30.18.31",
           "versionCode": 612301831,
@@ -2205,13 +2235,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.orientation",
-        "version": "2026.12.25.12.50",
-        "versionCode": 612251250,
+        "version": "2026.12.30.19.00",
+        "versionCode": 612301900,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15 (API 35)",
         "apkSize": "1.07 MB",
-        "apkSha256": "2D52D030A8454F7CF683233B948D61FA64D4CE20844A82F61999B729DCDB97E5",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.12.50/HelloOrientation-2026.12.25.12.50.apk",
+        "apkSha256": "DF95265F66DF57EC06EE9059B9D545C15651918AD07AB086B296D32A1D48FA55",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloOrientation-2026.12.30.19.00.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "1.07 MB 180 deg Reverse Portrait & 360 deg Rotation Controller with >=450ms Bed Mode hysteresis, Snapchat Anti-Hang Shield, ongoing Pause/Resume notification, QS Tile & Screen Timeout controls.",
         "about": "Take complete control over Android screen rotation and sleep behavior. Unlocks 180 deg Reverse Portrait and 360 deg rotation globally using an untouchable 0x0 system overlay with quick notification Pause/Resume & Notification Settings controls while shielding Snapchat, cameras, and UPI scanners from orientation flip-flop hangs.",
@@ -2221,6 +2251,7 @@
           "Pre-seeded Anti-Hang Shield bypasses Snapchat, Camera2 & UPI scanners + Quick Settings Tile & Screen Timeout presets in 1.07 MB"
         ],
         "changelog": [
+          "v2026.12.30.19.00: Fixed bug where tapping the ON button or Quick Settings tile did nothing when the rotation service was stopped — now cleanly starts the foreground rotation service and launches overlay permission prompt when needed. Hardened Android 13+/14+ foreground service startup ordering and RECEIVER_NOT_EXPORTED registration with a 1x1 overlay anchor.",
           "v2026.12.25.12.50: Added quick Pause/Resume action to the ongoing rotation service notification and an in-app Notification Settings shortcut for toggling persistent tray visibility cleanly.",
           "v2026.12.25.00.50: Initial release of Hello Rotation & Screen Control (1.07 MB) with 180 deg Reverse Portrait, hysteresis Bed Mode, Snapchat Anti-Hang Shield, QS Tile & Screen Timeout controls."
         ]
@@ -2228,6 +2259,19 @@
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.30.19.00",
+          "versionCode": 612301900,
+          "releaseDate": "2026-12-30 19:25 IST",
+          "apkFileName": "HelloOrientation-2026.12.30.19.00.apk",
+          "apkSize": "1.07 MB",
+          "apkSha256": "DF95265F66DF57EC06EE9059B9D545C15651918AD07AB086B296D32A1D48FA55",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloOrientation-2026.12.30.19.00.apk",
+          "changes": [
+            "Fixed bug where tapping the ON button or Quick Settings tile did nothing when the rotation service was stopped — now cleanly starts the foreground rotation service and launches overlay permission prompt when needed.",
+            "Hardened Android 13+/14+ foreground service startup ordering and RECEIVER_NOT_EXPORTED registration with a 1x1 overlay anchor."
+          ]
+        },
         {
           "version": "2026.12.25.12.50",
           "versionCode": 612251250,
@@ -2381,13 +2425,13 @@
       ],
       "opensource": {
         "packageId": "com.hello.docscanner",
-        "version": "2026.12.25.11.15",
-        "versionCode": 612251115,
+        "version": "2026.12.30.19.20",
+        "versionCode": 612301920,
         "minSdk": "Android 8.0+",
         "targetSdk": "Android 15",
-        "apkSize": "4.56 MB",
-        "apkSha256": "9182D35981252F85BF8BDDA43870A02D3937913AC10CEF4CCB13CE97B9465497",
-        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.25.11.15/HelloDocScanner-2026.12.25.11.15.apk",
+        "apkSize": "4.60 MB",
+        "apkSha256": "F55C13B0CB3C42CEEB38F54121AB5E8437627835F52FAEBC72A95719612E4955",
+        "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloDocScanner-2026.12.30.19.20.apk",
         "signingCertSha256": "51:4D:50:7C:12:F3:42:98:1F:2F:9E:32:F9:B2:81:75:B1:69:C3:5B:07:66:26:78:9D:D4:4D:CD:48:FE:75:6B",
         "shortDesc": "Offline Document Scanner, Multi-Page PDF Editor & Biometric Vault (4.56 MB) — 4-corner loupe warp, Magic Color / Crisp B&W, E-Sign, Redact, PDF Merge/Compress/Lock & ML Kit OCR Search.",
         "about": "Hello Scan & Vault turns paper documents, contracts, bills, receipts, and IDs into crisp searchable PDFs stored in an encrypted biometric Room Vault. Includes CameraX batch scanning, zoomed corner loupe perspective correction, Stamp & Ink Boost filters, Highlighter/E-Signature/Whiteout/Watermark tools, PdfBox Merge/Compress/AES Password protection, offline ML Kit OCR indexing, and AES-GCM encrypted .hvault ZIP backups.",
@@ -2398,12 +2442,27 @@
           "Offline ML Kit OCR text search, Room Vault folders, Biometric lock & encrypted .hvault backup/restore"
         ],
         "changelog": [
+          "v2026.12.30.19.20: Added offline SmartDocClassifier (Room v1->v2 migration) that automatically sorts Bills into Electricity / Water / Gas / Broadband / Other and Medical papers into per-patient sub-folders sorted chronologically. Upgraded Save to Vault dialog with pre-save OCR analysis and editable Bill/Medical type chips, Patient Name, and DD/MM/YYYY Document Date confirmation (skipping DOB/Expiry/Due dates). Updated encrypted .hvault backup manifest to v2 with full backward compatibility for v1 backups and added unit tests.",
           "v2026.12.25.11.15: Initial release of Hello Scan & Vault (4.56 MB) with batch CameraX scan, zoomed loupe perspective warp, document cleanup filters, E-Signature/Redact/Watermark, PDF tools, offline ML Kit OCR, and Biometric Vault."
         ]
       },
       "playstore": null,
       "dualEditionButtons": false,
       "versionHistory": [
+        {
+          "version": "2026.12.30.19.20",
+          "versionCode": 612301920,
+          "releaseDate": "2026-12-30 19:25 IST",
+          "apkFileName": "HelloDocScanner-2026.12.30.19.20.apk",
+          "apkSize": "4.60 MB",
+          "apkSha256": "F55C13B0CB3C42CEEB38F54121AB5E8437627835F52FAEBC72A95719612E4955",
+          "apkUrl": "https://github.com/lakhbeershah/hello-app-store/releases/download/hello-suite-2026.12.30.19.25/HelloDocScanner-2026.12.30.19.20.apk",
+          "changes": [
+            "Added offline SmartDocClassifier (Room v1->v2 migration) that automatically sorts Bills into Electricity / Water / Gas / Broadband / Other and Medical papers into per-patient sub-folders sorted chronologically.",
+            "Upgraded Save to Vault dialog with pre-save OCR analysis and editable Bill/Medical type chips, Patient Name, and DD/MM/YYYY Document Date confirmation (skipping DOB/Expiry/Due dates).",
+            "Updated encrypted .hvault backup manifest to v2 with full backward compatibility for v1 backups and added unit tests."
+          ]
+        },
         {
           "version": "2026.12.25.11.15",
           "versionCode": 612251115,
